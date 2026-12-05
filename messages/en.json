@@ -59,9 +59,8 @@
   "Carousel": {
     "label": "Featured services",
     "slide": "Slide {current} of {total}",
-    "goTo": "Show slide {index}: {title}",
-    "previous": "Previous slide",
-    "next": "Next slide"
+    "pause": "Pause slideshow",
+    "play": "Play slideshow"
   },
   "Footer": {
     "services": "Services",

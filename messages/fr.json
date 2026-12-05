@@ -44,9 +44,8 @@
   "Carousel": {
     "label": "Services à la une",
     "slide": "Diapositive {current} sur {total}",
-    "goTo": "Afficher la diapositive {index} : {title}",
-    "previous": "Diapositive précédente",
-    "next": "Diapositive suivante"
+    "pause": "Mettre le diaporama en pause",
+    "play": "Lancer le diaporama"
   },
   "Footer": {
     "services": "Services",

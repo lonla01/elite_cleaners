@@ -73,6 +73,26 @@
   --shadow-soft: 0 1px 2px rgb(18 26 43 / 0.04), 0 8px 24px -12px rgb(18 26 43 / 0.12);
   --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
   --animate-fade-up: fade-up 0.7s var(--ease-out-soft) both;
+  --animate-slide-in-next: slide-in-next 0.8s var(--ease-out-soft) both;
+  --animate-slide-out-next: slide-out-next 0.8s var(--ease-out-soft) both;
+
+  /* Hero carousel: slides move right-to-left. */
+  @keyframes slide-in-next {
+    from {
+      transform: translateX(100%);
+    }
+    to {
+      transform: none;
+    }
+  }
+  @keyframes slide-out-next {
+    from {
+      transform: none;
+    }
+    to {
+      transform: translateX(-100%);
+    }
+  }
 
   @keyframes fade-up {
     from {
