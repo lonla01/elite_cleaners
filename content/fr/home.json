@@ -16,7 +16,7 @@
         },
         "image": {
           "key": "hero-residential",
-          "alt": "Un salon lumineux et élégant, avec un tapis classique et de hautes fenêtres"
+          "alt": "Un salon baigné de soleil, canapé gris, poufs en cuir et hautes fenêtres encadrées de bois"
         }
       },
       {
@@ -30,7 +30,7 @@
         },
         "image": {
           "key": "hero-corporate",
-          "alt": "Un hall de bureaux calme, colonnes habillées de bois et baies vitrées"
+          "alt": "Une chambre sereine, boiseries en noyer, tête de lit capitonnée et étagères éclairées"
         }
       },
       {
@@ -44,7 +44,7 @@
         },
         "image": {
           "key": "hero-housekeeping",
-          "alt": "Un dressing doucement éclairé, vêtements pliés derrière des portes vitrées"
+          "alt": "Gros plan d’un canapé en lin gris, coussins moelleux et plante verte"
         }
       },
       {
@@ -58,7 +58,7 @@
         },
         "image": {
           "key": "hero-post-renovation",
-          "alt": "Une cuisine blanche tout juste terminée, sol en marbre et surfaces étincelantes"
+          "alt": "Un séjour impeccable, canapé crème, carrelage brillant et grande baie vitrée"
         }
       }
     ]

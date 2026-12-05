@@ -53,10 +53,10 @@ space on the left for the text. After replacing files, bump `imageVersion` in
 
 | Key / file                                  | Size      | Used on                               | Source                                                    |
 | ------------------------------------------- | --------- | ------------------------------------- | --------------------------------------------------------- |
-| `hero-residential.webp`                     | 2560×1600 | Home hero, slide 1                    | [Pexels 7534561](https://www.pexels.com/photo/7534561/)   |
-| `hero-corporate.webp`                       | 2560×1600 | Home hero, slide 2                    | [Pexels 32674962](https://www.pexels.com/photo/32674962/) |
-| `hero-housekeeping.webp`                    | 2560×1600 | Home hero, slide 3                    | [Pexels 35189675](https://www.pexels.com/photo/35189675/) |
-| `hero-post-renovation.webp`                 | 2560×1600 | Home hero, slide 4                    | [Pexels 6587896](https://www.pexels.com/photo/6587896/)   |
+| `hero-residential.webp`                     | 2560×1600 | Home hero, slide 1                    | Owner-supplied photo `101.jpg` (licence to confirm)       |
+| `hero-corporate.webp`                       | 2560×1600 | Home hero, slide 2                    | Owner-supplied photo `146.jpg` (licence to confirm)       |
+| `hero-housekeeping.webp`                    | 2560×1600 | Home hero, slide 3                    | Owner-supplied photo `001.jpg` (licence to confirm)       |
+| `hero-post-renovation.webp`                 | 2560×1600 | Home hero, slide 4                    | Owner-supplied photo `034.jpg` (licence to confirm)       |
 | `category-residential.webp`                 | 1200×900  | Home service cards                    | [Pexels 29012619](https://www.pexels.com/photo/29012619/) |
 | `category-housekeeping.webp`                | 1200×900  | Home service cards                    | [Pexels 15195270](https://www.pexels.com/photo/15195270/) |
 | `category-corporate.webp`                   | 1200×900  | Home service cards                    | [Pexels 36631701](https://www.pexels.com/photo/36631701/) |

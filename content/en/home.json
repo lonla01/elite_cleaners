@@ -13,7 +13,7 @@
         "cta": { "label": "Discover our services", "href": "/services" },
         "image": {
           "key": "hero-residential",
-          "alt": "A bright, elegant living room with a classic rug and tall windows"
+          "alt": "A sunlit living room with a grey sofa, leather poufs and tall wood-framed windows"
         }
       },
       {
@@ -24,7 +24,7 @@
         "cta": { "label": "Explore corporate cleaning", "href": "/services" },
         "image": {
           "key": "hero-corporate",
-          "alt": "A calm office lobby with wood-panelled columns and floor-to-ceiling glass"
+          "alt": "A serene bedroom with walnut joinery, a padded headboard and softly lit shelves"
         }
       },
       {
@@ -35,7 +35,7 @@
         "cta": { "label": "Explore housekeeping", "href": "/services" },
         "image": {
           "key": "hero-housekeeping",
-          "alt": "A softly lit walk-in wardrobe with neatly folded clothes behind glass doors"
+          "alt": "Close-up of a grey linen sofa with plump cushions beside a green plant"
         }
       },
       {
@@ -46,7 +46,7 @@
         "cta": { "label": "Explore post-renovation cleaning", "href": "/services" },
         "image": {
           "key": "hero-post-renovation",
-          "alt": "A newly finished white kitchen with a marble floor and gleaming surfaces"
+          "alt": "A spotless open living room with a cream sofa, polished tiled floor and large window"
         }
       }
     ]
