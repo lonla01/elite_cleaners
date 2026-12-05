@@ -6,7 +6,9 @@ test.describe("public site layout", () => {
     await expect(page.locator("h1")).toHaveCount(1);
     await expect(page.getByRole("region", { name: "Featured services" })).toBeVisible();
     await expect(
-      page.getByRole("heading", { name: "Tailored care for every kind of space" }),
+      page.getByRole("heading", {
+        name: "A tailored service for every space and every circumstance",
+      }),
     ).toBeVisible();
   });
 

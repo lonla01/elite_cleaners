@@ -3,7 +3,7 @@
     "id": "residential",
     "title": "Residential cleaning",
     "navTitle": "Residential",
-    "description": "Houses and apartments cared for with consistency and discretion, from weekly visits to move-out cleans.",
+    "description": "End-of-tenancy and move-in cleaning, post-construction cleaning, and cleaning after a death or a disaster.",
     "image": {
       "key": "category-residential",
       "alt": "A bright living room with sheer curtains and soft white furniture"
@@ -13,7 +13,7 @@
     "id": "housekeeping",
     "title": "Housekeeping",
     "navTitle": "Housekeeping",
-    "description": "Dedicated staff for the day-to-day running of private homes and serviced apartments.",
+    "description": "Complementary services combining cleaning and preparing a home after a period of vacancy.",
     "image": {
       "key": "category-housekeeping",
       "alt": "Freshly folded white linen with a small bouquet on a made bed"
