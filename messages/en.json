@@ -13,7 +13,6 @@
     "callUsAt": "Call us at {phone}",
     "whatsappLabel": "Message us on WhatsApp",
     "placeholder": "Placeholder",
-    "logoPlaceholder": "Client logo placeholder: {name}",
     "homeLinkLabel": "{company}, home page",
     "breadcrumbs": "Breadcrumb",
     "home": "Home"

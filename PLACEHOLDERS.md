@@ -89,8 +89,6 @@ Photos of real staff or clients need their written consent (GDPR / image rights)
 
 ## Content placeholders (in `content/en/`)
 
-- [ ] `home.json`: 6 "Trusted by" logo slots.
-      **Real client logos (CFL, banks, …) only with each client's written permission.**
 - [ ] `testimonials.json`: 6 placeholder testimonials (the home page shows the first 3),
       published only with each client's written consent.
 - [ ] `pages/about.json`: founding story paragraph, `[XX] years`, insurer and cover.
@@ -121,7 +119,7 @@ review" notice until its `reviewed` field is set to `true`. Company details (`{l
 - [ ] Have a native French speaker review `messages/fr.json` and everything in `content/fr/`
       (service descriptions, area pages, emails). The legal pages in French also need the
       lawyer's review, like the English ones.
-- [ ] The same placeholders exist in French (`[XX] ans`, `[Logo client 1]`, opening hours,
+- [ ] The same placeholders exist in French (`[XX] ans`, opening hours,
       `[convention collective]`, legal details): replace them in both languages.
 
 ## Map data

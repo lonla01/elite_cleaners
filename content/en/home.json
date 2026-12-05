@@ -78,17 +78,6 @@
       "label": "Products chosen to suit different sensitivities and to help protect nature"
     }
   ],
-  "trustedBy": {
-    "title": "Trusted by institutions and private clients across Luxembourg",
-    "logos": [
-      { "name": "[Client logo 1]", "placeholder": true },
-      { "name": "[Client logo 2]", "placeholder": true },
-      { "name": "[Client logo 3]", "placeholder": true },
-      { "name": "[Client logo 4]", "placeholder": true },
-      { "name": "[Client logo 5]", "placeholder": true },
-      { "name": "[Client logo 6]", "placeholder": true }
-    ]
-  },
   "categories": {
     "eyebrow": "Our services",
     "title": "Tailored care for every kind of space",

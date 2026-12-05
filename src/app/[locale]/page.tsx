@@ -19,7 +19,6 @@ import {
 } from "@/components/site";
 import { HeroCarousel } from "@/components/site/home/hero-carousel";
 import { TrustBar } from "@/components/site/home/trust-bar";
-import { TrustedBy } from "@/components/site/home/trusted-by";
 import { CategoryCards } from "@/components/site/home/category-cards";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]">): Promise<Metadata> {
@@ -63,7 +62,6 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
       />
 
       <TrustBar items={page.trust} />
-      <TrustedBy data={page.trustedBy} locale={locale} />
 
       <Section tone="stone">
         <Container className="space-y-14">

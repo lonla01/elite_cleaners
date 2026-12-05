@@ -90,35 +90,6 @@
       "label": "Des produits choisis pour répondre aux diverses sensibilités et favorables à la protection de la nature"
     }
   ],
-  "trustedBy": {
-    "title": "Ils nous font confiance, institutions comme particuliers, dans tout le Luxembourg",
-    "logos": [
-      {
-        "name": "[Logo client 1]",
-        "placeholder": true
-      },
-      {
-        "name": "[Logo client 2]",
-        "placeholder": true
-      },
-      {
-        "name": "[Logo client 3]",
-        "placeholder": true
-      },
-      {
-        "name": "[Logo client 4]",
-        "placeholder": true
-      },
-      {
-        "name": "[Logo client 5]",
-        "placeholder": true
-      },
-      {
-        "name": "[Logo client 6]",
-        "placeholder": true
-      }
-    ]
-  },
   "categories": {
     "eyebrow": "Nos services",
     "title": "Un entretien sur mesure pour chaque lieu",

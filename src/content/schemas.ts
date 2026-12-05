@@ -169,12 +169,6 @@ export const homePageSchema = z.object({
       .min(1),
   }),
   trust: z.array(z.object({ icon: iconSchema, value: z.string(), label: z.string() })),
-  trustedBy: z.object({
-    title: z.string(),
-    // Real client logos may only be displayed with each client's WRITTEN permission.
-    // Until then, these entries render as neutral placeholder slots.
-    logos: z.array(z.object({ name: z.string(), placeholder: z.boolean() })),
-  }),
   categories: sectionIntroSchema,
   commitment: sectionIntroSchema.extend({ items: z.array(featureSchema) }),
   process: sectionIntroSchema.extend({ steps: z.array(stepSchema), link: linkSchema }),

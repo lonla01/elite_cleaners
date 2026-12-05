@@ -13,7 +13,6 @@
     "callUsAt": "Appelez-nous au {phone}",
     "whatsappLabel": "Écrivez-nous sur WhatsApp",
     "placeholder": "Exemple",
-    "logoPlaceholder": "Emplacement pour logo client : {name}",
     "homeLinkLabel": "{company}, page d’accueil",
     "breadcrumbs": "Fil d’Ariane",
     "home": "Accueil"
