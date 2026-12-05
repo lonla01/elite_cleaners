@@ -65,29 +65,29 @@
   },
   "trust": [
     {
-      "icon": "shield",
-      "value": "Entièrement assurés",
-      "label": "Responsabilité civile professionnelle [assureur à confirmer]"
+      "icon": "lock",
+      "value": "Confidentialité",
+      "label": "Toutes les informations relatives aux clients et aux prestations demandées sont confidentielles"
+    },
+    {
+      "icon": "calendar",
+      "value": "Service sur mesure",
+      "label": "7 jours sur 7"
     },
     {
       "icon": "user-check",
-      "value": "Personnel vérifié",
-      "label": "Antécédents contrôlés, formation en interne"
+      "value": "Personnel multilingue",
+      "label": "Antécédents contrôlés"
     },
     {
       "icon": "award",
-      "value": "[XX] ans",
-      "label": "D’expérience au Luxembourg"
+      "value": "Qualifications confirmées",
+      "label": "Des connaissances techniques éprouvées"
     },
     {
       "icon": "leaf",
       "value": "Écoresponsables",
-      "label": "Des produits choisis pour les personnes et la planète"
-    },
-    {
-      "icon": "lock",
-      "value": "Confidentialité",
-      "label": "Accords signés sur demande"
+      "label": "Des produits choisis pour répondre aux diverses sensibilités et favorables à la protection de la nature"
     }
   ],
   "trustedBy": {

@@ -89,7 +89,7 @@ Photos of real staff or clients need their written consent (GDPR / image rights)
 
 ## Content placeholders (in `content/en/`)
 
-- [ ] `home.json`: trust bar `[XX] years` and the insurer name, plus 6 "Trusted by" logo slots.
+- [ ] `home.json`: 6 "Trusted by" logo slots.
       **Real client logos (CFL, banks, …) only with each client's written permission.**
 - [ ] `testimonials.json`: 6 placeholder testimonials (the home page shows the first 3),
       published only with each client's written consent.

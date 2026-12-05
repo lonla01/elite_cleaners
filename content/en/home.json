@@ -53,22 +53,30 @@
   },
   "trust": [
     {
-      "icon": "shield",
-      "value": "Fully insured",
-      "label": "Professional liability cover [insurer to confirm]"
+      "icon": "lock",
+      "value": "Confidentiality",
+      "label": "All information about our clients and the services they request is kept confidential"
+    },
+    {
+      "icon": "calendar",
+      "value": "Tailored service",
+      "label": "7 days a week"
     },
     {
       "icon": "user-check",
-      "value": "Vetted staff",
-      "label": "Background-checked and trained in-house"
+      "value": "Multilingual staff",
+      "label": "Background-checked"
     },
-    { "icon": "award", "value": "[XX] years", "label": "Of experience in Luxembourg" },
+    {
+      "icon": "award",
+      "value": "Proven qualifications",
+      "label": "Confirmed technical expertise"
+    },
     {
       "icon": "leaf",
       "value": "Eco-responsible",
-      "label": "Products selected for people and planet"
-    },
-    { "icon": "lock", "value": "Confidential", "label": "Signed agreements on request" }
+      "label": "Products chosen to suit different sensitivities and to help protect nature"
+    }
   ],
   "trustedBy": {
     "title": "Trusted by institutions and private clients across Luxembourg",
