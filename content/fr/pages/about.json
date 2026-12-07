@@ -5,8 +5,8 @@
   },
   "hero": {
     "eyebrow": "À propos",
-    "title": "Un soin sur lequel compter, une discrétion qui va de soi",
-    "intro": "Depuis [XX] ans, nous entretenons des résidences privées, des bureaux et des institutions dans tout le Luxembourg, discrètement et avec la même exigence à chaque passage.",
+    "title": "Un service sur mesure sur lequel compter, une discrétion qui va de soi",
+    "intro": "KLELITECLEANERS Luxembourg est composée d’équipes soudées et fortes de ses valeurs et d’un grand sens des responsabilités. L’entretien des résidences privées, des bureaux et des institutions au Luxembourg et dans les pays limitrophes se fait toujours dans des conditions optimales où la discrétion et le souci du détail font partie intégrante des standards de l’entreprise.",
     "image": {
       "key": "about-hero",
       "alt": "Une main gantée polissant un miroir avec une éponge"
@@ -15,29 +15,28 @@
   "story": {
     "title": "Notre histoire",
     "paragraphs": [
-      "[Texte provisoire : histoire de la fondation. Qui a créé l’entreprise, quand et pourquoi. Deux ou trois phrases, dans les mots du fondateur.]",
-      "Dès le départ, nous avons choisi de grandir sans précipitation et de travailler durablement avec les mêmes personnes. C’est cette continuité que nos clients remarquent en premier : ils savent qui viendra, quand, et ce qui sera fait.",
-      "Aujourd’hui, nos équipes interviennent chez des particuliers à Belair, au Limpertsberg et à Strassen, ainsi que dans des bureaux au Kirchberg, à la Cloche d’Or et dans le quartier de la Gare. Certains de nos clients comptent parmi les institutions les plus exigeantes du pays en matière de sécurité."
+      "KLELITECLEANERS S.à.r.l.-S est une entreprise 100% luxembourgeoise, et fière de l’être, fondée par des personnes issues du monde hôtelier haut de gamme et du monde du luxe. La rareté voire même l’absence de service de nettoyage de grande qualité au Grand-Duché de Luxembourg sur un marché standardisé ont amené à créer une entreprise à part entière. Le nettoyage, l’intendance et la conciergerie haut de gamme permettent à tout client de bénéficier de services d’exception à sa propre image. KLELITECLEANERS S.à.r.l.-S a choisi de grandir à la vitesse humaine et non commerciale en respectant les besoins, les cultures et les exigences d’une clientèle qui peut aisément faire la différence entre un service de qualité et d’exception et un service standard. De nos jours, nous intervenons au Grand-Duché de Luxembourg, dans les pays limitrophes suivant la nature des prestations demandées mais aussi à Andorre, en Suisse, au Liechtenstein. Les interventions sont aussi multiples que variées dans des lieux parfois peu communs qui nous amènent à rêver toujours plus grand et toujours plus beau.",
+      "Nous privilégions une relation client-prestataire égale à celle que nous avons avec les membres de l’entreprise KLELITECLEANERS S.à.r.l.-S : un sens profond de la compréhension de chaque situation aussi unique soit-elle, une énergie positive diffuse, une communication à la fois claire et discrète dans le but de déranger le moins possible et le respect de la loyauté. Nos clients attendent que nous ne manquions jamais à ces valeurs aussi essentielles qu’élémentaires."
     ]
   },
   "values": {
     "eyebrow": "Ce qui nous guide",
-    "title": "Quatre principes derrière chaque passage",
+    "title": "Quatre piliers",
     "items": [
       {
         "icon": "calendar",
         "title": "Constance",
-        "body": "La même personne de confiance, le même jour et à la même heure, pour chaque client régulier."
+        "body": "Nos prestations régulières sont planifiées dans un souci de confort en envoyant le même agent."
       },
       {
         "icon": "lock",
         "title": "Confidentialité",
-        "body": "Ce que nous voyons et entendons reste entre nous. Un accord de confidentialité est possible pour chaque mission."
+        "body": "Ce que nous voyons et entendons est soumis aux règles de la stricte confidentialité sans distinction des événements."
       },
       {
         "icon": "check",
         "title": "Fiabilité",
-        "body": "Les remplacements sont prévus à l’avance pendant les congés et absences : votre service ne s’interrompt jamais sans prévenir."
+        "body": "Nos équipes sont soumises à des contrôles réguliers durant les prestations et les antécédents de nouveaux collaborateurs sont toujours vérifiés."
       },
       {
         "icon": "leaf",
@@ -77,12 +76,8 @@
     "title": "Rencontrons-nous",
     "body": "Le meilleur moyen de nous connaître est une consultation chez vous ou dans vos locaux, sans engagement.",
     "primary": {
-      "label": "Demander un devis",
+      "label": "DEVIS",
       "href": "/contact"
-    },
-    "secondary": {
-      "label": "Notre méthode",
-      "href": "/how-it-works"
     }
   }
 }
