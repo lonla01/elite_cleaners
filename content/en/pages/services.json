@@ -15,7 +15,6 @@
   "cta": {
     "title": "Not sure which service you need?",
     "body": "Tell us about your home or premises. We will recommend the right combination of services and prepare a written quote.",
-    "primary": { "label": "Request a quote", "href": "/contact" },
-    "secondary": { "label": "How it works", "href": "/how-it-works" }
+    "primary": { "label": "QUOTE", "href": "/contact" }
   }
 }

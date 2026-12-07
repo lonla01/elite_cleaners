@@ -141,7 +141,6 @@
   "cta": {
     "title": "Let us take care of it",
     "body": "Tell us about your home or premises. We will reply within one working day to arrange a consultation.",
-    "primary": { "label": "Request a quote", "href": "/contact" },
-    "secondary": { "label": "How it works", "href": "/how-it-works" }
+    "primary": { "label": "QUOTE", "href": "/contact" }
   }
 }

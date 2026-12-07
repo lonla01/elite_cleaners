@@ -17,12 +17,8 @@
     "title": "Experience the difference yourself",
     "body": "Tell us about your home or premises and we will arrange a consultation at a time that suits you.",
     "primary": {
-      "label": "Request a quote",
+      "label": "QUOTE",
       "href": "/contact"
-    },
-    "secondary": {
-      "label": "How it works",
-      "href": "/how-it-works"
     }
   }
 }

@@ -160,12 +160,8 @@
     "title": "Confiez-nous l’entretien",
     "body": "Présentez-nous votre logement ou vos locaux. Nous vous répondons sous un jour ouvrable pour convenir d’une consultation.",
     "primary": {
-      "label": "Demander un devis",
+      "label": "DEVIS",
       "href": "/contact"
-    },
-    "secondary": {
-      "label": "Notre méthode",
-      "href": "/how-it-works"
     }
   }
 }
