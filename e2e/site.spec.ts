@@ -76,7 +76,9 @@ test.describe("desktop navigation", () => {
       .getByRole("link", { name: "About" })
       .click();
     await expect(page).toHaveURL(/\/en\/about$/);
-    await expect(page.getByRole("heading", { level: 1 })).toContainText("Care you can rely on");
+    await expect(page.getByRole("heading", { level: 1 })).toContainText(
+      "A tailored service you can rely on",
+    );
   });
 });
 
