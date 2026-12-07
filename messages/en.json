@@ -71,7 +71,9 @@
     "legalNotice": "Legal notice",
     "copyright": "© {year} {legalName}. All rights reserved.",
     "registration": "RCS {rcs} · VAT {vat}",
-    "coverage": "Serving all twelve cantons of the Grand Duchy of Luxembourg."
+    "coverage": "Serving all twelve cantons of the Grand Duchy of Luxembourg.",
+    "postWorksCleaning": "Post-construction and disaster cleaning",
+    "upholsteryCleaning": "Upholstery and soft furnishing cleaning"
   },
   "Home": {
     "processStep": "Step {number}"

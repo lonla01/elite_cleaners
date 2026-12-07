@@ -56,7 +56,9 @@
     "legalNotice": "Mentions légales",
     "copyright": "© {year} {legalName}. Tous droits réservés.",
     "registration": "RCS {rcs} · TVA {vat}",
-    "coverage": "Au service des douze cantons du Grand-Duché de Luxembourg."
+    "coverage": "Au service des douze cantons du Grand-Duché de Luxembourg.",
+    "postWorksCleaning": "Nettoyage après chantier ou sinistre",
+    "upholsteryCleaning": "Nettoyage textile d’ameublement"
   },
   "Home": {
     "processStep": "Étape {number}"
