@@ -5,8 +5,8 @@
   },
   "hero": {
     "eyebrow": "How it works",
-    "title": "A service designed around you, then kept consistent",
-    "intro": "No standard packages and no surprises. We take time to understand what matters to you, then deliver it the same way every visit.",
+    "title": "A service designed around you, delivered with your comfort in mind",
+    "intro": "No standard packages and no surprises. We take time to understand what matters to you, then carry out our work calmly and diligently.",
     "image": {
       "key": "how-it-works-hero",
       "alt": "Two armchairs by tall, curtained windows in a private residence"
@@ -14,15 +14,16 @@
   },
   "steps": {
     "eyebrow": "Four steps",
-    "title": "From first call to lasting routine",
+    "title": "From first call to finishing touch",
     "items": [
       {
         "title": "Consultation",
-        "body": "A short call, then a visit to your home or premises at a time that suits you.",
+        "body": "A phone call, then a visit to your home or premises at a time that suits you.",
         "points": [
-          "We assess surfaces, materials and any special requirements",
-          "We discuss access, keys, alarms and security protocols",
-          "No obligation and no charge for the visit"
+          "We assess surfaces, materials and your specific needs",
+          "A supervisor carries out an initial inspection",
+          "We discuss access, keys and security protocols",
+          "We prepare a free quote with no obligation"
         ]
       },
       {
@@ -30,15 +31,15 @@
         "body": "Within a few working days, you receive a written proposal.",
         "points": [
           "Detailed scope and checklist, room by room or zone by zone",
-          "Recommended frequency, day and time slot",
+          "Recommended day and time slot",
           "A clear quote in euros, excluding and including VAT"
         ]
       },
       {
         "title": "Execution",
-        "body": "Your dedicated cleaner or team begins on the agreed date.",
+        "body": "Our dedicated cleaner or team begins on the agreed date.",
         "points": [
-          "The same people at the same time for every recurring visit",
+          "Professionals briefed in advance on the needs, requirements and details of the job",
           "Eco-responsible products suited to each surface",
           "Keys and badges handled under a documented protocol"
         ]
@@ -47,9 +48,10 @@
         "title": "Review",
         "body": "We check in regularly and adjust the service as your needs evolve.",
         "points": [
-          "Supervisor quality visits",
+          "Supervisor visit and quality check",
           "One point of contact for any request or change",
-          "Holiday and absence cover planned in advance"
+          "A supervisor carries out a final inspection at the end of the job",
+          "Handover of the completed work"
         ]
       }
     ]
@@ -105,6 +107,9 @@
   "cta": {
     "title": "Start with a conversation",
     "body": "Tell us what you need. We will arrange a consultation at a time that suits you.",
-    "primary": { "label": "QUOTE", "href": "/contact" }
+    "primary": {
+      "label": "QUOTE",
+      "href": "/contact"
+    }
   }
 }

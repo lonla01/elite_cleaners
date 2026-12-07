@@ -5,8 +5,8 @@
   },
   "hero": {
     "eyebrow": "Notre méthode",
-    "title": "Un service pensé pour vous, puis tenu dans la durée",
-    "intro": "Pas de formule standard, pas de surprise. Nous prenons le temps de comprendre ce qui compte pour vous, puis nous le faisons de la même manière à chaque passage.",
+    "title": "Un service pensé pour vous, et exécuté en respectant votre confort",
+    "intro": "Pas de formule standard, pas de surprise. Nous prenons le temps de comprendre ce qui compte pour vous, puis nous accomplissons notre mission avec sérénité et diligence.",
     "image": {
       "key": "how-it-works-hero",
       "alt": "Deux fauteuils près de hautes fenêtres à rideaux, dans une résidence privée"
@@ -14,15 +14,16 @@
   },
   "steps": {
     "eyebrow": "Quatre étapes",
-    "title": "Du premier appel à une routine durable",
+    "title": "Du premier appel à la touche finale",
     "items": [
       {
         "title": "Consultation",
-        "body": "Un bref appel, puis une visite de votre logement ou de vos locaux au moment qui vous convient.",
+        "body": "Un appel téléphonique, une visite de votre logement ou de vos locaux au moment qui vous convient.",
         "points": [
-          "Nous évaluons les surfaces, les matériaux et les exigences particulières",
-          "Nous abordons l’accès, les clés, les alarmes et les protocoles de sécurité",
-          "Sans engagement et sans frais pour la visite"
+          "Nous évaluons les surfaces, les matériaux et les besoins du client",
+          "Un état des lieux initial est effectué par un superviseur",
+          "Nous abordons l’accès, les clés et les protocoles de sécurité",
+          "Nous établissons un devis libre de tout engagement et sans frais"
         ]
       },
       {
@@ -30,16 +31,16 @@
         "body": "Sous quelques jours ouvrables, vous recevez une proposition écrite.",
         "points": [
           "Périmètre et liste de contrôle détaillés, pièce par pièce ou zone par zone",
-          "Fréquence, jour et créneau horaire recommandés",
+          "Jour et créneau horaire recommandés",
           "Un devis clair en euros, hors TVA et TVA comprise"
         ]
       },
       {
         "title": "Réalisation",
-        "body": "Votre intervenant ou votre équipe attitrée commence à la date convenue.",
+        "body": "Notre intervenant ou notre équipe attitrée commence à la date convenue.",
         "points": [
-          "Les mêmes personnes, à la même heure, à chaque passage régulier",
-          "Des produits écoresponsables adaptés à chaque surface",
+          "Une équipe de professionnels préalablement informés sur les besoins, exigences et détails de la prestation à réaliser",
+          "Utilisation de produits écoresponsables adaptés à chaque surface",
           "Clés et badges gérés selon un protocole écrit"
         ]
       },
@@ -47,9 +48,10 @@
         "title": "Suivi",
         "body": "Nous faisons régulièrement le point et adaptons le service à l’évolution de vos besoins.",
         "points": [
-          "Visites de contrôle par un superviseur",
+          "Visite et contrôle par un superviseur",
           "Un interlocuteur unique pour toute demande ou modification",
-          "Remplacements pendant les congés et absences prévus à l’avance"
+          "Un état des lieux en fin de chantier est effectué par un superviseur",
+          "Livraison du chantier"
         ]
       }
     ]
