@@ -5,8 +5,8 @@
   },
   "hero": {
     "eyebrow": "How it works",
-    "title": "A service designed around you, then kept consistent",
-    "intro": "No standard packages and no surprises. We take time to understand what matters to you, then deliver it the same way every visit.",
+    "title": "A service designed around you, delivered with your comfort in mind",
+    "intro": "No standard packages and no surprises. We take time to understand what matters to you, then carry out our work calmly and diligently.",
     "image": {
       "key": "how-it-works-hero",
       "alt": "Two armchairs by tall, curtained windows in a private residence"
@@ -14,15 +14,16 @@
   },
   "steps": {
     "eyebrow": "Four steps",
-    "title": "From first call to lasting routine",
+    "title": "From first call to finishing touch",
     "items": [
       {
         "title": "Consultation",
-        "body": "A short call, then a visit to your home or premises at a time that suits you.",
+        "body": "A phone call, then a visit to your home or premises at a time that suits you.",
         "points": [
-          "We assess surfaces, materials and any special requirements",
-          "We discuss access, keys, alarms and security protocols",
-          "No obligation and no charge for the visit"
+          "We assess surfaces, materials and your specific needs",
+          "A supervisor carries out an initial inspection",
+          "We discuss access, keys and security protocols",
+          "We prepare a free quote with no obligation"
         ]
       },
       {
@@ -30,15 +31,15 @@
         "body": "Within a few working days, you receive a written proposal.",
         "points": [
           "Detailed scope and checklist, room by room or zone by zone",
-          "Recommended frequency, day and time slot",
+          "Recommended day and time slot",
           "A clear quote in euros, excluding and including VAT"
         ]
       },
       {
         "title": "Execution",
-        "body": "Your dedicated cleaner or team begins on the agreed date.",
+        "body": "Our dedicated cleaner or team begins on the agreed date.",
         "points": [
-          "The same people at the same time for every recurring visit",
+          "Professionals briefed in advance on the needs, requirements and details of the job",
           "Eco-responsible products suited to each surface",
           "Keys and badges handled under a documented protocol"
         ]
@@ -47,9 +48,10 @@
         "title": "Review",
         "body": "We check in regularly and adjust the service as your needs evolve.",
         "points": [
-          "Supervisor quality visits",
+          "Supervisor visit and quality check",
           "One point of contact for any request or change",
-          "Holiday and absence cover planned in advance"
+          "A supervisor carries out a final inspection at the end of the job",
+          "Handover of the completed work"
         ]
       }
     ]
@@ -83,28 +85,424 @@
   "faq": {
     "eyebrow": "Questions",
     "title": "Frequently asked questions",
-    "items": [
+    "groups": [
       {
-        "question": "Do I need to be at home during the consultation?",
-        "answer": "Ideally yes, or someone who can show us the premises. The visit usually takes 30 to 45 minutes."
+        "title": "About us",
+        "items": [
+          {
+            "question": "Who are you?",
+            "answer": "{companyName} specialises in premium cleaning for private and business clients. We work in private residences, offices, hotels, luxury shops, private jets and yachts, with one standard: a flawless result and complete respect for your interiors."
+          },
+          {
+            "question": "What sets your service apart from standard cleaning?",
+            "answer": "We use products and techniques suited to each material, our teams are trained to handle precious and fragile materials, and every job is overseen by a quality manager. You have a dedicated contact, and the result is checked before we leave."
+          },
+          {
+            "question": "Do you work for both private and business clients?",
+            "answer": "Yes. We work with private clients, companies, hotels, estate agencies, shops and property managers. We also work at private, society and public events. On top of that, we handle more sensitive situations, such as cleaning after a disaster, after a death, or in a home affected by Diogenes syndrome."
+          },
+          {
+            "question": "What do you clean, and where are the limits?",
+            "answer": "We clean practically anything that can be cleaned. It is important not to confuse cleaning with restoring something to new. We treat every type of surface, in every kind of place, from the easiest to reach to the most difficult. Our services also go beyond cleaning: we offer home staging, concierge services and temporary set-ups for private or public events."
+          },
+          {
+            "question": "Which areas do you cover?",
+            "answer": "The whole Grand Duchy of Luxembourg, plus addresses just across the border in neighbouring countries. In some cases we go further for tailored jobs that need specific logistics; please ask us in advance."
+          }
+        ]
       },
       {
-        "question": "What happens when my regular cleaner is on holiday?",
-        "answer": "We let you know in advance and send a trained replacement who has been briefed on your checklist. You can also choose to pause the service."
+        "title": "Your service",
+        "items": [
+          {
+            "question": "Do I need to be there for the consultation?",
+            "answer": "Ideally yes, or someone who can show us around. The visit usually takes 30 to 45 minutes."
+          },
+          {
+            "question": "Do you bring your own products and equipment?",
+            "answer": "Yes. We bring the professional products and equipment suited to the job."
+          },
+          {
+            "question": "How does a first visit work?",
+            "answer": "We start with an inspection together, then agree on priorities and sensitive areas. We then carry out the work, followed by a final quality check."
+          },
+          {
+            "question": "How long does a job take?",
+            "answer": "It depends on the area, the service itself and the condition of what needs cleaning."
+          },
+          {
+            "question": "Is it always the same people?",
+            "answer": "We favour a dedicated team, for continuity, trust and familiarity with your preferences."
+          },
+          {
+            "question": "What happens when my usual cleaner is on holiday?",
+            "answer": "We let you know in advance and send a trained replacement who has been briefed on your checklist. You can also choose to pause the service."
+          },
+          {
+            "question": "What should I do before a visit?",
+            "answer": "Put away fragile or valuable personal items, clear access to the areas to be treated, and tell us about anything that needs attention (delicate materials, pets, allergies)."
+          },
+          {
+            "question": "What happens if you are running late or something comes up?",
+            "answer": "We let you know straight away, then reschedule or adjust the visit to suit you."
+          },
+          {
+            "question": "How far in advance should I book?",
+            "answer": "We recommend booking at least 10 days ahead, and more in high season. Urgent jobs are possible depending on availability."
+          }
+        ]
       },
       {
-        "question": "Do you bring your own products and equipment?",
-        "answer": "Yes. We bring professional, eco-responsible products and equipment. If you prefer specific products for certain surfaces, we are happy to use them."
+        "title": "Quotes, pricing and payment",
+        "items": [
+          {
+            "question": "How do I get a quote?",
+            "answer": "Through the online form, by phone or by email. For an accurate quote, we may ask for photos or arrange a visit first. The quote and the visit are free."
+          },
+          {
+            "question": "How are your prices calculated?",
+            "answer": "Based on the area, the condition of the property, the materials, how often we visit, access and the level of finish required. For textiles, the price depends on the type, size, number of seats and how soiled they are."
+          },
+          {
+            "question": "Do you offer packages or subscriptions?",
+            "answer": "Yes, tailored plans: weekly, fortnightly or monthly upkeep, or an annual contract for businesses."
+          },
+          {
+            "question": "Are there hidden costs beyond what is on the quote?",
+            "answer": "No. The quote sets out the service, the duration and the price. Any extra (complex stain removal, difficult access) is agreed with you before the work starts."
+          },
+          {
+            "question": "Are the prices on your quotes negotiable?",
+            "answer": "No. Once a quote has been sent, we do not change its price. The reason is simple: we never cut our staff's pay, and we keep our prices fair and in line with the services we provide. Only clear evidence that the job or the working conditions have changed can lead to a price review."
+          },
+          {
+            "question": "Until when can I cancel a booking free of charge?",
+            "answer": "You have 48 hours from when the appointment confirmation is sent (the date and time it was sent apply). After that, any cancellation is charged at 50% of the price of the service, as compensation."
+          },
+          {
+            "question": "How can I pay?",
+            "answer": "By bank transfer, card or cash. Businesses can be invoiced on 30-day terms."
+          },
+          {
+            "question": "Do you ask for a deposit?",
+            "answer": "Yes, always. Once you accept the quote in writing, a 50% deposit is payable by bank transfer or through our online platform. The booking is confirmed only when the deposit is received."
+          },
+          {
+            "question": "Can I get a tax benefit?",
+            "answer": "We provide a tax certificate on request once the invoice is paid. We do not give tax advice, as it is outside our expertise. Please check with a certified accountant or on the official website of your country's tax authority."
+          }
+        ]
       },
       {
-        "question": "Which areas do you cover?",
-        "answer": "We work throughout the Grand Duchy, in all twelve cantons. Cross-border locations can be considered on request."
+        "title": "Trust and security",
+        "items": [
+          {
+            "question": "What happens if something is damaged during your visit?",
+            "answer": "We support you throughout the process, with two options. First option: a claim is filed with our insurer and an assessment is carried out. An expert appointed by the insurer assesses the damage by comparing the item's original condition with its condition after the incident. The expert uses its market value, taking wear and year of purchase into account, not its retail value; you will be asked for proof of purchase so that compensation is as fair as possible. Second option: we make you an amicable compensation offer. This is a voluntary gesture on our part and cannot be required."
+          },
+          {
+            "question": "Are your teams officially employed and insured?",
+            "answer": "Yes. All our cleaners are salaried, officially declared and covered by our professional liability insurance."
+          },
+          {
+            "question": "How do you recruit your staff?",
+            "answer": "Through a thorough process: interviews, reference checks, background checks and in-house training in premium standards."
+          },
+          {
+            "question": "Are my keys and access codes safe?",
+            "answer": "Yes. They are stored securely and never linked to your address. Every handover is logged."
+          },
+          {
+            "question": "Do you respect the privacy of my home?",
+            "answer": "Absolutely. Our teams are bound by a confidentiality agreement. No photos are taken without your written consent."
+          },
+          {
+            "question": "Can you work around children or pets?",
+            "answer": "Yes. Our products are chosen for their safety, and we adapt our methods to your household."
+          },
+          {
+            "question": "Are the products you use safe for my health?",
+            "answer": "We favour high-quality professional products, mostly eco-labelled and hypoallergenic. A technical data sheet is available on request. We use biodegradable products, water-saving methods and reusable microfibre cloths to reduce waste. We can also adapt our range: fragrance-free, free of major allergens or hypoallergenic."
+          }
+        ]
+      },
+      {
+        "title": "Upholstery and soft furnishings",
+        "items": [
+          {
+            "question": "Which soft furnishings do you clean?",
+            "answer": "Sofas, armchairs, chairs, banquettes, headboards, mattresses, rugs, carpets, curtains, sheers, drapes, cushions and boat seats."
+          },
+          {
+            "question": "Which materials do you treat?",
+            "answer": "Except for viscose, we treat cotton, linen, wool, silk, velvet, microfibre, polyester, chenille, Alcantara and jacquard fabrics, leather and faux leather (with a dedicated protocol), as well as technical fabrics and couture upholstery fabrics."
+          },
+          {
+            "question": "How can I tell what my furniture is made of?",
+            "answer": "Check the label, usually under a cushion or under the seat: it shows the care codes. If in doubt, send us a photo; we always identify the material before any treatment."
+          },
+          {
+            "question": "What do the care codes W, S, WS and X mean?",
+            "answer": "W: can be cleaned with water. S: dry cleaning only (solvents). WS: both methods are possible. X: vacuuming or brushing only, no liquid products."
+          },
+          {
+            "question": "Which cleaning methods do you use?",
+            "answer": "Depending on the material: hot water extraction, wet or dry steam, low-moisture shampooing, dry cleaning with foam or powder, and spot cleaning. We always test the product on a hidden area before starting."
+          },
+          {
+            "question": "Do you clean on site or in a workshop?",
+            "answer": "Both are possible. Sofas, armchairs and mattresses are cleaned on site. Large rugs, delicate curtains and precious pieces can be taken to our workshop."
+          },
+          {
+            "question": "Why have your soft furnishings cleaned regularly?",
+            "answer": "To remove dust mites, allergens, bacteria, odours and ingrained dust, extend the life of the fabric and keep it looking good and comfortable."
+          },
+          {
+            "question": "How often should sofas and armchairs be cleaned?",
+            "answer": "We recommend a professional clean once a year, or every 6 months with pets, children, allergies or heavy use."
+          },
+          {
+            "question": "How long does my sofa take to dry?",
+            "answer": "Depending on the method and the material, it takes 2 to 12 hours with our low-moisture techniques. We recommend airing the room."
+          },
+          {
+            "question": "Can you remove every stain?",
+            "answer": "We get excellent results on most stains: wine, coffee, grease, ink, make-up, pet urine. However, some old or ingrained stains, or stains already treated with the wrong products, may remain partly visible. We tell you honestly, before and during the job."
+          },
+          {
+            "question": "Can you clean a velvet sofa?",
+            "answer": "Yes, but velvet is delicate. We use specific low-moisture techniques and brush with the pile to keep its look and softness."
+          },
+          {
+            "question": "What about silk or very precious fabrics?",
+            "answer": "These materials need to be assessed first. In some cases, dry cleaning or a workshop treatment is better. We never start a risky treatment without telling you."
+          },
+          {
+            "question": "Can you clean a leather sofa?",
+            "answer": "Yes, with a dedicated protocol: gentle cleaning, conditioning and protection. The leather regains its suppleness and shine, and cracking is prevented."
+          },
+          {
+            "question": "My sofa has removable covers. Should I machine-wash them?",
+            "answer": "Not necessarily: some covers shrink or lose their shape. We assess the best option and tell you if they are washable."
+          },
+          {
+            "question": "My sofa smells (smoke, pets, damp). Can it be treated?",
+            "answer": "Yes, in most cases. We carry out a deep deodorising treatment. Very ingrained odours may need several sessions."
+          },
+          {
+            "question": "Could cleaning fade my fabric?",
+            "answer": "We always test colour fastness before treating. If there is a real risk, we adapt the method or advise against the treatment."
+          },
+          {
+            "question": "Does cleaning change the look or feel of the fabric?",
+            "answer": "No. On the contrary, a professional clean brings the fabric back to life. On some materials, the fabric may feel slightly different as it dries; this disappears after brushing."
+          }
+        ]
+      },
+      {
+        "title": "Mattresses",
+        "items": [
+          {
+            "question": "Why clean a mattress?",
+            "answer": "A mattress builds up sweat, dead skin, dust mites and bacteria. Cleaning it improves sleep hygiene and eases allergies."
+          },
+          {
+            "question": "How do you clean a mattress?",
+            "answer": "With high-power vacuuming, an anti-dust-mite treatment, spot cleaning and, if needed, light hot water extraction. The mattress is then dried carefully."
+          },
+          {
+            "question": "How long before I can sleep on it?",
+            "answer": "Usually 3 to 6 hours, depending on the mattress and the method. We suggest booking the job during the day."
+          },
+          {
+            "question": "Do you treat memory foam or latex mattresses?",
+            "answer": "Yes, with very low-moisture methods, because these materials absorb water easily."
+          },
+          {
+            "question": "How often should a mattress be cleaned?",
+            "answer": "At least once a year, and twice a year with allergies or asthma."
+          }
+        ]
+      },
+      {
+        "title": "Rugs and carpets",
+        "items": [
+          {
+            "question": "Do you clean oriental, antique and silk rugs?",
+            "answer": "Yes. These precious pieces get a specific treatment, often in our workshop: deep dusting, gentle washing and controlled drying."
+          },
+          {
+            "question": "Do you collect rugs from my home?",
+            "answer": "Yes, we offer collection and delivery, with protection during transport."
+          },
+          {
+            "question": "How long does a workshop rug clean take?",
+            "answer": "Usually 5 to 10 days including drying, sometimes more depending on the size of the rug. Precious pieces may take longer."
+          },
+          {
+            "question": "Can I clean a wool rug with hot water?",
+            "answer": "Not without care. Too high a temperature or the wrong product can cause shrinking, felting or colour bleeding. That is why professional treatment is better."
+          },
+          {
+            "question": "Can you clean fitted carpet in place?",
+            "answer": "Yes, with hot water extraction, steam cleaning or low-moisture shampooing, depending on the fibre."
+          },
+          {
+            "question": "Can you repair or revive a damaged rug?",
+            "answer": "We offer colour revival and moth treatment. Weaving repairs are handled by a partner craftsperson."
+          }
+        ]
+      },
+      {
+        "title": "Curtains",
+        "items": [
+          {
+            "question": "Do curtains need to be taken down to be cleaned?",
+            "answer": "It depends on the material and the lining. We can treat them in place without taking them down (steam or dry cleaning), or take them down and rehang them after a workshop treatment."
+          },
+          {
+            "question": "Do you offer a take-down and rehanging service?",
+            "answer": "Yes, with pressing and re-pleating."
+          },
+          {
+            "question": "Can you clean lined, embroidered or silk curtains?",
+            "answer": "Yes. After an inspection, we choose a suitable treatment, often dry cleaning, to avoid shrinking and damage to embroidery or linings."
+          },
+          {
+            "question": "Could the curtains shrink?",
+            "answer": "With the right professional treatment, the risk is minimal. We always explain the limits before starting."
+          }
+        ]
+      },
+      {
+        "title": "Fabric protection",
+        "items": [
+          {
+            "question": "Do you offer a protective treatment?",
+            "answer": "Yes, a water- and stain-repellent treatment (a textile protector) that limits how much liquid is absorbed and makes everyday care easier."
+          },
+          {
+            "question": "How long does the protection last?",
+            "answer": "On average 12 to 24 months, depending on use and how often the fabric is cleaned."
+          },
+          {
+            "question": "Does the protection change the look or breathability of the fabric?",
+            "answer": "No. The treatment is invisible, the fabric feels the same and it stays breathable."
+          }
+        ]
+      },
+      {
+        "title": "Guarantees and satisfaction",
+        "items": [
+          {
+            "question": "What guarantee do you offer on your work?",
+            "answer": "We guarantee the quality of our work. If something is not right, let us know within 48 hours and we will come back to fix it at no extra cost."
+          },
+          {
+            "question": "What if I am not satisfied?",
+            "answer": "Contact us by phone or email, with photos. We look into it and get back to you within 48 hours to review the situation and take the necessary steps."
+          },
+          {
+            "question": "Can you guarantee a 100% result on stains?",
+            "answer": "We commit to carrying out the work to professional standards. The result depends on the type of stain, its age and any earlier treatment. We tell you honestly how likely it is to succeed."
+          },
+          {
+            "question": "If some stains do not come out, can the invoice be reduced?",
+            "answer": "No. The quoted price always allows for the possibility that some stains will not come out, so the invoice matches the quote. Depending on where a stain comes from and how long it has been on the surface or material, we cannot always guarantee the result."
+          },
+          {
+            "question": "Are you responsible if a fabric is already weakened?",
+            "answer": "We assess its condition before starting. If there is a risk (worn fabric, unstable colours), we tell you and, if needed, ask you to approve the treatment in writing."
+          },
+          {
+            "question": "How can I give feedback?",
+            "answer": "After each job, we send you a short questionnaire. You can also write to us directly. Your feedback helps us improve."
+          }
+        ]
+      },
+      {
+        "title": "Businesses",
+        "items": [
+          {
+            "question": "Can you work outside our opening hours?",
+            "answer": "Yes: early in the morning, in the evening, at night or at weekends, so your business is not disrupted. We work 7 days a week, including public holidays."
+          },
+          {
+            "question": "Do you offer maintenance contracts?",
+            "answer": "Yes, with detailed specifications, quality indicators and regular audits."
+          },
+          {
+            "question": "Can you clean the textiles of a hotel or restaurant?",
+            "answer": "Yes: armchairs, banquettes, carpets, curtains, chairs. We plan the work zone by zone to keep disruption to your guests to a minimum."
+          },
+          {
+            "question": "Do you provide documents for my audits or certifications?",
+            "answer": "Yes: job reports, product data sheets and insurance certificates."
+          },
+          {
+            "question": "Do you have business references?",
+            "answer": "Yes, available on request, while respecting our clients' confidentiality."
+          }
+        ]
+      },
+      {
+        "title": "Special situations",
+        "items": [
+          {
+            "question": "Do you work after water damage, a fire or another disaster?",
+            "answer": "Yes, on the affected textiles and surfaces, in coordination with your insurer if needed. We can provide a detailed report."
+          },
+          {
+            "question": "Can you treat mould on textiles?",
+            "answer": "Yes, with a specific disinfection protocol. If the mould has gone deep, we tell you honestly whether the textile can be saved."
+          },
+          {
+            "question": "Can you clean textiles after a death or in unsanitary conditions?",
+            "answer": "Yes, discreetly and in line with health and safety rules."
+          },
+          {
+            "question": "Do you work before a move or a property sale?",
+            "answer": "Yes. It is the ideal time to show your property at its best or get your rental deposit back. We offer dedicated packages."
+          },
+          {
+            "question": "Can you work in a second home or a holiday let?",
+            "answer": "Yes, with flexible plans between stays and a full refresh before your guests arrive."
+          }
+        ]
+      },
+      {
+        "title": "Contact us",
+        "items": [
+          {
+            "question": "How can I reach you?",
+            "answer": "By phone on {phone}, by email at {email} or through the online form. We reply within 24 working hours."
+          },
+          {
+            "question": "What are your hours?",
+            "answer": "Every day, from 7:00 to 22:00 without a break. Visits outside these hours can be arranged."
+          },
+          {
+            "question": "Do you have an emergency service?",
+            "answer": "Yes, for urgent situations: water damage, a major stain before an event, and so on."
+          }
+        ]
       }
     ]
   },
   "cta": {
     "title": "Start with a conversation",
     "body": "Tell us what you need. We will arrange a consultation at a time that suits you.",
-    "primary": { "label": "QUOTE", "href": "/contact" }
+    "primary": {
+      "label": "QUOTE",
+      "href": "/contact"
+    },
+    "extra": {
+      "title": "Tell us what you think",
+      "body": "Your feedback and suggestions matter. We listen carefully to everything you share with us, so we can improve the quality of our services and sometimes even adapt them.",
+      "link": {
+        "label": "Your feedback",
+        "href": "/feedback"
+      }
+    }
   }
 }

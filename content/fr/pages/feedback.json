@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "title": "Votre avis",
+    "description": "Partagez votre expérience de nos services de nettoyage au Luxembourg. Vos avis et suggestions nous aident à progresser."
+  },
+  "hero": {
+    "eyebrow": "Votre avis",
+    "title": "Donnez-nous votre avis",
+    "intro": "Un compliment, une remarque, une idée ? Notre équipe lit chaque message, et vos retours nous aident à mieux vous servir.",
+    "image": {
+      "key": "testimonials-hero",
+      "alt": "Un salon calme et épuré, avec un fauteuil et un parquet chaleureux"
+    }
+  },
+  "form": {
+    "title": "Partagez votre expérience",
+    "intro": "Les champs facultatifs peuvent rester vides. Nous n’utilisons vos coordonnées que pour traiter votre avis."
+  }
+}

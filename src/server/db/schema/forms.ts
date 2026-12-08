@@ -1,6 +1,7 @@
 import { sql } from "drizzle-orm";
 import {
   bigint,
+  check,
   index,
   integer,
   jsonb,
@@ -88,6 +89,31 @@ export const jobApplications = pgTable(
     consentVersion: text().notNull(),
   },
   (t) => [index().on(t.createdAt)],
+);
+
+export const feedbackStatus = pgEnum("feedback_status", ["new", "read", "archived"]);
+
+/** Customer feedback from the public feedback form. */
+export const feedback = pgTable(
+  "feedback",
+  {
+    id: uuid().primaryKey().defaultRandom(),
+    createdAt: createdAt(),
+    status: feedbackStatus().notNull().default("new"),
+    locale: text().notNull(),
+    name: text().notNull(),
+    email: text().notNull(),
+    /** Overall rating from 1 to 5, or null when the visitor gave none. */
+    rating: integer(),
+    message: text().notNull(),
+    consentAt: timestamp({ withTimezone: true }).notNull(),
+    consentVersion: text().notNull(),
+  },
+  (t) => [
+    index().on(t.createdAt),
+    index().on(t.status),
+    check("feedback_rating_range", sql`${t.rating} between 1 and 5`),
+  ],
 );
 
 /** Fixed-window counters for rate limiting. Keys contain a hash, never a raw IP address. */

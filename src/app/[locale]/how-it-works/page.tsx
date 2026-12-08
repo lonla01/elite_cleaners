@@ -1,12 +1,16 @@
 import type { Metadata } from "next";
 import type { Locale } from "@/config/locales";
 import { getHowItWorksPage } from "@/content";
+import { companyTokens, fillTokens } from "@/content/tokens";
+import { siteConfig } from "@/config/site";
 import { buildMetadata } from "@/i18n/metadata";
+import { getCompany } from "@/server/company";
 import {
   Container,
   CtaBand,
   FaqList,
   FeatureGrid,
+  Heading,
   PageHero,
   Section,
   SectionHeader,
@@ -23,7 +27,9 @@ export async function generateMetadata({
 
 export default async function HowItWorksPage({ params }: PageProps<"/[locale]/how-it-works">) {
   const locale = (await params).locale as Locale;
-  const page = await getHowItWorksPage(locale);
+  const [page, company] = await Promise.all([getHowItWorksPage(locale), getCompany()]);
+  const tokens = companyTokens(company, siteConfig.url);
+  const fill = (text: string) => fillTokens(text, tokens);
 
   return (
     <main id="main">
@@ -52,8 +58,21 @@ export default async function HowItWorksPage({ params }: PageProps<"/[locale]/ho
           <div className="lg:col-span-4">
             <SectionHeader eyebrow={page.faq.eyebrow} title={page.faq.title} />
           </div>
-          <div className="lg:col-span-8">
-            <FaqList items={page.faq.items} />
+          <div className="space-y-14 lg:col-span-8">
+            {page.faq.groups.map((group) => (
+              <div key={group.title} className="space-y-4">
+                <Heading as="h3" size="h3">
+                  {group.title}
+                </Heading>
+                <FaqList
+                  headingLevel="h4"
+                  items={group.items.map((item) => ({
+                    question: fill(item.question),
+                    answer: fill(item.answer),
+                  }))}
+                />
+              </div>
+            ))}
           </div>
         </Container>
       </Section>

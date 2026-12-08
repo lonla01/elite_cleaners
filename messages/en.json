@@ -53,7 +53,8 @@
     "megaPromoTitle": "Not sure what you need?",
     "megaPromoBody": "Describe your home or premises and we will recommend the right service.",
     "requestQuote": "Request a quote",
-    "language": "Language"
+    "language": "Language",
+    "feedback": "Your feedback"
   },
   "Carousel": {
     "label": "Featured services",
@@ -135,14 +136,17 @@
       "languages": "Languages you speak",
       "availability": "Availability",
       "cv": "CV",
-      "consent": "Privacy"
+      "consent": "Privacy",
+      "rating": "Overall rating",
+      "feedback": "Your feedback"
     },
     "hints": {
       "phone": "Include the country code if you are not in Luxembourg, e.g. +33.",
       "message": "Size of the premises, how often you need us, any special requirements or access constraints.",
       "location": "For example Strassen, or L-1234.",
       "cv": "Optional. PDF or Word, up to 5 MB.",
-      "languages": "Select all that apply."
+      "languages": "Select all that apply.",
+      "feedback": "What you liked, what we could do better, or a service you would like us to offer."
     },
     "options": {
       "serviceNotSure": "Not sure yet: please advise me",
@@ -175,10 +179,18 @@
         "evenings": "Evenings",
         "weekends": "Weekends",
         "flexible": "Flexible"
+      },
+      "rating": {
+        "5": "Excellent",
+        "4": "Very good",
+        "3": "Fair",
+        "2": "Disappointing",
+        "1": "Very disappointing"
       }
     },
     "consent": "I have read the <link>privacy policy</link> and agree that my data is used to answer my request.",
     "consentCareers": "I have read the <link>privacy policy</link> and agree that my application is processed for recruitment purposes.",
+    "consentFeedback": "I have read the <link>privacy policy</link> and agree that my details are used to handle my feedback.",
     "errors": {
       "summary": "Please check the highlighted fields.",
       "required": "This field is required.",
@@ -214,6 +226,11 @@
     "successTitle": "Thank you for your application",
     "successBody": "We have sent a confirmation to your email address. If your profile matches an opening, we will call you to arrange an interview."
   },
+  "Feedback": {
+    "submit": "Send my feedback",
+    "successTitle": "Thank you for your feedback",
+    "successBody": "We read every message carefully. If you asked us a question, we will reply by email."
+  },
   "Emails": {
     "leadConfirmation": {
       "subject": "We have received your request · {company}",
@@ -244,6 +261,20 @@
       "intro": "A candidate applied through the careers page.",
       "reference": "Reference",
       "cvHint": "The CV, if any, is stored securely and will be available in the back office."
+    },
+    "feedbackConfirmation": {
+      "subject": "Thank you for your feedback · {company}",
+      "heading": "Thank you, {name}",
+      "received": "We have received your feedback. We read every message carefully and will get back to you if needed.",
+      "summary": "Here is a copy of your message:",
+      "signature": "Kind regards,\nThe {company} team"
+    },
+    "feedbackNotification": {
+      "subject": "New feedback from {name}",
+      "heading": "New customer feedback",
+      "intro": "A visitor submitted the feedback form on the website ({locale}).",
+      "reference": "Reference",
+      "replyHint": "Reply to this email to answer the visitor directly."
     }
   }
 }

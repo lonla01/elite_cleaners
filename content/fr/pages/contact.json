@@ -16,7 +16,7 @@
     "title": "Demander un devis",
     "intro": "Les champs facultatifs peuvent rester vides. Plus vous nous en dites, plus notre première réponse sera précise."
   },
-  "hours": "[Du lundi au vendredi, de 8 h à 18 h]",
+  "hours": "Tous les jours, de 7 h à 22 h",
   "next": {
     "title": "La suite",
     "steps": [

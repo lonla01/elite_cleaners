@@ -65,6 +65,8 @@ const ctaSchema = z.object({
   body: z.string(),
   primary: linkSchema,
   secondary: linkSchema.optional(),
+  /** Optional second block under the main call to action, e.g. an invitation to give feedback. */
+  extra: z.object({ title: z.string(), body: z.string(), link: linkSchema }).optional(),
 });
 
 const sectionIntroSchema = z.object({
@@ -195,7 +197,9 @@ export const howItWorksPageSchema = z.object({
   hero: sectionIntroSchema.extend({ image: imageRefSchema }),
   steps: sectionIntroSchema.extend({ items: z.array(stepSchema) }),
   promises: sectionIntroSchema.extend({ items: z.array(featureSchema) }),
-  faq: sectionIntroSchema.extend({ items: z.array(faqItemSchema) }),
+  faq: sectionIntroSchema.extend({
+    groups: z.array(z.object({ title: z.string(), items: z.array(faqItemSchema).min(1) })).min(1),
+  }),
   cta: ctaSchema,
 });
 export type HowItWorksPage = z.infer<typeof howItWorksPageSchema>;
@@ -277,6 +281,13 @@ export const contactPageSchema = z.object({
   next: sectionIntroSchema.extend({ steps: z.array(stepSchema).min(1) }),
 });
 export type ContactPage = z.infer<typeof contactPageSchema>;
+
+export const feedbackPageSchema = z.object({
+  meta: metaSchema,
+  hero: sectionIntroSchema.extend({ image: imageRefSchema }),
+  form: sectionIntroSchema,
+});
+export type FeedbackPage = z.infer<typeof feedbackPageSchema>;
 
 export const careersPageSchema = z.object({
   meta: metaSchema,

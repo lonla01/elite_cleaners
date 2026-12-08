@@ -2,7 +2,7 @@ import "server-only";
 import { getTranslations } from "next-intl/server";
 import { localeDefinitions, type Locale } from "@/config/locales";
 import type { CompanyDetails } from "@/config/company";
-import type { CareersInput, ContactInput } from "@/server/forms/schemas";
+import type { CareersInput, ContactInput, FeedbackInput } from "@/server/forms/schemas";
 import { renderEmail } from "./layout";
 import type { EmailMessage } from "./providers";
 
@@ -13,6 +13,7 @@ import type { EmailMessage } from "./providers";
 
 type Lead = ContactInput & { id: string; locale: Locale; serviceTitle?: string };
 type Application = CareersInput & { id: string; locale: Locale; cvFilename?: string };
+type Feedback = FeedbackInput & { id: string; locale: Locale };
 
 async function labels(locale: Locale) {
   const [fields, options] = await Promise.all([
@@ -151,5 +152,67 @@ export async function applicationNotificationEmail(
     html,
     text,
     replyTo: application.email,
+  };
+}
+
+async function feedbackDetails(entry: Feedback, locale: Locale): Promise<[string, string][]> {
+  const { fields, options } = await labels(locale);
+  const rows: [string, string | undefined][] = [
+    [fields("name"), entry.name],
+    [fields("email"), entry.email],
+    [fields("rating"), entry.rating && options(`rating.${entry.rating}`)],
+    [fields("feedback"), entry.message],
+  ];
+  return rows.filter((row): row is [string, string] => !!row[1]);
+}
+
+export async function feedbackConfirmationEmail(
+  entry: Feedback,
+  company: CompanyDetails,
+): Promise<EmailMessage> {
+  const t = await getTranslations({
+    locale: entry.locale,
+    namespace: "Emails.feedbackConfirmation",
+  });
+  const { html, text } = renderEmail(
+    {
+      lang: localeDefinitions[entry.locale].hreflang,
+      heading: t("heading", { name: entry.name }),
+      paragraphs: [t("received"), t("summary")],
+      details: await feedbackDetails(entry, entry.locale),
+      signature: [t("signature", { company: company.name })],
+    },
+    company,
+  );
+  return {
+    to: entry.email,
+    subject: t("subject", { company: company.name }),
+    html,
+    text,
+    replyTo: company.email,
+  };
+}
+
+export async function feedbackNotificationEmail(
+  entry: Feedback,
+  company: CompanyDetails,
+): Promise<EmailMessage> {
+  const t = await getTranslations({ locale: "en", namespace: "Emails.feedbackNotification" });
+  const { html, text } = renderEmail(
+    {
+      lang: "en",
+      heading: t("heading"),
+      paragraphs: [t("intro", { locale: localeDefinitions[entry.locale].label })],
+      details: [...(await feedbackDetails(entry, "en")), [t("reference"), entry.id]],
+      signature: [t("replyHint")],
+    },
+    company,
+  );
+  return {
+    to: company.notificationEmail,
+    subject: t("subject", { name: entry.name }),
+    html,
+    text,
+    replyTo: entry.email,
   };
 }

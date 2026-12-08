@@ -20,7 +20,7 @@ export const companyDefaults = {
   },
   phone: "+352 00 00 00 00",
   whatsapp: "+352 000 000 000",
-  email: "[contact@example.lu]",
+  email: "info@klelitecleaners.com",
   /** Receives notifications for new leads and job applications. */
   notificationEmail: "[leads@example.lu]",
   rcsNumber: "B000000",
@@ -33,7 +33,7 @@ export const companyDefaults = {
     linkedin: "",
     instagram: "",
   },
-  openingHours: "Mo-Fr 08:00-18:00",
+  openingHours: "Mo-Su 07:00-22:00",
 } as const;
 
 export type CompanyDetails = typeof companyDefaults;

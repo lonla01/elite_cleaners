@@ -38,7 +38,8 @@
     "megaPromoTitle": "Vous hésitez ?",
     "megaPromoBody": "Décrivez votre logement ou vos locaux, nous vous recommanderons le service adapté.",
     "requestQuote": "Demander un devis",
-    "language": "Langue"
+    "language": "Langue",
+    "feedback": "Votre avis"
   },
   "Carousel": {
     "label": "Services à la une",
@@ -120,14 +121,17 @@
       "languages": "Langues parlées",
       "availability": "Disponibilités",
       "cv": "CV",
-      "consent": "Confidentialité"
+      "consent": "Confidentialité",
+      "rating": "Appréciation globale",
+      "feedback": "Votre avis"
     },
     "hints": {
       "phone": "Indiquez l’indicatif du pays si vous n’êtes pas au Luxembourg, par exemple +33.",
       "message": "Surface des locaux, fréquence souhaitée, exigences particulières ou contraintes d’accès.",
       "location": "Par exemple Strassen, ou L-1234.",
       "cv": "Facultatif. PDF ou Word, 5 Mo maximum.",
-      "languages": "Sélectionnez toutes les langues concernées."
+      "languages": "Sélectionnez toutes les langues concernées.",
+      "feedback": "Ce qui vous a plu, ce que nous pourrions améliorer, ou un service que vous aimeriez nous voir proposer."
     },
     "options": {
       "serviceNotSure": "Je ne sais pas encore : conseillez-moi",
@@ -160,10 +164,18 @@
         "evenings": "Soirées",
         "weekends": "Week-ends",
         "flexible": "Flexible"
+      },
+      "rating": {
+        "5": "Excellent",
+        "4": "Très bien",
+        "3": "Correct",
+        "2": "Décevant",
+        "1": "Très décevant"
       }
     },
     "consent": "J’ai lu la <link>politique de confidentialité</link> et j’accepte que mes données soient utilisées pour répondre à ma demande.",
     "consentCareers": "J’ai lu la <link>politique de confidentialité</link> et j’accepte que ma candidature soit traitée à des fins de recrutement.",
+    "consentFeedback": "J’ai lu la <link>politique de confidentialité</link> et j’accepte que mes données soient utilisées pour traiter mon avis.",
     "errors": {
       "summary": "Veuillez vérifier les champs signalés.",
       "required": "Ce champ est obligatoire.",
@@ -199,6 +211,11 @@
     "successTitle": "Merci pour votre candidature",
     "successBody": "Nous vous avons envoyé une confirmation par e-mail. Si votre profil correspond à un poste à pourvoir, nous vous appellerons pour convenir d’un entretien."
   },
+  "Feedback": {
+    "submit": "Envoyer mon avis",
+    "successTitle": "Merci pour votre avis",
+    "successBody": "Nous lisons chaque message avec attention. Si vous nous avez posé une question, nous vous répondrons par e-mail."
+  },
   "Emails": {
     "leadConfirmation": {
       "subject": "Nous avons bien reçu votre demande · {company}",
@@ -214,6 +231,13 @@
       "received": "Nous avons bien reçu votre candidature.",
       "next": "Nous étudions chaque candidature. Si votre profil correspond à un poste à pourvoir, nous vous appellerons pour convenir d’un entretien.",
       "summary": "Voici une copie de votre candidature :",
+      "signature": "Bien cordialement,\nL’équipe {company}"
+    },
+    "feedbackConfirmation": {
+      "subject": "Merci pour votre avis · {company}",
+      "heading": "Merci, {name}",
+      "received": "Nous avons bien reçu votre avis. Nous lisons chaque message avec attention et reviendrons vers vous si nécessaire.",
+      "summary": "Voici une copie de votre message :",
       "signature": "Bien cordialement,\nL’équipe {company}"
     }
   }

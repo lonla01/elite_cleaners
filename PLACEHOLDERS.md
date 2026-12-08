@@ -10,7 +10,8 @@ Defaults are in `src/config/company.ts`. From milestone 6, edit them in **/admin
 - [x] Legal name: KLELITECLEANERS Luxembourg S.à r.l.
 - [ ] Tagline
 - [ ] Registered address (street, L-postcode, city)
-- [ ] Phone (+352), WhatsApp number, contact email, lead notification email
+- [x] Contact email: info@klelitecleaners.com
+- [ ] Phone (+352), WhatsApp number, lead notification email
 - [ ] RCS number, business permit (autorisation d'établissement) number, VAT number (LU…)
 - [ ] IBAN / BIC
 - [ ] Year founded
@@ -80,7 +81,7 @@ space on the left for the text. After replacing files, bump `imageVersion` in
 | `services-hero.webp`                        | 2560×1600 | Services overview                     | [Pexels 10557898](https://www.pexels.com/photo/10557898/) |
 | `areas-hero.webp`                           | 2560×1600 | Areas we serve                        | [Pexels 32224979](https://www.pexels.com/photo/32224979/) |
 | `careers-hero.webp`                         | 2560×1600 | Careers                               | [Pexels 6197108](https://www.pexels.com/photo/6197108/)   |
-| `testimonials-hero.webp`                    | 2560×1600 | Testimonials                          | [Pexels 6615908](https://www.pexels.com/photo/6615908/)   |
+| `testimonials-hero.webp`                    | 2560×1600 | Testimonials, Feedback                | [Pexels 6615908](https://www.pexels.com/photo/6615908/)   |
 | `contact-hero.webp`                         | 2560×1600 | Contact                               | [Pexels 12277631](https://www.pexels.com/photo/12277631/) |
 | `commune-hero.webp`                         | 2560×1600 | Every commune page                    | [Pexels 19909061](https://www.pexels.com/photo/19909061/) |
 | `legal-hero.webp`                           | 2560×1600 | Privacy, cookies, legal notice        | [Pexels 6615805](https://www.pexels.com/photo/6615805/)   |
@@ -96,8 +97,12 @@ Photos of real staff or clients need their written consent (GDPR / image rights)
       response times, partners, products) against what the company actually does.
 - [ ] `communes/*.json`: local descriptions for the 6 starter areas. Check that they match
       where the company really works; add communes by adding an id to `content/communes.json`.
-- [ ] `pages/contact.json`: displayed opening hours `[Monday to Friday, 8:00 to 18:00]`.
+- [x] `pages/contact.json`: opening hours set to every day, 7:00 to 22:00 (also `openingHours`
+      in `src/config/company.ts`, used in structured data).
 - [ ] `pages/careers.json`: `[collective agreement]` wording for employment conditions.
+- [ ] `pages/feedback.json`: the feedback page reuses the testimonials hero photo; give it its
+      own photo if wanted. Submissions are stored in the `feedback` table; the admin list comes
+      with milestone 6.
 
 ## Legal pages (in `content/en/pages/`) — to review with a lawyer
 
@@ -113,6 +118,23 @@ review" notice until its `reviewed` field is set to `true`. Company details (`{l
       provider name and address.
 - [ ] When the privacy policy changes materially, update its `updated` date and
       `privacyNoticeVersion` in `src/config/legal.ts` (stored with each lead and application).
+
+## How it works FAQ (in `content/<locale>/pages/how-it-works.json`) — to validate
+
+The 84 questions come from the owner, in French; the English is a translation. The company
+name, phone and email are filled in from the settings (`{companyName}`, `{phone}`, `{email}`).
+
+- [ ] Check every commercial and legal answer with a lawyer, and keep it in line with the
+      general terms (CGV) once they exist: 50 % deposit on acceptance, cancellation (free for 48
+      hours after the appointment confirmation is sent, then 50 % charged), damage and insurance
+      procedure, non-negotiable prices, stains not giving a right to a reduction, 48-hour
+      satisfaction guarantee, 30-day payment terms for businesses.
+- [x] Cancellation wording confirmed by the owner (08/12/2026).
+- [ ] Recruitment: confirm that background checks are actually carried out (owner marked
+      it "à adapter").
+- [ ] Claims to confirm: workshop for rugs and curtains, rug collection and delivery, partner
+      weaving craftsperson, feedback questionnaire after each job, online payment platform,
+      card and cash payments.
 
 ## French translation
 

@@ -150,3 +150,65 @@ test.describe("careers form", () => {
     );
   });
 });
+
+test.describe("feedback form", () => {
+  async function fillFeedback(page: Page, email: string) {
+    await page.getByLabel("Full name").fill("Test Client");
+    await page.getByLabel("Email address").fill(email);
+    await page.getByLabel("Very good").check();
+    await page.getByLabel("Your feedback").fill("Punctual team and a spotless result, thank you.");
+    await page.getByLabel(/I have read the privacy policy/).check();
+  }
+
+  test("is linked from the how it works page", async ({ page }) => {
+    await page.goto("/fr/notre-methode");
+    await page.getByRole("main").getByRole("link", { name: "Votre avis" }).click();
+    await expect(page).toHaveURL(/\/fr\/votre-avis$/);
+    await expect(
+      page.getByRole("heading", { level: 1, name: "Donnez-nous votre avis" }),
+    ).toBeVisible();
+  });
+
+  test("shows accessible errors when required fields are missing", async ({ page }) => {
+    await page.goto("/en/feedback");
+    await page.getByRole("button", { name: "Send my feedback" }).click();
+    await expect(page.getByRole("main").getByRole("alert")).toBeVisible();
+    await expect(page.getByLabel("Your feedback")).toHaveAttribute("aria-invalid", "true");
+  });
+
+  test("stores the feedback and sends both emails", async ({ page }) => {
+    const email = uniqueEmail("feedback");
+    await page.goto("/en/feedback");
+    await fillFeedback(page, email);
+    await page.getByRole("button", { name: "Send my feedback" }).click();
+    await expect(page.getByRole("main").getByRole("status")).toContainText(
+      "Thank you for your feedback",
+    );
+
+    const sql = testDb();
+    const [row] = await sql`select * from feedback where email = ${email}`;
+    expect(row).toMatchObject({ name: "Test Client", rating: 4, locale: "en", status: "new" });
+    expect(row!.consent_version).toBeTruthy();
+
+    await expect
+      .poll(async () => {
+        const rows = await sql`select template, status from email_log
+          where related->>'feedbackId' = ${row!.id} order by template`;
+        return rows.map((r) => `${r.template}:${r.status}`);
+      })
+      .toEqual(["feedback-confirmation:sent", "feedback-notification:sent"]);
+  });
+
+  test("silently discards submissions that fill the honeypot", async ({ page }) => {
+    const email = uniqueEmail("feedback-bot");
+    await page.goto("/en/feedback");
+    await fillFeedback(page, email);
+    await page.locator('input[name="website"]').evaluate((el: HTMLInputElement) => {
+      el.value = "https://spam.example";
+    });
+    await page.getByRole("button", { name: "Send my feedback" }).click();
+    await expect(page.getByRole("main").getByRole("status")).toBeVisible();
+    const rows = await testDb()`select id from feedback where email = ${email}`;
+    expect(rows).toHaveLength(0);
+  });
+});

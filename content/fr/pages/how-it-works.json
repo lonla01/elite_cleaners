@@ -5,8 +5,8 @@
   },
   "hero": {
     "eyebrow": "Notre méthode",
-    "title": "Un service pensé pour vous, puis tenu dans la durée",
-    "intro": "Pas de formule standard, pas de surprise. Nous prenons le temps de comprendre ce qui compte pour vous, puis nous le faisons de la même manière à chaque passage.",
+    "title": "Un service pensé pour vous, et exécuté en respectant votre confort",
+    "intro": "Pas de formule standard, pas de surprise. Nous prenons le temps de comprendre ce qui compte pour vous, puis nous accomplissons notre mission avec sérénité et diligence.",
     "image": {
       "key": "how-it-works-hero",
       "alt": "Deux fauteuils près de hautes fenêtres à rideaux, dans une résidence privée"
@@ -14,15 +14,16 @@
   },
   "steps": {
     "eyebrow": "Quatre étapes",
-    "title": "Du premier appel à une routine durable",
+    "title": "Du premier appel à la touche finale",
     "items": [
       {
         "title": "Consultation",
-        "body": "Un bref appel, puis une visite de votre logement ou de vos locaux au moment qui vous convient.",
+        "body": "Un appel téléphonique, une visite de votre logement ou de vos locaux au moment qui vous convient.",
         "points": [
-          "Nous évaluons les surfaces, les matériaux et les exigences particulières",
-          "Nous abordons l’accès, les clés, les alarmes et les protocoles de sécurité",
-          "Sans engagement et sans frais pour la visite"
+          "Nous évaluons les surfaces, les matériaux et les besoins du client",
+          "Un état des lieux initial est effectué par un superviseur",
+          "Nous abordons l’accès, les clés et les protocoles de sécurité",
+          "Nous établissons un devis libre de tout engagement et sans frais"
         ]
       },
       {
@@ -30,16 +31,16 @@
         "body": "Sous quelques jours ouvrables, vous recevez une proposition écrite.",
         "points": [
           "Périmètre et liste de contrôle détaillés, pièce par pièce ou zone par zone",
-          "Fréquence, jour et créneau horaire recommandés",
+          "Jour et créneau horaire recommandés",
           "Un devis clair en euros, hors TVA et TVA comprise"
         ]
       },
       {
         "title": "Réalisation",
-        "body": "Votre intervenant ou votre équipe attitrée commence à la date convenue.",
+        "body": "Notre intervenant ou notre équipe attitrée commence à la date convenue.",
         "points": [
-          "Les mêmes personnes, à la même heure, à chaque passage régulier",
-          "Des produits écoresponsables adaptés à chaque surface",
+          "Une équipe de professionnels préalablement informés sur les besoins, exigences et détails de la prestation à réaliser",
+          "Utilisation de produits écoresponsables adaptés à chaque surface",
           "Clés et badges gérés selon un protocole écrit"
         ]
       },
@@ -47,9 +48,10 @@
         "title": "Suivi",
         "body": "Nous faisons régulièrement le point et adaptons le service à l’évolution de vos besoins.",
         "points": [
-          "Visites de contrôle par un superviseur",
+          "Visite et contrôle par un superviseur",
           "Un interlocuteur unique pour toute demande ou modification",
-          "Remplacements pendant les congés et absences prévus à l’avance"
+          "Un état des lieux en fin de chantier est effectué par un superviseur",
+          "Livraison du chantier"
         ]
       }
     ]
@@ -83,22 +85,407 @@
   "faq": {
     "eyebrow": "Questions",
     "title": "Questions fréquentes",
-    "items": [
+    "groups": [
       {
-        "question": "Dois-je être présent lors de la consultation ?",
-        "answer": "Idéalement oui, ou une personne qui peut nous faire visiter les lieux. La visite dure généralement de 30 à 45 minutes."
+        "title": "À propos de nous",
+        "items": [
+          {
+            "question": "Qui êtes-vous ?",
+            "answer": "{companyName} est une entreprise spécialisée dans le nettoyage haut de gamme pour les particuliers et les professionnels. Nous intervenons dans les résidences privées, les bureaux, les hôtels, les commerces de luxe, les jets privés et les yachts, avec une exigence : un résultat irréprochable et un respect total de vos intérieurs."
+          },
+          {
+            "question": "Qu’est-ce qui distingue votre service d’un nettoyage classique ?",
+            "answer": "Nous utilisons des produits et des techniques adaptés à chaque matériau, nos équipes sont formées aux matières précieuses et fragiles, et chaque intervention est suivie par un responsable qualité. Vous avez un interlocuteur dédié, et le résultat est vérifié avant notre départ."
+          },
+          {
+            "question": "Intervenez-vous pour les particuliers et les professionnels ?",
+            "answer": "Oui. Nous accompagnons les particuliers, les entreprises, les hôtels, les agences immobilières, les boutiques et les syndics. Nous intervenons également lors d’événements privés, mondains ou publics. S’y ajoutent des interventions dans des situations plus sensibles, comme le nettoyage après un sinistre, après un décès ou dans un logement touché par le syndrome de Diogène."
+          },
+          {
+            "question": "Que nettoyez-vous, et dans quelles limites ?",
+            "answer": "Nous nettoyons pratiquement tout, pourvu que ce soit nettoyable. Il est important de ne pas confondre nettoyage et remise à neuf. Nous traitons tout type de surface, dans tous les lieux, des plus accessibles aux plus difficiles d’accès. Nos services ne se limitent d’ailleurs pas au nettoyage : nous proposons aussi le home staging, la conciergerie et l’aménagement éphémère d’espaces pour des événements privés ou publics."
+          },
+          {
+            "question": "Quelles zones géographiques couvrez-vous ?",
+            "answer": "Tout le Grand-Duché de Luxembourg, ainsi que les adresses frontalières des pays limitrophes. Dans certains cas, nous allons au-delà pour des prestations sur mesure qui demandent une logistique particulière ; une demande préalable est alors nécessaire."
+          }
+        ]
       },
       {
-        "question": "Que se passe-t-il lorsque mon intervenant habituel est en congé ?",
-        "answer": "Nous vous prévenons à l’avance et envoyons un remplaçant formé, informé de votre liste de contrôle. Vous pouvez aussi choisir de suspendre le service."
+        "title": "Votre prestation",
+        "items": [
+          {
+            "question": "Dois-je être présent(e) lors de la consultation ?",
+            "answer": "Idéalement oui, ou une personne qui peut nous faire visiter les lieux. La visite dure généralement de 30 à 45 minutes."
+          },
+          {
+            "question": "Apportez-vous vos produits et votre matériel ?",
+            "answer": "Oui. Nous apportons les produits et le matériel professionnels adaptés à la prestation demandée."
+          },
+          {
+            "question": "Comment se déroule une première intervention ?",
+            "answer": "Nous commençons par un état des lieux avec vous, puis nous définissons les priorités et les zones sensibles. Nous réalisons ensuite la prestation, suivie d’un contrôle qualité final."
+          },
+          {
+            "question": "Combien de temps dure une intervention ?",
+            "answer": "Cela dépend de la surface, de la prestation elle-même et de l’état de ce qui doit être nettoyé."
+          },
+          {
+            "question": "Les intervenants sont-ils toujours les mêmes ?",
+            "answer": "Nous privilégions une équipe attitrée pour garantir la continuité, la confiance et la connaissance de vos préférences."
+          },
+          {
+            "question": "Que se passe-t-il lorsque mon intervenant habituel est en congé ?",
+            "answer": "Nous vous prévenons à l’avance et envoyons un remplaçant formé, informé de votre liste de contrôle. Vous pouvez aussi choisir de suspendre le service."
+          },
+          {
+            "question": "Que dois-je faire avant une intervention ?",
+            "answer": "Rangez vos objets personnels fragiles ou de valeur, dégagez l’accès aux zones à traiter et signalez-nous vos points d’attention (matières sensibles, animaux, allergies)."
+          },
+          {
+            "question": "Que se passe-t-il en cas de retard ou d’imprévu ?",
+            "answer": "Nous vous prévenons immédiatement, puis nous reprogrammons ou adaptons l’intervention selon vos disponibilités."
+          },
+          {
+            "question": "Combien de temps à l’avance dois-je réserver ?",
+            "answer": "Nous recommandons de réserver au moins 10 jours à l’avance, et davantage en haute saison. Des interventions urgentes sont possibles selon nos disponibilités."
+          }
+        ]
       },
       {
-        "question": "Apportez-vous vos produits et votre matériel ?",
-        "answer": "Oui. Nous apportons des produits et du matériel professionnels et écoresponsables. Si vous préférez des produits précis pour certaines surfaces, nous les utilisons volontiers."
+        "title": "Devis, tarifs et paiement",
+        "items": [
+          {
+            "question": "Comment obtenir un devis ?",
+            "answer": "Par le formulaire en ligne, par téléphone ou par e-mail. Pour un devis précis, nous pouvons vous demander des photos ou organiser une visite préalable. Le devis et la visite sont gratuits."
+          },
+          {
+            "question": "Comment sont calculés vos tarifs ?",
+            "answer": "Selon la surface, l’état du bien, la nature des matières, la fréquence d’intervention, l’accessibilité et le niveau de finition demandé. Pour les textiles, le prix dépend du type, des dimensions, du nombre de places et du niveau de salissure."
+          },
+          {
+            "question": "Proposez-vous des forfaits ou des abonnements ?",
+            "answer": "Oui, des formules sur mesure : entretien hebdomadaire, bimensuel ou mensuel, ou contrat annuel pour les professionnels."
+          },
+          {
+            "question": "Y a-t-il des frais cachés en dehors de ce qui figure sur le devis ?",
+            "answer": "Non. Le devis détaille la prestation, la durée et le prix. Tout supplément (détachage complexe, accès difficile) est validé avec vous avant l’intervention."
+          },
+          {
+            "question": "Les tarifs de vos devis sont-ils négociables ?",
+            "answer": "Non. Une fois le devis transmis, nous n’en modifions pas le tarif. La raison est simple : nous ne bradons jamais la rémunération de nos collaborateurs et collaboratrices, et nous maintenons des tarifs justes, en cohérence avec les services proposés. Seuls des éléments probants qui modifient la prestation ou les conditions de travail peuvent donner lieu à une révision du prix."
+          },
+          {
+            "question": "Jusqu’à quand puis-je annuler une prestation sans frais ?",
+            "answer": "Vous disposez de 48 heures à compter de l’envoi de la confirmation de rendez-vous (la date et l’heure d’envoi font foi). Passé ce délai, toute annulation entraîne la facturation de 50 % du montant de la prestation, à titre d’indemnité."
+          },
+          {
+            "question": "Comment puis-je payer ?",
+            "answer": "Par virement, par carte bancaire ou en espèces. Les professionnels peuvent être facturés à 30 jours."
+          },
+          {
+            "question": "Un acompte est-il demandé ?",
+            "answer": "Oui, toujours. Dès l’acceptation écrite du devis, un acompte de 50 % est à régler par virement bancaire ou via notre plateforme en ligne. La commande n’est confirmée qu’à réception de l’acompte."
+          },
+          {
+            "question": "Puis-je bénéficier d’une aide fiscale ?",
+            "answer": "Une attestation fiscale vous est remise sur demande, après le paiement de la facture. Nous ne donnons pas de conseil fiscal, car ce n’est pas notre domaine de compétence. Nous vous invitons à vous renseigner auprès d’un comptable agréé ou sur le site officiel de l’administration fiscale de votre pays."
+          }
+        ]
       },
       {
-        "question": "Quelles zones couvrez-vous ?",
-        "answer": "Nous intervenons dans tout le Grand-Duché, dans les douze cantons. Les adresses frontalières peuvent être étudiées sur demande."
+        "title": "Confiance et sécurité",
+        "items": [
+          {
+            "question": "Que se passe-t-il si un dommage survient lors de votre intervention ?",
+            "answer": "Nous vous accompagnons tout au long de la procédure, avec deux options. Première option : une expertise et une déclaration de sinistre sont engagées auprès de notre assureur. Un expert mandaté par l’assureur évalue le dommage en comparant l’état initial de l’objet et son état après l’incident. Il retient la valeur vénale, compte tenu de l’usure et de l’année d’achat, et non la valeur commerciale ; une preuve d’achat vous sera demandée afin de permettre une indemnisation au plus juste. Seconde option : nous vous faisons une offre de dédommagement à l’amiable. Ce geste est facultatif de notre part et ne peut pas être exigé."
+          },
+          {
+            "question": "Vos équipes sont-elles déclarées et assurées ?",
+            "answer": "Oui. Tous nos intervenants sont salariés, déclarés et couverts par notre assurance responsabilité civile professionnelle."
+          },
+          {
+            "question": "Comment recrutez-vous vos collaborateurs ?",
+            "answer": "Selon un processus rigoureux : entretiens, vérification des références, contrôle des antécédents et formation interne aux standards du haut de gamme."
+          },
+          {
+            "question": "Mes clés et mes codes d’accès sont-ils en sécurité ?",
+            "answer": "Oui. Ils sont conservés de façon sécurisée et ne sont jamais associés à votre adresse. Chaque remise est tracée."
+          },
+          {
+            "question": "Respectez-vous la confidentialité de mon intérieur ?",
+            "answer": "Absolument. Nos équipes sont soumises à un engagement de confidentialité. Aucune photo n’est prise sans votre accord écrit."
+          },
+          {
+            "question": "Pouvez-vous intervenir en présence d’enfants ou d’animaux ?",
+            "answer": "Oui. Nos produits sont choisis pour leur sécurité, et nous adaptons nos méthodes à votre foyer."
+          },
+          {
+            "question": "Les produits utilisés sont-ils sans danger pour ma santé ?",
+            "answer": "Nous privilégions des produits professionnels de haute qualité, majoritairement écolabellisés et hypoallergéniques. Une fiche technique est disponible sur demande. Nous utilisons des produits biodégradables, des méthodes économes en eau et des microfibres réutilisables pour limiter les déchets. Nous pouvons aussi adapter notre gamme : sans parfum, sans allergènes majeurs ou hypoallergénique."
+          }
+        ]
+      },
+      {
+        "title": "Textiles d’ameublement",
+        "items": [
+          {
+            "question": "Quels textiles d’ameublement nettoyez-vous ?",
+            "answer": "Canapés, fauteuils, chaises, banquettes, têtes de lit, matelas, tapis, moquettes, rideaux, voilages, tentures, coussins et sièges de bateau."
+          },
+          {
+            "question": "Quelles matières traitez-vous ?",
+            "answer": "À l’exception de la viscose, nous traitons les tissus en coton, lin, laine, soie, velours, microfibre, polyester, chenille, Alcantara et jacquard, le cuir et le similicuir (avec un protocole spécifique), ainsi que les tissus techniques et les tissus d’ameublement haute couture."
+          },
+          {
+            "question": "Comment identifier la matière de mon meuble ?",
+            "answer": "Consultez l’étiquette, généralement placée sous un coussin ou sous l’assise : elle indique les codes d’entretien. En cas de doute, envoyez-nous une photo ; nous identifions toujours la matière avant tout traitement."
+          },
+          {
+            "question": "Que signifient les codes d’entretien W, S, WS et X ?",
+            "answer": "W : nettoyage à l’eau possible. S : nettoyage à sec uniquement (solvants). WS : les deux méthodes sont possibles. X : aspiration ou brossage uniquement, sans produit liquide."
+          },
+          {
+            "question": "Quelles méthodes de nettoyage utilisez-vous ?",
+            "answer": "Selon la matière : injection-extraction, vapeur humide ou vapeur sèche, shampouinage à faible humidité, nettoyage à sec à la mousse ou à la poudre, et détachage localisé. Nous testons toujours le produit sur une zone discrète avant de commencer."
+          },
+          {
+            "question": "Intervenez-vous à domicile ou en atelier ?",
+            "answer": "Les deux sont possibles. Les canapés, fauteuils et matelas sont traités à domicile. Les grands tapis, les rideaux délicats et les pièces précieuses peuvent être pris en charge en atelier."
+          },
+          {
+            "question": "Pourquoi faire nettoyer régulièrement ses textiles d’ameublement ?",
+            "answer": "Pour éliminer les acariens, les allergènes, les bactéries, les odeurs et la poussière incrustée, prolonger la durée de vie des tissus et préserver leur aspect et leur confort."
+          },
+          {
+            "question": "À quelle fréquence faut-il nettoyer ses canapés et fauteuils ?",
+            "answer": "Un nettoyage professionnel est recommandé une fois par an, ou tous les 6 mois en cas d’animaux, d’enfants, d’allergies ou d’usage intensif."
+          },
+          {
+            "question": "Combien de temps faut-il pour que mon canapé sèche ?",
+            "answer": "Selon la méthode et la matière, le séchage prend de 2 à 12 heures avec nos techniques à faible humidité. Nous recommandons d’aérer la pièce."
+          },
+          {
+            "question": "Pouvez-vous enlever toutes les taches ?",
+            "answer": "Nous obtenons d’excellents résultats sur la majorité des taches : vin, café, graisse, encre, maquillage, urine animale. Cependant, certaines taches anciennes, incrustées ou déjà traitées avec des produits inadaptés peuvent rester partiellement visibles. Nous vous le disons honnêtement, avant et pendant l’intervention."
+          },
+          {
+            "question": "Pouvez-vous nettoyer un canapé en velours ?",
+            "answer": "Oui, mais le velours est une matière délicate. Nous utilisons des techniques spécifiques à faible humidité et un brossage dans le sens du poil pour préserver son aspect et sa douceur."
+          },
+          {
+            "question": "Et la soie ou les tissus très précieux ?",
+            "answer": "Ces matières exigent une évaluation préalable. Dans certains cas, un nettoyage à sec ou un traitement en atelier est préférable. Nous n’engageons jamais un traitement risqué sans vous en informer."
+          },
+          {
+            "question": "Pouvez-vous nettoyer un canapé en cuir ?",
+            "answer": "Oui, avec un protocole dédié : nettoyage doux, nourrissage et protection. Le cuir retrouve souplesse et éclat, et les craquelures sont prévenues."
+          },
+          {
+            "question": "Les housses de mon canapé sont déhoussables : dois-je les laver en machine ?",
+            "answer": "Pas nécessairement : certaines housses rétrécissent ou se déforment. Nous évaluons la meilleure option et vous confirmons si elles sont lavables."
+          },
+          {
+            "question": "Mon canapé sent mauvais (tabac, animaux, humidité) : est-ce traitable ?",
+            "answer": "Oui, dans la plupart des cas. Nous procédons à un traitement désodorisant en profondeur. Les odeurs très ancrées peuvent demander plusieurs passages."
+          },
+          {
+            "question": "Le nettoyage risque-t-il de décolorer mon tissu ?",
+            "answer": "Nous testons systématiquement la tenue des couleurs avant de traiter. Si le risque est réel, nous adaptons la méthode ou vous déconseillons le traitement."
+          },
+          {
+            "question": "Le nettoyage change-t-il l’aspect ou la texture du tissu ?",
+            "answer": "Non. Au contraire, un nettoyage professionnel redonne de l’éclat au tissu. Sur certaines matières, une légère différence au toucher peut apparaître au séchage ; elle disparaît après brossage."
+          }
+        ]
+      },
+      {
+        "title": "Matelas",
+        "items": [
+          {
+            "question": "Pourquoi nettoyer un matelas ?",
+            "answer": "Un matelas accumule sueur, peaux mortes, acariens et bactéries. Un nettoyage améliore l’hygiène du sommeil et soulage les allergies."
+          },
+          {
+            "question": "Comment nettoyez-vous un matelas ?",
+            "answer": "Par aspiration haute puissance, traitement anti-acariens, détachage et, si besoin, injection-extraction légère. Le matelas est ensuite séché avec soin."
+          },
+          {
+            "question": "Combien de temps avant de pouvoir m’y coucher ?",
+            "answer": "Généralement 3 à 6 heures, selon le matelas et la méthode. Nous vous conseillons de planifier l’intervention en journée."
+          },
+          {
+            "question": "Traitez-vous les matelas en mousse à mémoire de forme ou en latex ?",
+            "answer": "Oui, avec des méthodes à très faible humidité, car ces matières absorbent facilement l’eau."
+          },
+          {
+            "question": "À quelle fréquence nettoyer un matelas ?",
+            "answer": "Au moins une fois par an, et deux fois par an en cas d’allergies ou d’asthme."
+          }
+        ]
+      },
+      {
+        "title": "Tapis et moquettes",
+        "items": [
+          {
+            "question": "Nettoyez-vous les tapis d’Orient, les tapis anciens et les tapis en soie ?",
+            "answer": "Oui. Ces pièces précieuses reçoivent un traitement spécifique, souvent en atelier : dépoussiérage en profondeur, lavage doux et séchage contrôlé."
+          },
+          {
+            "question": "Venez-vous chercher les tapis à domicile ?",
+            "answer": "Oui, nous proposons l’enlèvement et la livraison, avec une protection pendant le transport."
+          },
+          {
+            "question": "Combien de temps dure un nettoyage de tapis en atelier ?",
+            "answer": "En général 5 à 10 jours, séchage compris, parfois plus selon la taille du tapis. Les pièces précieuses peuvent demander davantage de temps."
+          },
+          {
+            "question": "Puis-je nettoyer un tapis en laine à l’eau chaude ?",
+            "answer": "Pas sans précaution. Une température trop élevée ou un produit inadapté peut provoquer un rétrécissement, un feutrage ou une décoloration. C’est pourquoi un traitement professionnel est préférable."
+          },
+          {
+            "question": "Pouvez-vous traiter une moquette en place ?",
+            "answer": "Oui, par injection-extraction, nettoyage à la vapeur ou shampouinage à faible humidité, selon la fibre."
+          },
+          {
+            "question": "Pouvez-vous réparer ou raviver un tapis abîmé ?",
+            "answer": "Nous proposons un avivage des couleurs et un traitement anti-mites. Les réparations de tissage sont confiées à un artisan partenaire."
+          }
+        ]
+      },
+      {
+        "title": "Rideaux",
+        "items": [
+          {
+            "question": "Faut-il décrocher les rideaux pour les nettoyer ?",
+            "answer": "Cela dépend de la matière et de la doublure. Nous pouvons les traiter sur place sans les décrocher (vapeur ou nettoyage à sec), ou les déposer puis les reposer après un traitement en atelier."
+          },
+          {
+            "question": "Proposez-vous un service de dépose et de repose ?",
+            "answer": "Oui, avec repassage et remise en plis."
+          },
+          {
+            "question": "Pouvez-vous nettoyer des rideaux doublés, brodés ou en soie ?",
+            "answer": "Oui. Après examen, nous choisissons un traitement adapté, souvent à sec, afin d’éviter le rétrécissement et la dégradation des broderies ou des doublures."
+          },
+          {
+            "question": "Les rideaux risquent-ils de rétrécir ?",
+            "answer": "Avec un traitement professionnel adapté, le risque est minime. Nous vous informons toujours des limites avant d’intervenir."
+          }
+        ]
+      },
+      {
+        "title": "Protection des textiles",
+        "items": [
+          {
+            "question": "Proposez-vous un traitement protecteur ?",
+            "answer": "Oui, un traitement déperlant et anti-taches, de type imperméabilisant textile, qui limite l’absorption des liquides et facilite l’entretien au quotidien."
+          },
+          {
+            "question": "Combien de temps dure la protection ?",
+            "answer": "En moyenne 12 à 24 mois, selon l’usage et la fréquence d’entretien."
+          },
+          {
+            "question": "La protection modifie-t-elle l’aspect ou la respirabilité du tissu ?",
+            "answer": "Non. Le traitement est invisible, le toucher ne change pas et le tissu reste respirant."
+          }
+        ]
+      },
+      {
+        "title": "Garanties et satisfaction",
+        "items": [
+          {
+            "question": "Quelle garantie offrez-vous sur vos prestations ?",
+            "answer": "Nous garantissons la qualité de notre travail. Si un point ne vous satisfait pas, signalez-le sous 48 heures : nous revenons le corriger sans frais supplémentaires."
+          },
+          {
+            "question": "Que faire si je ne suis pas satisfait(e) ?",
+            "answer": "Contactez-nous par téléphone ou par e-mail, photos à l’appui. Nous analysons la situation et revenons vers vous sous 48 heures pour faire le point et prendre les mesures qui s’imposent."
+          },
+          {
+            "question": "Pouvez-vous garantir un résultat à 100 % sur les taches ?",
+            "answer": "Nous nous engageons sur une prestation exécutée dans les règles de l’art. Le résultat dépend de la nature de la tache, de son ancienneté et des traitements qu’elle a déjà subis. Nous vous informons honnêtement des chances de réussite."
+          },
+          {
+            "question": "Si des taches ne partent pas, le montant de la facture peut-il être réduit ?",
+            "answer": "Non. Le montant du devis tient toujours compte de la possibilité que certaines taches ne disparaissent pas ; la facture reprend donc le montant du devis. Selon l’origine d’une tache et le temps pendant lequel elle est restée sur la surface ou la matière, nous ne pouvons pas toujours garantir le résultat."
+          },
+          {
+            "question": "Êtes-vous responsable si un textile est déjà fragilisé ?",
+            "answer": "Nous évaluons son état avant d’intervenir. Si un risque existe (tissu usé, couleurs instables), nous vous en informons et, si nécessaire, nous vous demandons de valider le traitement par écrit."
+          },
+          {
+            "question": "Comment puis-je donner mon avis ?",
+            "answer": "Après chaque intervention, nous vous envoyons un court questionnaire. Vous pouvez aussi nous écrire directement. Vos retours nous aident à progresser."
+          }
+        ]
+      },
+      {
+        "title": "Professionnels",
+        "items": [
+          {
+            "question": "Pouvez-vous intervenir en dehors de nos heures d’ouverture ?",
+            "answer": "Oui : tôt le matin, le soir, la nuit ou le week-end, pour ne pas perturber votre activité. Nous intervenons 7 jours sur 7, jours fériés compris."
+          },
+          {
+            "question": "Proposez-vous des contrats d’entretien ?",
+            "answer": "Oui, avec un cahier des charges précis, des indicateurs de qualité et des audits réguliers."
+          },
+          {
+            "question": "Pouvez-vous nettoyer les textiles d’un hôtel ou d’un restaurant ?",
+            "answer": "Oui : fauteuils, banquettes, moquettes, rideaux, chaises. Nous planifions les interventions par zone pour limiter la gêne pour vos clients."
+          },
+          {
+            "question": "Fournissez-vous des justificatifs pour mes audits ou certifications ?",
+            "answer": "Oui : rapports d’intervention, fiches produits et attestations d’assurance."
+          },
+          {
+            "question": "Avez-vous des références professionnelles ?",
+            "answer": "Oui, disponibles sur demande, dans le respect de la confidentialité de nos clients."
+          }
+        ]
+      },
+      {
+        "title": "Situations particulières",
+        "items": [
+          {
+            "question": "Intervenez-vous après un dégât des eaux, un incendie ou un autre sinistre ?",
+            "answer": "Oui, pour les textiles et surfaces touchés, en coordination avec votre assureur si besoin. Nous pouvons fournir un rapport détaillé."
+          },
+          {
+            "question": "Pouvez-vous traiter les moisissures sur les textiles ?",
+            "answer": "Oui, avec un protocole de désinfection spécifique. Si la moisissure est profonde, nous vous disons honnêtement si le textile est récupérable."
+          },
+          {
+            "question": "Pouvez-vous nettoyer des textiles après un décès ou une situation d’insalubrité ?",
+            "answer": "Oui, avec discrétion et dans le respect des règles d’hygiène et de sécurité."
+          },
+          {
+            "question": "Intervenez-vous avant un déménagement ou une vente immobilière ?",
+            "answer": "Oui. C’est le moment idéal pour valoriser votre bien ou récupérer votre dépôt de garantie. Nous proposons des forfaits dédiés."
+          },
+          {
+            "question": "Pouvez-vous intervenir dans une résidence secondaire ou une location saisonnière ?",
+            "answer": "Oui, avec des formules flexibles entre deux séjours et une remise en état avant l’arrivée de vos hôtes."
+          }
+        ]
+      },
+      {
+        "title": "Nous contacter",
+        "items": [
+          {
+            "question": "Comment vous joindre ?",
+            "answer": "Par téléphone au {phone}, par e-mail à {email} ou via le formulaire en ligne. Nous répondons sous 24 heures ouvrées."
+          },
+          {
+            "question": "Quels sont vos horaires ?",
+            "answer": "Tous les jours, de 7 h à 22 h sans interruption. Des interventions en dehors de ces horaires peuvent être convenues."
+          },
+          {
+            "question": "Avez-vous un service d’urgence ?",
+            "answer": "Oui, pour les situations urgentes : dégât des eaux, tache importante avant un événement, etc."
+          }
+        ]
       }
     ]
   },
@@ -108,6 +495,14 @@
     "primary": {
       "label": "DEVIS",
       "href": "/contact"
+    },
+    "extra": {
+      "title": "Donnez-nous votre avis",
+      "body": "Vos avis et suggestions comptent. Nous restons attentifs à tout ce dont vous nous faites part, afin d’améliorer la qualité de nos services, et parfois même de les adapter.",
+      "link": {
+        "label": "Votre avis",
+        "href": "/feedback"
+      }
     }
   }
 }
