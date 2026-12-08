@@ -65,6 +65,8 @@ const ctaSchema = z.object({
   body: z.string(),
   primary: linkSchema,
   secondary: linkSchema.optional(),
+  /** Optional second block under the main call to action, e.g. an invitation to give feedback. */
+  extra: z.object({ title: z.string(), body: z.string(), link: linkSchema }).optional(),
 });
 
 const sectionIntroSchema = z.object({

@@ -495,6 +495,14 @@
     "primary": {
       "label": "QUOTE",
       "href": "/contact"
+    },
+    "extra": {
+      "title": "Tell us what you think",
+      "body": "Your feedback and suggestions matter. We listen carefully to everything you share with us, so we can improve the quality of our services and sometimes even adapt them.",
+      "link": {
+        "label": "Your feedback",
+        "href": "/feedback"
+      }
     }
   }
 }

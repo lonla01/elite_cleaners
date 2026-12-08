@@ -495,6 +495,14 @@
     "primary": {
       "label": "DEVIS",
       "href": "/contact"
+    },
+    "extra": {
+      "title": "Donnez-nous votre avis",
+      "body": "Vos avis et suggestions comptent. Nous restons attentifs à tout ce dont vous nous faites part, afin d’améliorer la qualité de nos services, et parfois même de les adapter.",
+      "link": {
+        "label": "Votre avis",
+        "href": "/feedback"
+      }
     }
   }
 }
