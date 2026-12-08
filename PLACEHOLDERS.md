@@ -81,7 +81,7 @@ space on the left for the text. After replacing files, bump `imageVersion` in
 | `services-hero.webp`                        | 2560×1600 | Services overview                     | [Pexels 10557898](https://www.pexels.com/photo/10557898/) |
 | `areas-hero.webp`                           | 2560×1600 | Areas we serve                        | [Pexels 32224979](https://www.pexels.com/photo/32224979/) |
 | `careers-hero.webp`                         | 2560×1600 | Careers                               | [Pexels 6197108](https://www.pexels.com/photo/6197108/)   |
-| `testimonials-hero.webp`                    | 2560×1600 | Testimonials                          | [Pexels 6615908](https://www.pexels.com/photo/6615908/)   |
+| `testimonials-hero.webp`                    | 2560×1600 | Testimonials, Feedback                | [Pexels 6615908](https://www.pexels.com/photo/6615908/)   |
 | `contact-hero.webp`                         | 2560×1600 | Contact                               | [Pexels 12277631](https://www.pexels.com/photo/12277631/) |
 | `commune-hero.webp`                         | 2560×1600 | Every commune page                    | [Pexels 19909061](https://www.pexels.com/photo/19909061/) |
 | `legal-hero.webp`                           | 2560×1600 | Privacy, cookies, legal notice        | [Pexels 6615805](https://www.pexels.com/photo/6615805/)   |
@@ -100,6 +100,9 @@ Photos of real staff or clients need their written consent (GDPR / image rights)
 - [x] `pages/contact.json`: opening hours set to every day, 7:00 to 22:00 (also `openingHours`
       in `src/config/company.ts`, used in structured data).
 - [ ] `pages/careers.json`: `[collective agreement]` wording for employment conditions.
+- [ ] `pages/feedback.json`: the feedback page reuses the testimonials hero photo; give it its
+      own photo if wanted. Submissions are stored in the `feedback` table; the admin list comes
+      with milestone 6.
 
 ## Legal pages (in `content/en/pages/`) — to review with a lawyer
 

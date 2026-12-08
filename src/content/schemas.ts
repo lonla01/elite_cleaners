@@ -280,6 +280,13 @@ export const contactPageSchema = z.object({
 });
 export type ContactPage = z.infer<typeof contactPageSchema>;
 
+export const feedbackPageSchema = z.object({
+  meta: metaSchema,
+  hero: sectionIntroSchema.extend({ image: imageRefSchema }),
+  form: sectionIntroSchema,
+});
+export type FeedbackPage = z.infer<typeof feedbackPageSchema>;
+
 export const careersPageSchema = z.object({
   meta: metaSchema,
   hero: sectionIntroSchema.extend({ image: imageRefSchema }),

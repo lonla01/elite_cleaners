@@ -85,6 +85,21 @@ export const careersSchema = z.object({
 });
 export type CareersInput = z.infer<typeof careersSchema>;
 
+/** Ratings from best to worst, as shown in the form. */
+export const ratings = ["5", "4", "3", "2", "1"] as const;
+
+export const feedbackSchema = z.object({
+  name: requiredText(120),
+  email,
+  rating: z
+    .enum(ratings, { error: "invalid" })
+    .optional()
+    .or(z.literal("").transform(() => undefined)),
+  message: requiredText(5000).min(10, { error: "messageTooShort" }),
+  consent,
+});
+export type FeedbackInput = z.infer<typeof feedbackSchema>;
+
 /** CV uploads: up to 5 MB, PDF or Word, checked by content rather than by name. */
 export const CV_MAX_BYTES = 5 * 1024 * 1024;
 

@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "title": "Your feedback",
+    "description": "Tell us about your experience with our cleaning services in Luxembourg. Your feedback and suggestions help us improve."
+  },
+  "hero": {
+    "eyebrow": "Your feedback",
+    "title": "Tell us what you think",
+    "intro": "A compliment, a remark, an idea? Our team reads every message, and it helps us serve you better.",
+    "image": {
+      "key": "testimonials-hero",
+      "alt": "A calm, minimal living room with an armchair and warm wooden floor"
+    }
+  },
+  "form": {
+    "title": "Share your experience",
+    "intro": "Fields marked optional can be left blank. We only use your details to handle your feedback."
+  }
+}
