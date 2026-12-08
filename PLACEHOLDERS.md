@@ -126,7 +126,7 @@ name, phone and email are filled in from the settings (`{companyName}`, `{phone}
       hours after the appointment confirmation is sent, then 50 % charged), damage and insurance
       procedure, non-negotiable prices, stains not giving a right to a reduction, 48-hour
       satisfaction guarantee, 30-day payment terms for businesses.
-- [ ] Cancellation wording: our reading of the owner's text (see above). Confirm it.
+- [x] Cancellation wording confirmed by the owner (08/12/2026).
 - [ ] Recruitment: confirm that background checks are actually carried out (owner marked
       it "à adapter").
 - [ ] Claims to confirm: workshop for rugs and curtains, rug collection and delivery, partner
