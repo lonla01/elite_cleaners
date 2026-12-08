@@ -1,6 +1,7 @@
+import { getTranslations } from "next-intl/server";
 import type { Metadata } from "next";
 import type { Locale } from "@/config/locales";
-import { getServicesPage, listServiceCategories, listServices } from "@/content";
+import { getServicesPage, listServiceCategories, listServiceEntries } from "@/content";
 import { buildMetadata } from "@/i18n/metadata";
 import {
   Container,
@@ -23,10 +24,11 @@ export async function generateMetadata({
 
 export default async function ServicesPage({ params }: PageProps<"/[locale]/services">) {
   const locale = (await params).locale as Locale;
-  const [page, categories, services] = await Promise.all([
+  const [page, categories, services, t] = await Promise.all([
     getServicesPage(locale),
     listServiceCategories(locale),
-    listServices(locale),
+    listServiceEntries(locale),
+    getTranslations({ locale, namespace: "Common" }),
   ]);
   const breadcrumbs = await breadcrumbList(locale, [
     { label: page.hero.eyebrow ?? page.meta.title, href: "/services" },
@@ -46,7 +48,10 @@ export default async function ServicesPage({ params }: PageProps<"/[locale]/serv
         >
           <Container className="space-y-12">
             <SectionHeader title={category.title} intro={category.description} />
-            <ServiceCardList services={services.filter((s) => s.category === category.id)} />
+            <ServiceCardList
+              services={services.filter((s) => s.category === category.id)}
+              quoteLabel={t("requestQuote")}
+            />
           </Container>
         </Section>
       ))}

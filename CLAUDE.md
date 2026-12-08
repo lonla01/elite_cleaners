@@ -111,6 +111,9 @@ hosted on Railway. Repo: https://github.com/lonla01/elite_cleaners
 - Content files live in `content/<locale>/*.json`, validated by the Zod schemas in
   `src/content/schemas.ts`. A missing locale file falls back to English. The list of services
   is in `content/services.json`, so adding a service means adding its id there plus one JSON file.
+  A service file with `"listOnly": true` has no page: it appears in lists, menus and the quote
+  form, and its card links to the quote form (`listServiceEntries()`; `listServices()` returns
+  only services with a page).
 - Links in content are route keys plus params (`{ "href": "/services/[slug]", "params": {...} }`),
   never raw URLs. Images are registry keys (`src/content/images.ts`) plus translatable alt text.
 - `@/components/site` (the barrel file) includes async server components. Client components

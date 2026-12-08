@@ -10,6 +10,7 @@ import {
   contactPageSchema,
   feedbackPageSchema,
   legalPageSchema,
+  listedServiceSchema,
   homePageSchema,
   howItWorksPageSchema,
   serviceCategorySchema,
@@ -17,7 +18,9 @@ import {
   servicesPageSchema,
   testimonialSchema,
   testimonialsPageSchema,
+  type Service,
   type ServiceCategoryId,
+  type ServiceEntry,
 } from "./schemas";
 import serviceIds from "../../content/services.json";
 import communeIds from "../../content/communes.json";
@@ -42,14 +45,44 @@ export function listServiceCategories(locale: Locale) {
   return readContent("service-categories", locale, z.array(serviceCategorySchema));
 }
 
-/** All services, ordered within their category. */
-export async function listServices(locale: Locale, category?: ServiceCategoryId) {
-  const services = await Promise.all(
-    serviceIds.map((id) => readContent(`services/${id}`, locale, serviceSchema)),
+const serviceFileSchema = z.union([listedServiceSchema, serviceSchema]);
+
+/** Every service file, with or without a page, in content/services.json order. */
+function readServices(locale: Locale) {
+  return Promise.all(
+    serviceIds.map((id) => readContent(`services/${id}`, locale, serviceFileSchema)),
   );
-  return services
+}
+
+const byOrder = (a: { order: number }, b: { order: number }) => a.order - b.order;
+
+/** Services that have their own page, ordered within their category. */
+export async function listServices(locale: Locale, category?: ServiceCategoryId) {
+  return (await readServices(locale))
+    .filter((s): s is Service => !("listOnly" in s))
     .filter((s) => !category || s.category === category)
-    .sort((a, b) => a.order - b.order);
+    .sort(byOrder);
+}
+
+/**
+ * Every service, including those without a page, ordered within their category. Used for the
+ * services overview, the menus and the quote form.
+ */
+export async function listServiceEntries(
+  locale: Locale,
+  category?: ServiceCategoryId,
+): Promise<ServiceEntry[]> {
+  return (await readServices(locale))
+    .filter((s) => !category || s.category === category)
+    .sort(byOrder)
+    .map(({ id, category, order, title, summary, ...rest }) => ({
+      id,
+      category,
+      order,
+      title,
+      summary,
+      ...("slug" in rest ? { slug: rest.slug } : {}),
+    }));
 }
 
 export async function getServiceBySlug(slug: string, locale: Locale) {

@@ -1,8 +1,8 @@
-import type { Service, ServiceCategory } from "@/content/schemas";
+import type { ServiceCategory, ServiceEntry } from "@/content/schemas";
 
 /** Serializable navigation model passed from server to client components. */
 export type NavCategory = Pick<ServiceCategory, "id" | "title" | "navTitle"> & {
-  services: Pick<Service, "id" | "slug" | "title">[];
+  services: Pick<ServiceEntry, "id" | "slug" | "title">[];
 };
 
 export const primaryLinks = [

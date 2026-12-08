@@ -8,6 +8,7 @@ import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/cn";
 import { buttonVariants } from "../button";
 import { primaryLinks, type NavCategory } from "./nav-data";
+import { serviceHref } from "../services/service-href";
 
 export function MobileNav({
   categories,
@@ -67,10 +68,7 @@ export function MobileNav({
                           {category.services.map((service) => (
                             <li key={service.id}>
                               <Link
-                                href={{
-                                  pathname: "/services/[slug]",
-                                  params: { slug: service.slug },
-                                }}
+                                href={serviceHref(service)}
                                 onClick={close}
                                 className="block py-2 text-body"
                               >

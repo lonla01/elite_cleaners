@@ -4,7 +4,7 @@ import "server-only";
 import { after } from "next/server";
 import { getTranslations } from "next-intl/server";
 import { privacyNoticeVersion } from "@/config/legal";
-import { listServices } from "@/content";
+import { listServiceEntries } from "@/content";
 import type { FormState } from "@/lib/form-state";
 import { getCompany } from "@/server/company";
 import { db } from "@/server/db/client";
@@ -65,7 +65,7 @@ export async function submitContact(_prev: FormState, formData: FormData): Promi
 
   // Emails are sent after the response, so the visitor does not wait for the provider.
   after(async () => {
-    const [company, services] = await Promise.all([getCompany(), listServices(locale)]);
+    const [company, services] = await Promise.all([getCompany(), listServiceEntries(locale)]);
     const lead = {
       ...input,
       id,

@@ -1,7 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/config/locales";
 import { enabledLocales } from "@/config/locales";
-import { getSlugMaps, listServiceCategories, listServices } from "@/content";
+import { getSlugMaps, listServiceCategories, listServiceEntries } from "@/content";
 import { getCompany } from "@/server/company";
 import { Container } from "../container";
 import { Brand } from "./brand";
@@ -16,7 +16,7 @@ export async function SiteHeader({ locale }: { locale: Locale }) {
     getTranslations({ locale, namespace: "Common" }),
     getCompany(),
     listServiceCategories(locale),
-    listServices(locale),
+    listServiceEntries(locale),
     getSlugMaps(),
   ]);
   const locales: readonly Locale[] = enabledLocales;
