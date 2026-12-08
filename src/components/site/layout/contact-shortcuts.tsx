@@ -40,7 +40,7 @@ export function ContactShortcuts({ tel, whatsapp, phoneDisplay }: Props) {
             href="/contact"
             className={cn(buttonVariants({ variant: "primary" }), "hover:bg-success")}
           >
-            {t("requestQuote")}
+            {t("quoteButton")}
           </Link>
         )}
       </div>
@@ -67,7 +67,7 @@ export function ContactShortcuts({ tel, whatsapp, phoneDisplay }: Props) {
               "shadow-(--shadow-soft) hover:bg-success",
             )}
           >
-            {t("requestQuote")}
+            {t("quoteButton")}
           </Link>
         )}
       </div>
