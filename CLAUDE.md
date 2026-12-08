@@ -25,7 +25,7 @@ hosted on Railway. Repo: https://github.com/lonla01/elite_cleaners
 - **Partial payments** are supported through a `payments` table. An invoice becomes `paid` when
   its payments cover the total.
 - **No prices on the public site.** Quotes only.
-- **Hero slides autoplay** every 6 s with a sliding transition. They pause on hover and focus,
+- **Hero slides autoplay** every 4.2 s with a sliding transition. They pause on hover and focus,
   have a pause/play button, and start paused when the visitor prefers reduced motion.
 - **Areas map** is an inline SVG of the cantons, built from OpenStreetMap-derived data, with an
   ODbL attribution.
