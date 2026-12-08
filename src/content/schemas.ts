@@ -195,7 +195,9 @@ export const howItWorksPageSchema = z.object({
   hero: sectionIntroSchema.extend({ image: imageRefSchema }),
   steps: sectionIntroSchema.extend({ items: z.array(stepSchema) }),
   promises: sectionIntroSchema.extend({ items: z.array(featureSchema) }),
-  faq: sectionIntroSchema.extend({ items: z.array(faqItemSchema) }),
+  faq: sectionIntroSchema.extend({
+    groups: z.array(z.object({ title: z.string(), items: z.array(faqItemSchema).min(1) })).min(1),
+  }),
   cta: ctaSchema,
 });
 export type HowItWorksPage = z.infer<typeof howItWorksPageSchema>;

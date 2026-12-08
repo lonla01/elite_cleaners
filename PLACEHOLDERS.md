@@ -115,6 +115,25 @@ review" notice until its `reviewed` field is set to `true`. Company details (`{l
 - [ ] When the privacy policy changes materially, update its `updated` date and
       `privacyNoticeVersion` in `src/config/legal.ts` (stored with each lead and application).
 
+## How it works FAQ (in `content/<locale>/pages/how-it-works.json`) — to validate
+
+The 84 questions come from the owner, in French; the English is a translation. The company
+name, phone and email are filled in from the settings (`{companyName}`, `{phone}`, `{email}`).
+
+- [ ] Check every commercial and legal answer with a lawyer, and keep it in line with the
+      general terms (CGV) once they exist: 50 % deposit on acceptance, cancellation (free for 48
+      hours after the appointment confirmation is sent, then 50 % charged), damage and insurance
+      procedure, non-negotiable prices, stains not giving a right to a reduction, 48-hour
+      satisfaction guarantee, 30-day payment terms for businesses.
+- [ ] Cancellation wording: our reading of the owner's text (see above). Confirm it.
+- [ ] Recruitment: confirm that background checks are actually carried out (owner marked
+      it "à adapter").
+- [ ] Opening hours "every day, 7:00 to 22:00" and "7 days a week": make
+      `pages/contact.json` match (it still shows `[Monday to Friday, 8:00 to 18:00]`).
+- [ ] Claims to confirm: workshop for rugs and curtains, rug collection and delivery, partner
+      weaving craftsperson, feedback questionnaire after each job, online payment platform,
+      card and cash payments.
+
 ## French translation
 
 - [ ] Have a native French speaker review `messages/fr.json` and everything in `content/fr/`
