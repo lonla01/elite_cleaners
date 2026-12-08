@@ -16,7 +16,8 @@
     "placeholder": "Placeholder",
     "homeLinkLabel": "{company}, home page",
     "breadcrumbs": "Breadcrumb",
-    "home": "Home"
+    "home": "Home",
+    "translatedFrom": "{language, select, fr {Translated from French} en {Translated from English} de {Translated from German} lb {Translated from Luxembourgish} other {Translated}}"
   },
   "NotFound": {
     "title": "Page not found",

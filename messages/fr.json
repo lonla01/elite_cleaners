@@ -16,7 +16,8 @@
     "placeholder": "Exemple",
     "homeLinkLabel": "{company}, page d’accueil",
     "breadcrumbs": "Fil d’Ariane",
-    "home": "Accueil"
+    "home": "Accueil",
+    "translatedFrom": "{language, select, fr {Traduit du français} en {Traduit de l’anglais} de {Traduit de l’allemand} lb {Traduit du luxembourgeois} other {Traduit}}"
   },
   "NotFound": {
     "title": "Page introuvable",
