@@ -97,7 +97,8 @@ Photos of real staff or clients need their written consent (GDPR / image rights)
       response times, partners, products) against what the company actually does.
 - [ ] `communes/*.json`: local descriptions for the 6 starter areas. Check that they match
       where the company really works; add communes by adding an id to `content/communes.json`.
-- [ ] `pages/contact.json`: displayed opening hours `[Monday to Friday, 8:00 to 18:00]`.
+- [x] `pages/contact.json`: opening hours set to every day, 7:00 to 22:00 (also `openingHours`
+      in `src/config/company.ts`, used in structured data).
 - [ ] `pages/careers.json`: `[collective agreement]` wording for employment conditions.
 
 ## Legal pages (in `content/en/pages/`) — to review with a lawyer
@@ -128,8 +129,6 @@ name, phone and email are filled in from the settings (`{companyName}`, `{phone}
 - [ ] Cancellation wording: our reading of the owner's text (see above). Confirm it.
 - [ ] Recruitment: confirm that background checks are actually carried out (owner marked
       it "à adapter").
-- [ ] Opening hours "every day, 7:00 to 22:00" and "7 days a week": make
-      `pages/contact.json` match (it still shows `[Monday to Friday, 8:00 to 18:00]`).
 - [ ] Claims to confirm: workshop for rugs and curtains, rug collection and delivery, partner
       weaving craftsperson, feedback questionnaire after each job, online payment platform,
       card and cash payments.

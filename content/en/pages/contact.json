@@ -16,7 +16,7 @@
     "title": "Request a quote",
     "intro": "Fields marked optional can be left blank. The more you tell us, the more precise our first answer."
   },
-  "hours": "[Monday to Friday, 8:00 to 18:00]",
+  "hours": "Every day, 7:00 to 22:00",
   "next": {
     "title": "What happens next",
     "steps": [

@@ -33,7 +33,7 @@ export const companyDefaults = {
     linkedin: "",
     instagram: "",
   },
-  openingHours: "Mo-Fr 08:00-18:00",
+  openingHours: "Mo-Su 07:00-22:00",
 } as const;
 
 export type CompanyDetails = typeof companyDefaults;
