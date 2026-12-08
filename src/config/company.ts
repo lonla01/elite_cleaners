@@ -23,7 +23,7 @@ export const companyDefaults = {
   email: "contact@klelitecleaners.com",
   /** Receives notifications for new leads and job applications. */
   notificationEmail: "contact@klelitecleaners.com",
-  rcsNumber: "B000000",
+  rcsNumber: "B292521",
   businessPermitNumber: "[00000000/0]",
   vatNumber: "LU00000000",
   iban: "LU00 0000 0000 0000 0000",

@@ -70,7 +70,7 @@ test.describe("areas, testimonials, careers and legal pages", () => {
 
   test("legal pages fill in company details from the settings", async ({ page }) => {
     await page.goto("/en/legal-notice");
-    await expect(page.getByRole("main")).toContainText("RCS): B000000");
+    await expect(page.getByRole("main")).toContainText("RCS): B292521");
     await expect(page.getByRole("main")).not.toContainText("{rcs}");
   });
 });
