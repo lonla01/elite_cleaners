@@ -85,28 +85,22 @@
   },
   "commitment": {
     "eyebrow": "Our commitment",
-    "title": "Quiet excellence, kept every week",
-    "intro": "We are judged on the details nobody else notices, and on whether we keep our word.",
+    "title": "Unmistakable discretion, and support you can count on",
     "items": [
       {
         "icon": "heart-handshake",
         "title": "To our clients",
-        "body": "Consistency above all: the same people, the same standards and one point of contact who knows your home or premises."
+        "body": "A Luxembourg business that employs local talent and serves clients in all the neighbouring countries, and further afield on request. Consistent service and in-depth knowledge of our trade."
       },
       {
         "icon": "users",
         "title": "To our staff",
-        "body": "Fair contracts, proper training and stable schedules. Respected teams do their best work and stay with us."
-      },
-      {
-        "icon": "home",
-        "title": "To our community",
-        "body": "A Luxembourg business employing local talent and serving clients in every canton of the country."
+        "body": "Fair employment contracts that go beyond market standards, and management deeply rooted in respect for each person and their personal growth."
       },
       {
         "icon": "leaf",
         "title": "To the environment",
-        "body": "Eco-responsible products, microfibre systems and route planning that reduces water, waste and travel."
+        "body": "Eco-responsible and probiotic products, microfibre equipment and optimised routes that save water, limit waste and cut travel."
       }
     ]
   },
@@ -137,10 +131,5 @@
     "eyebrow": "Client words",
     "title": "What our clients value most",
     "link": { "label": "Read more testimonials", "href": "/testimonials" }
-  },
-  "cta": {
-    "title": "Let us take care of it",
-    "body": "Tell us about your home or premises. We will reply within one working day to arrange a consultation.",
-    "primary": { "label": "QUOTE", "href": "/contact" }
   }
 }

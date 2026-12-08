@@ -7,7 +7,6 @@ import {
   Container,
   ContentButtonLink,
   ContentImage,
-  CtaBand,
   Eyebrow,
   FeatureGrid,
   Heading,
@@ -73,7 +72,10 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
       <Section>
         <Container className="space-y-14">
           <SectionHeader {...page.commitment} />
-          <FeatureGrid items={page.commitment.items} />
+          <FeatureGrid
+            items={page.commitment.items}
+            className={page.commitment.items.length === 3 ? "lg:grid-cols-3" : undefined}
+          />
         </Container>
       </Section>
 
@@ -96,8 +98,6 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
           <TestimonialCards items={testimonials} locale={locale} />
         </Container>
       </Section>
-
-      <CtaBand {...page.cta} />
     </main>
   );
 }
