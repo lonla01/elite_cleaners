@@ -9,10 +9,13 @@ Defaults are in `src/config/company.ts`. From milestone 6, edit them in **/admin
 - [x] Company name: KLELITECLEANERS Luxembourg (monogram "KL" in the header and footer)
 - [x] Legal name: KLELITECLEANERS Luxembourg S.à r.l.
 - [ ] Tagline
-- [ ] Registered address (street, L-postcode, city)
-- [x] Contact email: info@klelitecleaners.com
-- [ ] Phone (+352), WhatsApp number, lead notification email
-- [ ] RCS number, business permit (autorisation d'établissement) number, VAT number (LU…)
+- [x] Contact email: contact@klelitecleaners.com
+- [x] Phone: +352 661 513 161
+- [x] Registered address: Rue des Mérovingiens 8, L-8070 Bertrange
+- [x] WhatsApp: +352 661 513 161 (same as the phone)
+- [x] Lead notification email: contact@klelitecleaners.com
+- [x] RCS number: B292521
+- [ ] Business permit (autorisation d'établissement) number, VAT number (LU…)
 - [ ] IBAN / BIC
 - [ ] Year founded
 - [ ] Logo (SVG preferred) and favicon
@@ -90,8 +93,12 @@ Photos of real staff or clients need their written consent (GDPR / image rights)
 
 ## Content placeholders (in `content/en/`)
 
-- [ ] `testimonials.json`: 6 placeholder testimonials (the home page shows the first 3),
-      published only with each client's written consent.
+- [x] `testimonials.json`: 17 genuine testimonials supplied by the owner, who confirmed each
+      client's consent to publication under the name shown (08/12/2026). The home page shows
+      the first 3. Spelling, typos and punctuation corrected without changing words; quotes in
+      another language than the page are translations, marked as such on the site.
+- [ ] Have the English translations of the French testimonials (and both translations of the
+      Luxembourgish one) checked.
 - [ ] `pages/about.json`: founding story paragraph, `[XX] years`, insurer and cover.
 - [ ] `services/*.json`: original service descriptions. Review every claim (vetting checks,
       response times, partners, products) against what the company actually does.

@@ -10,6 +10,8 @@ export async function TestimonialCards({
   locale: Locale;
 }) {
   const t = await getTranslations({ locale, namespace: "Common" });
+  // Typographic quotation marks for the page language.
+  const [open, close] = locale === "fr" ? ["«\u00a0", "\u00a0»"] : ["“", "”"];
   return (
     <ul className="grid gap-6 md:grid-cols-3">
       {items.map((item) => (
@@ -24,11 +26,20 @@ export async function TestimonialCards({
               </span>
             )}
             <blockquote className="font-heading text-xl leading-snug text-ink">
-              <p>“{item.quote}”</p>
+              <p>
+                {open}
+                {item.quote}
+                {close}
+              </p>
             </blockquote>
-            <figcaption className="text-sm">
+            <figcaption className="space-y-1 text-sm">
               <span className="block font-medium text-ink">{item.author}</span>
-              <span className="text-muted">{item.context}</span>
+              <span className="block text-muted">{item.context}</span>
+              {item.language !== locale && (
+                <span className="block text-muted italic">
+                  {t("translatedFrom", { language: item.language })}
+                </span>
+              )}
             </figcaption>
           </figure>
         </li>

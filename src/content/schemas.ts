@@ -157,6 +157,11 @@ export const testimonialSchema = z.object({
   author: z.string(),
   context: z.string(),
   category: z.enum(serviceCategoryIds),
+  /**
+   * Language the client wrote in. When it differs from the page locale, the quote shown is a
+   * translation and the card says so.
+   */
+  language: z.enum(["en", "fr", "de", "lb"]),
   /** Placeholders are visibly marked on the site until replaced with genuine, consented quotes. */
   placeholder: z.boolean(),
 });

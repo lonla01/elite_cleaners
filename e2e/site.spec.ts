@@ -45,7 +45,7 @@ test.describe("public site layout", () => {
 
   test("sticky quote button links to the contact page", async ({ page }) => {
     await page.goto("/en/about");
-    const quote = page.getByRole("link", { name: "Request a quote" }).last();
+    const quote = page.getByRole("link", { name: "QUOTE", exact: true }).last();
     await expect(quote).toBeVisible();
     await expect(quote).toHaveAttribute("href", "/en/contact");
   });

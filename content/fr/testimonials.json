@@ -1,50 +1,155 @@
 [
   {
-    "id": "placeholder-1",
-    "quote": "[Exemple] À remplacer par un véritable témoignage d’un client particulier, publié uniquement avec son accord écrit.",
-    "author": "[Nom ou initiales du client]",
-    "context": "[Résidence privée, Belair]",
+    "id": "lil-be",
+    "quote": "J’ai fait nettoyer mon canapé, un tapis et mes deux matelas par Klelitecleaners au Luxembourg, et je suis vraiment très satisfaite du résultat. Tout était impeccable une fois l’équipe partie. Les tissus sont propres, frais et comme neufs. Un service professionnel, ponctuel et très soigneux. Ils prennent vraiment le temps de faire un travail de qualité, et la différence se voit tout de suite. Je ferai très bientôt de nouveau appel à eux pour le nettoyage de ma terrasse. Je recommande vivement cette entreprise.",
+    "author": "Lil BE",
+    "context": "Canapé, tapis et matelas · Luxembourg",
     "category": "residential",
-    "placeholder": true
+    "language": "en",
+    "placeholder": false
   },
   {
-    "id": "placeholder-2",
-    "quote": "[Exemple] À remplacer par un véritable témoignage d’un client entreprise, publié uniquement avec son accord écrit.",
-    "author": "[Nom, fonction]",
-    "context": "[Institution financière, Kirchberg]",
-    "category": "corporate",
-    "placeholder": true
-  },
-  {
-    "id": "placeholder-3",
-    "quote": "[Exemple] À remplacer par un véritable témoignage d’un client en intendance, publié uniquement avec son accord écrit.",
-    "author": "[Nom ou initiales du client]",
-    "context": "[Maison familiale, Strassen]",
-    "category": "housekeeping",
-    "placeholder": true
-  },
-  {
-    "id": "placeholder-4",
-    "quote": "[Exemple] À remplacer par un véritable témoignage d’un client fin de bail ou grand ménage, publié uniquement avec son accord écrit.",
-    "author": "[Nom ou initiales du client]",
-    "context": "[Appartement, Luxembourg-Ville]",
+    "id": "melanie-ji",
+    "quote": "Nettoyage de fin de chantier réalisé avant l’arrivée d’un nouveau locataire : parfait du début à la fin. L’appartement était très, très propre, chaque détail a été soigné. Travail irréprochable, sérieux et professionnel. Un grand merci pour la qualité de la prestation, je recommande vivement !",
+    "author": "Mélanie JI",
+    "context": "Fin de chantier avant un nouveau locataire",
     "category": "residential",
-    "placeholder": true
+    "language": "fr",
+    "placeholder": false
   },
   {
-    "id": "placeholder-5",
-    "quote": "[Exemple] À remplacer par un véritable témoignage d’un responsable de bureaux ou de cabinet, publié uniquement avec son accord écrit.",
-    "author": "[Nom, fonction]",
-    "context": "[Cabinet médical, Bertrange]",
-    "category": "corporate",
-    "placeholder": true
+    "id": "tessa-silva",
+    "quote": "Excellent service de nettoyage de canapé à Luxembourg-Ville avec KLelitecleaners. Résultat impeccable. Travail professionnel, soigné et efficace. Je recommande sans hésiter.",
+    "author": "Tessa SILVA",
+    "context": "Canapé · Luxembourg-Ville",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
   },
   {
-    "id": "placeholder-6",
-    "quote": "[Exemple] À remplacer par un véritable témoignage d’un exploitant d’appartements meublés, publié uniquement avec son accord écrit.",
-    "author": "[Nom, fonction]",
-    "context": "[Appartements meublés, Esch-sur-Alzette]",
-    "category": "housekeeping",
-    "placeholder": true
+    "id": "tibor-groteclaes",
+    "quote": "J’ai fait appel à KLelitecleaners pour le nettoyage de mes tapis et de mon canapé, et je suis très satisfait.",
+    "author": "Tibor GROTECLAES",
+    "context": "Tapis et canapé",
+    "category": "residential",
+    "language": "lb",
+    "placeholder": false
+  },
+  {
+    "id": "yanis-ketani",
+    "quote": "Super service de nettoyage, je recommande.",
+    "author": "Yanis KETANI",
+    "context": "Avis client",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
+  },
+  {
+    "id": "chef-alves",
+    "quote": "Meilleure entreprise de nettoyage sur Luxembourg, je recommande vivement !",
+    "author": "Chef ALVES",
+    "context": "Avis client",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
+  },
+  {
+    "id": "anthony-sanchez",
+    "quote": "Service impeccable, efficace et minutieux. Je recommande vivement cette entreprise !",
+    "author": "Anthony SANCHEZ",
+    "context": "Avis client",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
+  },
+  {
+    "id": "aurore-conte",
+    "quote": "Moi qui ai pour habitude de toujours tout faire toute seule… J’ai, sur la recommandation d’un proche, fait appel à l’entreprise KLelitecleaners pour un nettoyage de canapé à domicile au Luxembourg. Il s’avère que j’ai été plus qu’agréablement surprise par l’efficacité de cette petite équipe de professionnels. Ils étaient efficaces, rapides et d’une gentillesse ! Mon canapé a retrouvé un second souffle, il est comme neuf. Je n’hésiterai pas à vous recommander auprès de mes proches et à faire de nouveau appel à vos services pour mes tapis, mes matelas et les autres prestations que vous proposez. Encore merci à vous et à bientôt !",
+    "author": "Aurore CONTE",
+    "context": "Canapé à domicile · Luxembourg",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
+  },
+  {
+    "id": "nari",
+    "quote": "Un grand merci ! Après plusieurs essais « DIY » infructueux, j’ai décidé de contacter des pros pour venir à bout des taches et salissures faites par les enfants et mon animal de compagnie. Je pensais que mon canapé, mon tapis et mon matelas étaient irrécupérables… J’ai enfin retrouvé un intérieur propre et, surtout, je ne suis plus obligée de cacher mon canapé sous des plaids. Respect des délais, ponctuels, travail impeccable. Ravie ! Bravo ! Je referai appel à vos services prochainement pour mes autres matelas.",
+    "author": "Nari",
+    "context": "Canapé, tapis et matelas",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
+  },
+  {
+    "id": "fatih-koc",
+    "quote": "Merci beaucoup à KLelitecleaners Luxembourg pour le nettoyage à domicile de mon canapé et mes tapis. Tout était nickel. 👍🏼🤩",
+    "author": "Fatih KOC",
+    "context": "Canapé et tapis à domicile",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
+  },
+  {
+    "id": "nathalie-masson",
+    "quote": "Nettoyage complet d’un appartement. Travail impeccable. Et les personnes sont d’une amabilité et d’une gentillesse incroyables. Je recommande pleinement.",
+    "author": "Nathalie MASSON",
+    "context": "Nettoyage complet d’un appartement",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
+  },
+  {
+    "id": "sayfouborz-che",
+    "quote": "Je vous remercie beaucoup de votre professionnalisme et de votre gentillesse. Je conseille à tout le monde d’appeler cette entreprise, super travail qu’ils m’ont fait. Une chose est sûre, c’est la meilleure entreprise de nettoyage !",
+    "author": "SayfouBorz CHE",
+    "context": "Avis client",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
+  },
+  {
+    "id": "jorge-semedo",
+    "quote": "Je recommande vivement cette entreprise. Travail magnifique, très professionnel et soigné. Le résultat est impeccable, je suis vraiment satisfait. Merci pour votre sérieux et votre efficacité !",
+    "author": "Jorge SEMEDO",
+    "context": "Avis client",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
+  },
+  {
+    "id": "b-guerder",
+    "quote": "Excellente société de nettoyage ! Prestation impeccable, travail soigné et très professionnel. Équipe sérieuse, ponctuelle et efficace. Le résultat était parfaitement conforme à mes attentes. Je recommande sans hésiter.",
+    "author": "B. GUERDER",
+    "context": "Avis client",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
+  },
+  {
+    "id": "julie-ries",
+    "quote": "Expérience au top du début à la fin pour un nettoyage de fin de chantier ! De la prise de rendez-vous jusqu’à la remise des clés, tout a été parfaitement géré. L’équipe est très compétente, professionnelle et fait preuve d’une véritable expertise. Le résultat était impeccable. Je recommande vivement KLELITECLEANERS.",
+    "author": "Julie RIES",
+    "context": "Fin de chantier",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
+  },
+  {
+    "id": "chantal-guerder",
+    "quote": "Ils sont venus nettoyer mon canapé et mes deux tapis à mon domicile. Service tip top, personnel très agréable. Je suis très satisfaite du résultat. Je recommande.",
+    "author": "Chantal GUERDER",
+    "context": "Canapé et deux tapis à domicile",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
+  },
+  {
+    "id": "cecile-smyk",
+    "quote": "Je recommande fortement cette entreprise de nettoyage ! Ils ont réalisé un nettoyage impeccable de mon canapé et de mes tapis à mon domicile à Thionville, et je suis absolument ravie du résultat. L’équipe est professionnelle, ponctuelle et vraiment à l’écoute des besoins. Leur travail dépasse de loin toutes mes attentes : les taches tenaces ont complètement disparu, les tissus sont propres, doux et sentent bon. On sent qu’ils ont à cœur de satisfaire leurs clients. Le rapport qualité-prix est excellent pour un service d’une telle qualité. Un grand merci à toute l’équipe ! Je n’hésiterai pas à faire de nouveau appel à eux et à les recommander à mes amis et à ma famille.",
+    "author": "Cécile SMYK",
+    "context": "Canapé et tapis à domicile · Thionville",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
   }
 ]

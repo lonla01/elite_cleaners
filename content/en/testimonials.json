@@ -1,50 +1,155 @@
 [
   {
-    "id": "placeholder-1",
-    "quote": "[Placeholder] Replace with a genuine testimonial from a residential client, published only with their written consent.",
-    "author": "[Client name or initials]",
-    "context": "[Private residence, Belair]",
+    "id": "lil-be",
+    "quote": "I had my sofa, one carpet and my two mattresses cleaned by Klelitecleaners in Luxembourg, and I'm really very satisfied with the result. Everything was spotless after the team finished. The fabrics look clean, fresh and like new again. Professional, punctual and very careful service. They really take the time to do quality work, and you can see the difference immediately. I will definitely be using them again soon for the cleaning of my terrace. I highly recommend this company.",
+    "author": "Lil BE",
+    "context": "Sofa, rug and mattresses · Luxembourg",
     "category": "residential",
-    "placeholder": true
+    "language": "en",
+    "placeholder": false
   },
   {
-    "id": "placeholder-2",
-    "quote": "[Placeholder] Replace with a genuine testimonial from a corporate client, published only with their written consent.",
-    "author": "[Name, role]",
-    "context": "[Financial institution, Kirchberg]",
-    "category": "corporate",
-    "placeholder": true
-  },
-  {
-    "id": "placeholder-3",
-    "quote": "[Placeholder] Replace with a genuine testimonial from a housekeeping client, published only with their written consent.",
-    "author": "[Client name or initials]",
-    "context": "[Family home, Strassen]",
-    "category": "housekeeping",
-    "placeholder": true
-  },
-  {
-    "id": "placeholder-4",
-    "quote": "[Placeholder] Replace with a genuine testimonial from an end-of-tenancy or deep-cleaning client, published only with their written consent.",
-    "author": "[Client name or initials]",
-    "context": "[Apartment, Luxembourg City]",
+    "id": "melanie-ji",
+    "quote": "Post-construction cleaning before a new tenant moved in: perfect from start to finish. The apartment was very, very clean, and every detail was taken care of. Flawless, reliable and professional work. Many thanks for the quality of the service, I highly recommend them!",
+    "author": "Mélanie JI",
+    "context": "Post-construction clean before a new tenant",
     "category": "residential",
-    "placeholder": true
+    "language": "fr",
+    "placeholder": false
   },
   {
-    "id": "placeholder-5",
-    "quote": "[Placeholder] Replace with a genuine testimonial from an office or practice manager, published only with their written consent.",
-    "author": "[Name, role]",
-    "context": "[Medical practice, Bertrange]",
-    "category": "corporate",
-    "placeholder": true
+    "id": "tessa-silva",
+    "quote": "Excellent sofa cleaning service in Luxembourg City with KLelitecleaners. A flawless result. Professional, careful and efficient work. I recommend them without hesitation.",
+    "author": "Tessa SILVA",
+    "context": "Sofa · Luxembourg City",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
   },
   {
-    "id": "placeholder-6",
-    "quote": "[Placeholder] Replace with a genuine testimonial from a serviced-apartment operator, published only with their written consent.",
-    "author": "[Name, role]",
-    "context": "[Serviced apartments, Esch-sur-Alzette]",
-    "category": "housekeeping",
-    "placeholder": true
+    "id": "tibor-groteclaes",
+    "quote": "I used KLelitecleaners for rug and sofa cleaning, and I am very satisfied.",
+    "author": "Tibor GROTECLAES",
+    "context": "Rugs and sofa",
+    "category": "residential",
+    "language": "lb",
+    "placeholder": false
+  },
+  {
+    "id": "yanis-ketani",
+    "quote": "Great cleaning service, I recommend it.",
+    "author": "Yanis KETANI",
+    "context": "Client review",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
+  },
+  {
+    "id": "chef-alves",
+    "quote": "The best cleaning company in Luxembourg, I highly recommend it!",
+    "author": "Chef ALVES",
+    "context": "Client review",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
+  },
+  {
+    "id": "anthony-sanchez",
+    "quote": "Flawless, efficient and meticulous service. I highly recommend this company!",
+    "author": "Anthony SANCHEZ",
+    "context": "Client review",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
+  },
+  {
+    "id": "aurore-conte",
+    "quote": "I'm used to always doing everything myself… On the recommendation of someone close to me, I called on KLelitecleaners for an at-home sofa cleaning in Luxembourg. I was more than pleasantly surprised by how efficient this small team of professionals was. They were efficient, quick and so kind! My sofa has a new lease of life; it's like new. I won't hesitate to recommend you to my family and friends, or to call on you again for my rugs, my mattresses and the other services you offer. Thank you again, and see you soon!",
+    "author": "Aurore CONTE",
+    "context": "At-home sofa cleaning · Luxembourg",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
+  },
+  {
+    "id": "nari",
+    "quote": "Thank you so much! After several unsuccessful DIY attempts, I decided to call in the professionals to deal with the stains and marks left by the children and my pet. I thought my sofa, rug and mattress were beyond saving… I finally have a clean home again and, above all, I no longer have to hide my sofa under throws. On time, punctual, flawless work. Delighted! Well done! I will call on you again soon for my other mattresses.",
+    "author": "Nari",
+    "context": "Sofa, rug and mattress",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
+  },
+  {
+    "id": "fatih-koc",
+    "quote": "Many thanks to KLelitecleaners Luxembourg for cleaning my sofa and rugs at home. Everything was spotless. 👍🏼🤩",
+    "author": "Fatih KOC",
+    "context": "At-home sofa and rug cleaning",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
+  },
+  {
+    "id": "nathalie-masson",
+    "quote": "A full apartment clean. Flawless work. And the people are incredibly friendly and kind. I fully recommend them.",
+    "author": "Nathalie MASSON",
+    "context": "Full apartment clean",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
+  },
+  {
+    "id": "sayfouborz-che",
+    "quote": "Thank you very much for your professionalism and kindness. I advise everyone to call this company; they did a great job for me. One thing is certain: it's the best cleaning company!",
+    "author": "SayfouBorz CHE",
+    "context": "Client review",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
+  },
+  {
+    "id": "jorge-semedo",
+    "quote": "I highly recommend this company. Beautiful work, very professional and careful. The result is flawless, and I'm really satisfied. Thank you for your reliability and efficiency!",
+    "author": "Jorge SEMEDO",
+    "context": "Client review",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
+  },
+  {
+    "id": "b-guerder",
+    "quote": "An excellent cleaning company! Flawless service, careful and very professional work. A reliable, punctual and efficient team. The result fully met my expectations. I recommend them without hesitation.",
+    "author": "B. GUERDER",
+    "context": "Client review",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
+  },
+  {
+    "id": "julie-ries",
+    "quote": "A top-class experience from start to finish for a post-construction clean! From booking the appointment to handing back the keys, everything was perfectly managed. The team is highly skilled and professional, with real expertise. The result was flawless. I highly recommend KLELITECLEANERS.",
+    "author": "Julie RIES",
+    "context": "Post-construction clean",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
+  },
+  {
+    "id": "chantal-guerder",
+    "quote": "They came to clean my sofa and my two rugs at home. Top-notch service, very pleasant staff. I'm very satisfied with the result. I recommend them.",
+    "author": "Chantal GUERDER",
+    "context": "At-home sofa and two rugs",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
+  },
+  {
+    "id": "cecile-smyk",
+    "quote": "I strongly recommend this cleaning company! They did a flawless job of cleaning my sofa and rugs at my home in Thionville, and I'm absolutely delighted with the result. The team is professional, punctual and really listens to your needs. Their work far exceeded all my expectations: stubborn stains disappeared completely, and the fabrics are clean, soft and smell good. You can tell they really care about satisfying their clients. Excellent value for money for such a high-quality service. A big thank you to the whole team! I won't hesitate to call on them again and to recommend them to my friends and family.",
+    "author": "Cécile SMYK",
+    "context": "At-home sofa and rugs · Thionville",
+    "category": "residential",
+    "language": "fr",
+    "placeholder": false
   }
 ]
