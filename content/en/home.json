@@ -13,7 +13,7 @@
         "cta": { "label": "Discover our services", "href": "/services" },
         "image": {
           "key": "hero-residential",
-          "alt": "A bright, elegant living room with a classic rug and tall windows"
+          "alt": "A sunlit living room with a grey sofa, leather poufs and tall wood-framed windows"
         }
       },
       {
@@ -24,7 +24,7 @@
         "cta": { "label": "Explore corporate cleaning", "href": "/services" },
         "image": {
           "key": "hero-corporate",
-          "alt": "A calm office lobby with wood-panelled columns and floor-to-ceiling glass"
+          "alt": "A serene bedroom with walnut joinery, a padded headboard and softly lit shelves"
         }
       },
       {
@@ -35,7 +35,7 @@
         "cta": { "label": "Explore housekeeping", "href": "/services" },
         "image": {
           "key": "hero-housekeeping",
-          "alt": "A softly lit walk-in wardrobe with neatly folded clothes behind glass doors"
+          "alt": "Close-up of a grey linen sofa with plump cushions beside a green plant"
         }
       },
       {
@@ -46,45 +46,42 @@
         "cta": { "label": "Explore post-renovation cleaning", "href": "/services" },
         "image": {
           "key": "hero-post-renovation",
-          "alt": "A newly finished white kitchen with a marble floor and gleaming surfaces"
+          "alt": "A spotless open living room with a cream sofa, polished tiled floor and large window"
         }
       }
     ]
   },
   "trust": [
     {
-      "icon": "shield",
-      "value": "Fully insured",
-      "label": "Professional liability cover [insurer to confirm]"
+      "icon": "lock",
+      "value": "Confidentiality",
+      "label": "All information about our clients and the services they request is kept confidential"
+    },
+    {
+      "icon": "calendar",
+      "value": "Tailored service",
+      "label": "7 days a week"
     },
     {
       "icon": "user-check",
-      "value": "Vetted staff",
-      "label": "Background-checked and trained in-house"
+      "value": "Multilingual staff",
+      "label": "Background-checked"
     },
-    { "icon": "award", "value": "[XX] years", "label": "Of experience in Luxembourg" },
+    {
+      "icon": "award",
+      "value": "Proven qualifications",
+      "label": "Confirmed technical expertise"
+    },
     {
       "icon": "leaf",
       "value": "Eco-responsible",
-      "label": "Products selected for people and planet"
-    },
-    { "icon": "lock", "value": "Confidential", "label": "Signed agreements on request" }
+      "label": "Products chosen to suit different sensitivities and to help protect nature"
+    }
   ],
-  "trustedBy": {
-    "title": "Trusted by institutions and private clients across Luxembourg",
-    "logos": [
-      { "name": "[Client logo 1]", "placeholder": true },
-      { "name": "[Client logo 2]", "placeholder": true },
-      { "name": "[Client logo 3]", "placeholder": true },
-      { "name": "[Client logo 4]", "placeholder": true },
-      { "name": "[Client logo 5]", "placeholder": true },
-      { "name": "[Client logo 6]", "placeholder": true }
-    ]
-  },
   "categories": {
     "eyebrow": "Our services",
-    "title": "Tailored care for every kind of space",
-    "intro": "Every engagement begins with a conversation and a visit, never with a price list. We then build a plan around your premises, your schedule and your standards."
+    "title": "A tailored service for every space and every circumstance",
+    "intro": "Every engagement begins with a phone call, an email follow-up and a meeting with you, so that together we can set out the next steps, meet your needs down to the smallest detail and schedule the services to be delivered within agreed timeframes."
   },
   "commitment": {
     "eyebrow": "Our commitment",
@@ -144,7 +141,6 @@
   "cta": {
     "title": "Let us take care of it",
     "body": "Tell us about your home or premises. We will reply within one working day to arrange a consultation.",
-    "primary": { "label": "Request a quote", "href": "/contact" },
-    "secondary": { "label": "How it works", "href": "/how-it-works" }
+    "primary": { "label": "QUOTE", "href": "/contact" }
   }
 }

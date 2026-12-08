@@ -5,8 +5,8 @@
   },
   "hero": {
     "eyebrow": "About us",
-    "title": "Care you can rely on, discretion you never have to ask for",
-    "intro": "For [XX] years we have looked after private residences, offices and institutions across Luxembourg, quietly and to the same exacting standard every time.",
+    "title": "A tailored service you can rely on, discretion you never have to ask for",
+    "intro": "KLELITECLEANERS Luxembourg is made up of close-knit teams, strengthened by its values and a strong sense of responsibility. Private residences, offices and institutions in Luxembourg and neighbouring countries are always cleaned under optimal conditions, where discretion and attention to detail are an integral part of the company's standards.",
     "image": {
       "key": "about-hero",
       "alt": "A gloved hand polishing a mirror with a sponge"
@@ -15,29 +15,28 @@
   "story": {
     "title": "Our story",
     "paragraphs": [
-      "[Placeholder: founding story. Who started the company, when and why. Two or three sentences in the owner's own words.]",
-      "From the beginning, we chose to grow slowly and to work with the same people for many years. That continuity is what our clients notice first: they know who will come, when, and what will be done.",
-      "Today our teams serve households in Belair, Limpertsberg and Strassen as well as offices in Kirchberg, Cloche d'Or and the Gare district. Some of our clients are among the country's most security-conscious institutions."
+      "KLELITECLEANERS S.à.r.l.-S is a 100% Luxembourg company, and proud of it, founded by people from the worlds of high-end hospitality and luxury. The scarcity, or even complete absence, of truly high-quality cleaning services in the Grand Duchy of Luxembourg's standardised market led to the creation of a company in its own right. High-end cleaning, housekeeping and concierge services allow every client to enjoy exceptional services that reflect who they are. KLELITECLEANERS S.à.r.l.-S has chosen to grow at a human rather than a commercial pace, respecting the needs, cultures and expectations of a clientele that can easily tell the difference between a high-quality, exceptional service and a standard one. Today, we work in the Grand Duchy of Luxembourg, in neighbouring countries depending on the nature of the services requested, and also in Andorra, Switzerland and Liechtenstein. Our assignments are as numerous as they are varied, sometimes in unusual places that inspire us to dream ever bigger and ever more beautifully.",
+      "We favour a client relationship equal to the one we have with the members of KLELITECLEANERS S.à.r.l.-S: a deep sense of understanding for every situation, however unique, a positive energy that spreads, communication that is both clear and discreet so as to disturb as little as possible, and respect for loyalty. Our clients expect us never to fall short of these values, as essential as they are fundamental."
     ]
   },
   "values": {
     "eyebrow": "What guides us",
-    "title": "Four principles behind every visit",
+    "title": "Four pillars",
     "items": [
       {
         "icon": "calendar",
         "title": "Consistency",
-        "body": "The same vetted cleaner, on the same day and at the same time, for every recurring client."
+        "body": "Our recurring services are scheduled with your comfort in mind, with the same cleaner sent each time."
       },
       {
         "icon": "lock",
         "title": "Confidentiality",
-        "body": "What we see and hear stays with us. Confidentiality agreements are available for every engagement."
+        "body": "Everything we see and hear is subject to strict confidentiality, whatever the circumstances."
       },
       {
         "icon": "check",
         "title": "Reliability",
-        "body": "Cover is arranged in advance for holidays and absences, so your service never simply stops."
+        "body": "Our teams are checked regularly during their work, and the background of every new team member is always verified."
       },
       {
         "icon": "leaf",
@@ -76,7 +75,6 @@
   "cta": {
     "title": "Meet us in person",
     "body": "The best way to know us is a consultation at your home or premises, without obligation.",
-    "primary": { "label": "Request a quote", "href": "/contact" },
-    "secondary": { "label": "How it works", "href": "/how-it-works" }
+    "primary": { "label": "QUOTE", "href": "/contact" }
   }
 }

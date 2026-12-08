@@ -17,12 +17,8 @@
     "title": "Faites vous-même la différence",
     "body": "Présentez-nous votre logement ou vos locaux et nous organiserons une consultation au moment qui vous convient.",
     "primary": {
-      "label": "Demander un devis",
+      "label": "DEVIS",
       "href": "/contact"
-    },
-    "secondary": {
-      "label": "Notre méthode",
-      "href": "/how-it-works"
     }
   }
 }

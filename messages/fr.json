@@ -13,7 +13,6 @@
     "callUsAt": "Appelez-nous au {phone}",
     "whatsappLabel": "Écrivez-nous sur WhatsApp",
     "placeholder": "Exemple",
-    "logoPlaceholder": "Emplacement pour logo client : {name}",
     "homeLinkLabel": "{company}, page d’accueil",
     "breadcrumbs": "Fil d’Ariane",
     "home": "Accueil"
@@ -44,9 +43,8 @@
   "Carousel": {
     "label": "Services à la une",
     "slide": "Diapositive {current} sur {total}",
-    "goTo": "Afficher la diapositive {index} : {title}",
-    "previous": "Diapositive précédente",
-    "next": "Diapositive suivante"
+    "pause": "Mettre le diaporama en pause",
+    "play": "Lancer le diaporama"
   },
   "Footer": {
     "services": "Services",
@@ -58,7 +56,9 @@
     "legalNotice": "Mentions légales",
     "copyright": "© {year} {legalName}. Tous droits réservés.",
     "registration": "RCS {rcs} · TVA {vat}",
-    "coverage": "Au service des douze cantons du Grand-Duché de Luxembourg."
+    "coverage": "Au service des douze cantons du Grand-Duché de Luxembourg.",
+    "postWorksCleaning": "Nettoyage après chantier ou sinistre",
+    "upholsteryCleaning": "Nettoyage textile d’ameublement"
   },
   "Home": {
     "processStep": "Étape {number}"

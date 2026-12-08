@@ -18,7 +18,7 @@ test.describe("French", () => {
     await expect(page.getByRole("heading", { level: 1 })).toContainText("Le souci du détail");
     await page.goto("/fr/a-propos");
     await expect(page.getByRole("heading", { level: 1 })).toContainText(
-      "Un soin sur lequel compter",
+      "Un service sur mesure sur lequel compter",
     );
   });
 

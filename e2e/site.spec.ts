@@ -6,24 +6,27 @@ test.describe("public site layout", () => {
     await expect(page.locator("h1")).toHaveCount(1);
     await expect(page.getByRole("region", { name: "Featured services" })).toBeVisible();
     await expect(
-      page.getByRole("heading", { name: "Tailored care for every kind of space" }),
+      page.getByRole("heading", {
+        name: "A tailored service for every space and every circumstance",
+      }),
     ).toBeVisible();
   });
 
-  test("hero carousel is manual and keyboard operable", async ({ page }) => {
+  test("hero carousel rotates by itself and can be paused", async ({ page }) => {
+    test.slow();
     await page.goto("/en");
-    const tabs = page.getByRole("tab");
-    await expect(tabs).toHaveCount(4);
-    await expect(tabs.first()).toHaveAttribute("aria-selected", "true");
-    await page.getByRole("button", { name: "Next slide" }).click();
-    await expect(tabs.nth(1)).toHaveAttribute("aria-selected", "true");
-    await tabs.nth(1).focus();
-    await page.keyboard.press("ArrowRight");
-    await expect(tabs.nth(2)).toHaveAttribute("aria-selected", "true");
-    await expect(tabs.nth(2)).toBeFocused();
-    // No autoplay: the selection is unchanged after waiting.
-    await page.waitForTimeout(1500);
-    await expect(tabs.nth(2)).toHaveAttribute("aria-selected", "true");
+    const slides = page.locator('[aria-roledescription="slide"]');
+    await expect(slides).toHaveCount(4);
+    await expect(page.getByRole("button", { name: /previous|next/i })).toHaveCount(0);
+    await expect(slides.first()).toHaveAttribute("aria-current", "true");
+    await expect(slides.nth(1)).toHaveAttribute("aria-current", "true", { timeout: 8000 });
+    await page.getByRole("button", { name: "Pause slideshow" }).click();
+    // Move focus and pointer away so only the pause button keeps it still.
+    await page.locator("body").focus();
+    await page.mouse.move(0, 0);
+    await page.waitForTimeout(7000);
+    await expect(slides.nth(1)).toHaveAttribute("aria-current", "true");
+    await expect(page.getByRole("button", { name: "Play slideshow" })).toBeVisible();
   });
 
   test("pages have unique titles and canonical + hreflang links", async ({ page }) => {
@@ -73,7 +76,9 @@ test.describe("desktop navigation", () => {
       .getByRole("link", { name: "About" })
       .click();
     await expect(page).toHaveURL(/\/en\/about$/);
-    await expect(page.getByRole("heading", { level: 1 })).toContainText("Care you can rely on");
+    await expect(page.getByRole("heading", { level: 1 })).toContainText(
+      "A tailored service you can rely on",
+    );
   });
 });
 

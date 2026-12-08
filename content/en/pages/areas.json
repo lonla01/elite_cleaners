@@ -45,7 +45,7 @@
   "cta": {
     "title": "Check availability in your area",
     "body": "Tell us where your home or premises are, and what you need. We will confirm availability and arrange a consultation.",
-    "primary": { "label": "Request a quote", "href": "/contact" },
+    "primary": { "label": "QUOTE", "href": "/contact" },
     "secondary": { "label": "Our services", "href": "/services" }
   }
 }

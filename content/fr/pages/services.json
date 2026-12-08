@@ -16,12 +16,8 @@
     "title": "Vous ne savez pas quel service choisir ?",
     "body": "Présentez-nous votre logement ou vos locaux. Nous vous recommanderons la bonne combinaison de services et vous préparerons un devis écrit.",
     "primary": {
-      "label": "Demander un devis",
+      "label": "DEVIS",
       "href": "/contact"
-    },
-    "secondary": {
-      "label": "Notre méthode",
-      "href": "/how-it-works"
     }
   }
 }

@@ -13,7 +13,7 @@
  * for hours), so bump this whenever files in /public/images are replaced under the same name.
  * `next.config.ts` allows exactly this query string through `images.localPatterns`.
  */
-export const imageVersion = "?v=2";
+export const imageVersion = "?v=3";
 
 const img = (file: string, width: number, height: number) => ({
   src: `/images/${file}.webp${imageVersion}`,

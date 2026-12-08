@@ -16,7 +16,7 @@
         },
         "image": {
           "key": "hero-residential",
-          "alt": "Un salon lumineux et élégant, avec un tapis classique et de hautes fenêtres"
+          "alt": "Un salon baigné de soleil, canapé gris, poufs en cuir et hautes fenêtres encadrées de bois"
         }
       },
       {
@@ -30,7 +30,7 @@
         },
         "image": {
           "key": "hero-corporate",
-          "alt": "Un hall de bureaux calme, colonnes habillées de bois et baies vitrées"
+          "alt": "Une chambre sereine, boiseries en noyer, tête de lit capitonnée et étagères éclairées"
         }
       },
       {
@@ -44,7 +44,7 @@
         },
         "image": {
           "key": "hero-housekeeping",
-          "alt": "Un dressing doucement éclairé, vêtements pliés derrière des portes vitrées"
+          "alt": "Gros plan d’un canapé en lin gris, coussins moelleux et plante verte"
         }
       },
       {
@@ -58,71 +58,42 @@
         },
         "image": {
           "key": "hero-post-renovation",
-          "alt": "Une cuisine blanche tout juste terminée, sol en marbre et surfaces étincelantes"
+          "alt": "Un séjour impeccable, canapé crème, carrelage brillant et grande baie vitrée"
         }
       }
     ]
   },
   "trust": [
     {
-      "icon": "shield",
-      "value": "Entièrement assurés",
-      "label": "Responsabilité civile professionnelle [assureur à confirmer]"
+      "icon": "lock",
+      "value": "Confidentialité",
+      "label": "Toutes les informations relatives aux clients et aux prestations demandées sont confidentielles"
+    },
+    {
+      "icon": "calendar",
+      "value": "Service sur mesure",
+      "label": "7 jours sur 7"
     },
     {
       "icon": "user-check",
-      "value": "Personnel vérifié",
-      "label": "Antécédents contrôlés, formation en interne"
+      "value": "Personnel multilingue",
+      "label": "Antécédents contrôlés"
     },
     {
       "icon": "award",
-      "value": "[XX] ans",
-      "label": "D’expérience au Luxembourg"
+      "value": "Qualifications confirmées",
+      "label": "Des connaissances techniques éprouvées"
     },
     {
       "icon": "leaf",
       "value": "Écoresponsables",
-      "label": "Des produits choisis pour les personnes et la planète"
-    },
-    {
-      "icon": "lock",
-      "value": "Confidentialité",
-      "label": "Accords signés sur demande"
+      "label": "Des produits choisis pour répondre aux diverses sensibilités et favorables à la protection de la nature"
     }
   ],
-  "trustedBy": {
-    "title": "Ils nous font confiance, institutions comme particuliers, dans tout le Luxembourg",
-    "logos": [
-      {
-        "name": "[Logo client 1]",
-        "placeholder": true
-      },
-      {
-        "name": "[Logo client 2]",
-        "placeholder": true
-      },
-      {
-        "name": "[Logo client 3]",
-        "placeholder": true
-      },
-      {
-        "name": "[Logo client 4]",
-        "placeholder": true
-      },
-      {
-        "name": "[Logo client 5]",
-        "placeholder": true
-      },
-      {
-        "name": "[Logo client 6]",
-        "placeholder": true
-      }
-    ]
-  },
   "categories": {
     "eyebrow": "Nos services",
-    "title": "Un entretien sur mesure pour chaque lieu",
-    "intro": "Chaque collaboration commence par un échange et une visite, jamais par une grille tarifaire. Nous construisons ensuite un plan adapté à vos locaux, à votre emploi du temps et à vos exigences."
+    "title": "Un service sur mesure pour chaque lieu et en toute circonstance",
+    "intro": "Chaque collaboration commence par un entretien téléphonique, un suivi par email et une rencontre avec vous afin de déterminer ensemble les diverses étapes à venir pour répondre à vos besoins dans les moindres détails et planifier les services à fournir dans des délais déterminés."
   },
   "commitment": {
     "eyebrow": "Notre engagement",
@@ -189,12 +160,8 @@
     "title": "Confiez-nous l’entretien",
     "body": "Présentez-nous votre logement ou vos locaux. Nous vous répondons sous un jour ouvrable pour convenir d’une consultation.",
     "primary": {
-      "label": "Demander un devis",
+      "label": "DEVIS",
       "href": "/contact"
-    },
-    "secondary": {
-      "label": "Notre méthode",
-      "href": "/how-it-works"
     }
   }
 }

@@ -1,20 +1,30 @@
 import { cacheLife } from "next/cache";
 import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/config/locales";
-import { listServiceCategories } from "@/content";
+import { getServicesByIds, listServiceCategories } from "@/content";
 import { Link } from "@/i18n/navigation";
 import { getCompany, telHref } from "@/server/company";
 import { Container } from "../container";
 import { Brand } from "./brand";
 import { ConsentSettingsButton } from "../consent/cookie-consent";
 
+/** Services linked by name under the categories, with their footer label. */
+const FOOTER_SERVICES = [
+  ["post-renovation-cleaning", "postWorksCleaning"],
+  ["carpet-upholstery-care", "upholsteryCleaning"],
+] as const;
+
 export async function SiteFooter({ locale }: { locale: Locale }) {
-  const [t, tn, tc, company, categories] = await Promise.all([
+  const [t, tn, tc, company, categories, services] = await Promise.all([
     getTranslations({ locale, namespace: "Footer" }),
     getTranslations({ locale, namespace: "Nav" }),
     getTranslations({ locale, namespace: "Common" }),
     getCompany(),
     listServiceCategories(locale),
+    getServicesByIds(
+      FOOTER_SERVICES.map(([id]) => id),
+      locale,
+    ),
   ]);
 
   const heading = "text-eyebrow tracking-[0.18em] text-brass-300 uppercase";
@@ -59,11 +69,21 @@ export async function SiteFooter({ locale }: { locale: Locale }) {
                 </Link>
               </li>
             ))}
-            <li>
-              <Link href="/services" className={link}>
-                {tn("allServices")}
-              </Link>
-            </li>
+            {FOOTER_SERVICES.map(([id, label]) => {
+              const service = services.find((s) => s.id === id);
+              return (
+                service && (
+                  <li key={id}>
+                    <Link
+                      href={{ pathname: "/services/[slug]", params: { slug: service.slug } }}
+                      className={link}
+                    >
+                      {t(label)}
+                    </Link>
+                  </li>
+                )
+              );
+            })}
           </ul>
         </nav>
 

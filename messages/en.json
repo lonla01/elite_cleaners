@@ -13,7 +13,6 @@
     "callUsAt": "Call us at {phone}",
     "whatsappLabel": "Message us on WhatsApp",
     "placeholder": "Placeholder",
-    "logoPlaceholder": "Client logo placeholder: {name}",
     "homeLinkLabel": "{company}, home page",
     "breadcrumbs": "Breadcrumb",
     "home": "Home"
@@ -59,9 +58,8 @@
   "Carousel": {
     "label": "Featured services",
     "slide": "Slide {current} of {total}",
-    "goTo": "Show slide {index}: {title}",
-    "previous": "Previous slide",
-    "next": "Next slide"
+    "pause": "Pause slideshow",
+    "play": "Play slideshow"
   },
   "Footer": {
     "services": "Services",
@@ -73,7 +71,9 @@
     "legalNotice": "Legal notice",
     "copyright": "© {year} {legalName}. All rights reserved.",
     "registration": "RCS {rcs} · VAT {vat}",
-    "coverage": "Serving all twelve cantons of the Grand Duchy of Luxembourg."
+    "coverage": "Serving all twelve cantons of the Grand Duchy of Luxembourg.",
+    "postWorksCleaning": "Post-construction and disaster cleaning",
+    "upholsteryCleaning": "Upholstery and soft furnishing cleaning"
   },
   "Home": {
     "processStep": "Step {number}"

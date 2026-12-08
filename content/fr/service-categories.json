@@ -3,7 +3,7 @@
     "id": "residential",
     "title": "Nettoyage résidentiel",
     "navTitle": "Particuliers",
-    "description": "Maisons et appartements entretenus avec constance et discrétion, du passage hebdomadaire au nettoyage de fin de bail.",
+    "description": "Fin de bail, emménagement, nettoyage après chantier, nettoyage après décès ou sinistre.",
     "image": {
       "key": "category-residential",
       "alt": "Un salon lumineux aux voilages légers et au mobilier blanc"
@@ -13,7 +13,7 @@
     "id": "housekeeping",
     "title": "Intendance",
     "navTitle": "Intendance",
-    "description": "Du personnel dédié à la bonne marche des résidences privées et des appartements meublés.",
+    "description": "Services complémentaires alliant le nettoyage et la préparation d’un logement après une période d’inoccupation.",
     "image": {
       "key": "category-housekeeping",
       "alt": "Du linge blanc fraîchement plié et un petit bouquet sur un lit fait"

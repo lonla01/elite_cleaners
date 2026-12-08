@@ -1,58 +1,92 @@
 "use client";
 
-import { useId, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import { useEffect, useState, useSyncExternalStore, type FocusEvent, type ReactNode } from "react";
+import { Pause, Play } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { cn } from "@/lib/cn";
 
 export type HeroSlide = { id: string; title: string; content: ReactNode; image: ReactNode };
 
+/** Time each slide stays on screen while the carousel rotates by itself. */
+const AUTOPLAY_MS = 6000;
+
+const reducedMotionQuery = "(prefers-reduced-motion: reduce)";
+const subscribeReducedMotion = (onChange: () => void) => {
+  const mql = window.matchMedia(reducedMotionQuery);
+  mql.addEventListener("change", onChange);
+  return () => mql.removeEventListener("change", onChange);
+};
+
 /**
- * Manually controlled hero carousel (no autoplay, as agreed). It follows the WAI-ARIA carousel
- * pattern with tabbed slide pickers. Inactive slides are `inert`, so they are hidden from
+ * Auto-rotating hero carousel: each slide slides in from the right every few seconds. There are
+ * no arrows or slide pickers; the only control is a pause/play button (WCAG 2.2.2). Rotation
+ * pauses while the pointer is over the carousel or focus is inside it, and starts paused when
+ * the visitor prefers reduced motion. Inactive slides are `inert`, so they are hidden from
  * keyboard and assistive technology.
  */
 export function HeroCarousel({ slides }: { slides: HeroSlide[] }) {
   const t = useTranslations("Carousel");
-  const [active, setActive] = useState(0);
-  const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
-  const baseId = useId();
+  // `previous` is the slide sliding out (null before the first move).
+  const [{ active, previous }, setNav] = useState<{ active: number; previous: number | null }>({
+    active: 0,
+    previous: null,
+  });
+  // null until the visitor presses pause/play; until then reduced-motion users start paused.
+  // The server snapshot is "reduced", so nothing rotates before hydration.
+  const [userPlaying, setUserPlaying] = useState<boolean | null>(null);
+  const reducedMotion = useSyncExternalStore(
+    subscribeReducedMotion,
+    () => window.matchMedia(reducedMotionQuery).matches,
+    () => true,
+  );
+  const playing = userPlaying ?? !reducedMotion;
+  const [hovered, setHovered] = useState(false);
+  const [focused, setFocused] = useState(false);
   const total = slides.length;
+  const rotating = playing && !hovered && !focused && total > 1;
 
-  const go = (index: number, focus = false) => {
-    const next = (index + total) % total;
-    setActive(next);
-    if (focus) tabRefs.current[next]?.focus();
-  };
+  useEffect(() => {
+    if (!rotating) return;
+    const timer = window.setTimeout(() => {
+      setNav({ active: (active + 1) % total, previous: active });
+    }, AUTOPLAY_MS);
+    return () => window.clearTimeout(timer);
+  }, [rotating, active, total]);
 
-  const onTabKey = (e: KeyboardEvent) => {
-    if (e.key === "ArrowRight") go(active + 1, true);
-    else if (e.key === "ArrowLeft") go(active - 1, true);
-    else if (e.key === "Home") go(0, true);
-    else if (e.key === "End") go(total - 1, true);
-    else return;
-    e.preventDefault();
+  const onBlur = (e: FocusEvent) => {
+    if (!e.currentTarget.contains(e.relatedTarget)) setFocused(false);
   };
 
   return (
     <section
       aria-roledescription="carousel"
       aria-label={t("label")}
+      onMouseEnter={() => setHovered(true)}
+      onMouseLeave={() => setHovered(false)}
+      onFocus={() => setFocused(true)}
+      onBlur={onBlur}
       // Pulled up under the homepage's translucent header (see HeaderShell).
       className="dark-surface relative isolate -mt-(--header-height) overflow-hidden bg-navy-900"
     >
-      <div className="relative min-h-[36rem] sm:min-h-[40rem] lg:min-h-[max(44rem,100svh)]">
+      <div
+        aria-live={rotating ? "off" : "polite"}
+        className="relative min-h-[36rem] sm:min-h-[40rem] lg:min-h-[max(44rem,100svh)]"
+      >
         {slides.map((slide, i) => (
           <div
             key={slide.id}
-            id={`${baseId}-slide-${i}`}
-            role="tabpanel"
+            role="group"
             aria-roledescription="slide"
             aria-label={t("slide", { current: i + 1, total })}
+            aria-current={i === active ? "true" : undefined}
             inert={i !== active}
             className={cn(
-              "absolute inset-0 transition-opacity duration-700 ease-(--ease-out-soft)",
-              i === active ? "opacity-100" : "pointer-events-none opacity-0",
+              "absolute inset-0 motion-reduce:animate-none",
+              i === active
+                ? previous !== null && "animate-slide-in-next"
+                : i === previous
+                  ? "pointer-events-none animate-slide-out-next motion-reduce:invisible"
+                  : "pointer-events-none invisible",
             )}
           >
             {slide.image}
@@ -72,51 +106,19 @@ export function HeroCarousel({ slides }: { slides: HeroSlide[] }) {
       </div>
 
       <div className="absolute inset-x-0 bottom-0">
-        <div className="mx-auto flex max-w-(--container-site) flex-wrap items-center justify-between gap-4 px-(--spacing-gutter) pb-10">
-          <div role="tablist" aria-label={t("label")} className="flex flex-wrap gap-x-6 gap-y-2">
-            {slides.map((slide, i) => (
-              <button
-                key={slide.id}
-                ref={(el) => {
-                  tabRefs.current[i] = el;
-                }}
-                type="button"
-                role="tab"
-                aria-selected={i === active}
-                aria-controls={`${baseId}-slide-${i}`}
-                tabIndex={i === active ? 0 : -1}
-                onClick={() => go(i)}
-                onKeyDown={onTabKey}
-                aria-label={t("goTo", { index: i + 1, title: slide.title })}
-                className="group flex min-h-11 items-center"
-              >
-                <span
-                  className={cn(
-                    "block h-px transition-all duration-500",
-                    i === active ? "w-14 bg-brass-300" : "w-8 bg-ivory/40 group-hover:bg-ivory/70",
-                  )}
-                />
-              </button>
-            ))}
-          </div>
-          <div className="flex gap-2">
-            <button
-              type="button"
-              onClick={() => go(active - 1)}
-              aria-label={t("previous")}
-              className="inline-flex size-11 items-center justify-center rounded-full border border-ivory/30 text-ivory transition-colors hover:border-ivory"
-            >
-              <ChevronLeft aria-hidden className="size-5" strokeWidth={1.5} />
-            </button>
-            <button
-              type="button"
-              onClick={() => go(active + 1)}
-              aria-label={t("next")}
-              className="inline-flex size-11 items-center justify-center rounded-full border border-ivory/30 text-ivory transition-colors hover:border-ivory"
-            >
-              <ChevronRight aria-hidden className="size-5" strokeWidth={1.5} />
-            </button>
-          </div>
+        <div className="mx-auto flex max-w-(--container-site) justify-end px-(--spacing-gutter) pb-10">
+          <button
+            type="button"
+            onClick={() => setUserPlaying(!playing)}
+            aria-label={playing ? t("pause") : t("play")}
+            className="inline-flex size-11 items-center justify-center rounded-full border border-ivory/30 text-ivory transition-colors hover:border-ivory"
+          >
+            {playing ? (
+              <Pause aria-hidden className="size-4" strokeWidth={1.5} />
+            ) : (
+              <Play aria-hidden className="size-4" strokeWidth={1.5} />
+            )}
+          </button>
         </div>
       </div>
     </section>

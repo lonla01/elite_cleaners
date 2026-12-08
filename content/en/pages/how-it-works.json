@@ -105,6 +105,6 @@
   "cta": {
     "title": "Start with a conversation",
     "body": "Tell us what you need. We will arrange a consultation at a time that suits you.",
-    "primary": { "label": "Request a quote", "href": "/contact" }
+    "primary": { "label": "QUOTE", "href": "/contact" }
   }
 }
