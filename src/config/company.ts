@@ -20,7 +20,7 @@ export const companyDefaults = {
   },
   phone: "+352 00 00 00 00",
   whatsapp: "+352 000 000 000",
-  email: "[contact@example.lu]",
+  email: "info@klelitecleaners.com",
   /** Receives notifications for new leads and job applications. */
   notificationEmail: "[leads@example.lu]",
   rcsNumber: "B000000",

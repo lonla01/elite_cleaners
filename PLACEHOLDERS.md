@@ -10,7 +10,8 @@ Defaults are in `src/config/company.ts`. From milestone 6, edit them in **/admin
 - [x] Legal name: KLELITECLEANERS Luxembourg S.à r.l.
 - [ ] Tagline
 - [ ] Registered address (street, L-postcode, city)
-- [ ] Phone (+352), WhatsApp number, contact email, lead notification email
+- [x] Contact email: info@klelitecleaners.com
+- [ ] Phone (+352), WhatsApp number, lead notification email
 - [ ] RCS number, business permit (autorisation d'établissement) number, VAT number (LU…)
 - [ ] IBAN / BIC
 - [ ] Year founded
