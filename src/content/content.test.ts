@@ -13,12 +13,14 @@ vi.mock("./source/fs", () => ({
 }));
 
 import { privacyNoticeVersion } from "@/config/legal";
+import serviceIds from "../../content/services.json";
 import {
   getAreasPage,
   getLegalPage,
   getServicesPage,
   listCommunes,
   listServiceCategories,
+  listServiceEntries,
   listServices,
 } from "./index";
 
@@ -39,6 +41,27 @@ describe("content", () => {
       }
     }
   });
+
+  it.each(allLocales)(
+    "every service in the list is valid, with or without a page (%s)",
+    async (locale) => {
+      const [entries, pages, categories] = await Promise.all([
+        listServiceEntries(locale),
+        listServices(locale),
+        listServiceCategories(locale),
+      ]);
+      expect(entries).toHaveLength(serviceIds.length);
+      expect(new Set(entries.map((s) => s.id)).size).toBe(entries.length);
+      for (const entry of entries) expect(categories.map((c) => c.id)).toContain(entry.category);
+      // Exactly the services with a page have a slug.
+      expect(
+        entries
+          .filter((s) => s.slug)
+          .map((s) => s.id)
+          .sort(),
+      ).toEqual(pages.map((s) => s.id).sort());
+    },
+  );
 
   it.each(allLocales)("communes reference valid services and communes (%s)", async (locale) => {
     const [communes, services] = await Promise.all([

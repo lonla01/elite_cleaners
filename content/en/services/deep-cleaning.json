@@ -1,12 +1,12 @@
 {
   "id": "deep-cleaning",
-  "slug": "deep-cleaning",
+  "slug": "seasonal-cleaning",
   "category": "residential",
-  "order": 20,
-  "title": "Deep cleaning",
-  "summary": "A thorough top-to-bottom clean for a seasonal reset, before an event or ahead of a regular schedule.",
+  "order": 30,
+  "title": "Seasonal cleaning",
+  "summary": "A thorough top-to-bottom clean at each change of season, before an event or ahead of a regular schedule.",
   "meta": {
-    "title": "Deep cleaning in Luxembourg",
+    "title": "Seasonal cleaning in Luxembourg",
     "description": "Thorough, top-to-bottom deep cleaning for homes in Luxembourg: inside cupboards, appliances, limescale and the details a regular clean does not reach."
   },
   "hero": {

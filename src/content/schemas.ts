@@ -128,6 +128,22 @@ export type ServiceSummary = Pick<
   "id" | "slug" | "category" | "order" | "title" | "summary"
 >;
 
+/**
+ * A service shown in lists, menus and the quote form, without a page of its own. Its card
+ * links to the quote form with the service preselected.
+ */
+export const listedServiceSchema = z.object({
+  id: z.string(),
+  category: z.enum(serviceCategoryIds),
+  order: z.number().int(),
+  title: z.string(),
+  summary: z.string(),
+  listOnly: z.literal(true),
+});
+
+/** Any service, with or without a page. `slug` is set only when the service has a page. */
+export type ServiceEntry = Omit<ServiceSummary, "slug"> & { slug?: string };
+
 export const servicesPageSchema = z.object({
   meta: metaSchema,
   hero: sectionIntroSchema.extend({ image: imageRefSchema }),

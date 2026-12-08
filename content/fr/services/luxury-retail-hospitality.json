@@ -1,16 +1,16 @@
 {
   "id": "luxury-retail-hospitality",
-  "slug": "boutiques-de-luxe-et-hotellerie",
+  "slug": "nettoyage-de-magasins-et-boutiques",
   "category": "corporate",
-  "order": 50,
-  "title": "Boutiques de luxe & hôtellerie",
-  "summary": "Boutiques, showrooms et espaces hôteliers immaculés, avant l’ouverture ou après la fermeture.",
+  "order": 30,
+  "title": "Nettoyage de magasins et boutiques",
+  "summary": "Boutiques, magasins et showrooms immaculés, avant l’ouverture ou après la fermeture.",
   "meta": {
-    "title": "Nettoyage pour boutiques de luxe et hôtellerie au Luxembourg",
-    "description": "Boutiques, showrooms, restaurants et espaces hôteliers impeccables au Luxembourg, nettoyés avant l’ouverture ou après la fermeture, dans le respect des matériaux nobles."
+    "title": "Nettoyage de magasins et boutiques au Luxembourg",
+    "description": "Boutiques, magasins et showrooms impeccables au Luxembourg, nettoyés avant l’ouverture ou après la fermeture, dans le respect des matériaux nobles."
   },
   "hero": {
-    "intro": "Dans une boutique, un showroom ou un hall d’hôtel, le cadre fait partie de l’expérience. Nous le gardons irréprochable avant l’ouverture de vos portes, avec soin pour chaque matériau noble.",
+    "intro": "Dans une boutique, un magasin ou un showroom, le cadre fait partie de l’expérience. Nous le gardons irréprochable avant l’ouverture de vos portes, avec soin pour chaque matériau noble.",
     "image": {
       "key": "service-luxury-retail-hospitality",
       "alt": "Une boutique élégante aux vitrines en verre et à l’éclairage doux"
@@ -25,14 +25,6 @@
           "Vitrines, miroirs et verre lustrés sans traces",
           "Entrées, devantures et quincaillerie de porte",
           "Matériaux nobles tels que marbre, laiton, cuir et laque entretenus"
-        ]
-      },
-      {
-        "title": "Espaces hôteliers",
-        "items": [
-          "Halls, bars et salles de restaurant",
-          "Salles de réception et d’événements remises en ordre",
-          "Sanitaires clients finis au standard hôtelier"
         ]
       },
       {
@@ -56,8 +48,8 @@
         "body": "Nettoyage en soirée ou de nuit, lorsque les lieux sont vides."
       },
       {
-        "title": "Événements et lancements",
-        "body": "Préparation et remise en état autour des inaugurations, lancements et événements privés."
+        "title": "Lancements et inaugurations",
+        "body": "Préparation et remise en état autour des inaugurations, lancements de collection et soirées privées."
       }
     ]
   },
@@ -74,8 +66,8 @@
     },
     {
       "icon": "users",
-      "title": "Hôtels et restaurants",
-      "body": "Espaces publics et salles de restaurant toujours impeccables."
+      "title": "Magasins et enseignes",
+      "body": "Commerces de détail, concept stores et magasins de centre-ville."
     }
   ],
   "faq": [

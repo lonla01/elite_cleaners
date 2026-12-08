@@ -2,7 +2,7 @@
   "id": "end-of-tenancy-cleaning",
   "slug": "nettoyage-fin-de-bail",
   "category": "residential",
-  "order": 30,
+  "order": 40,
   "title": "Nettoyage de fin de bail",
   "summary": "Un nettoyage d’entrée ou de sortie de logement qui le prépare à l’état des lieux.",
   "meta": {

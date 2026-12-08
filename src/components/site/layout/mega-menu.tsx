@@ -7,6 +7,7 @@ import { Link, usePathname } from "@/i18n/navigation";
 import { cn } from "@/lib/cn";
 import { buttonVariants } from "../button";
 import { primaryLinks, type NavCategory } from "./nav-data";
+import { serviceHref } from "../services/service-href";
 
 const linkClass =
   "inline-flex min-h-11 items-center gap-1 px-3 font-heading text-[0.9375rem] font-medium text-ink transition-colors hover:text-brass-700 data-[active]:text-brass-700 aria-[current=page]:text-brass-700";
@@ -45,7 +46,7 @@ export function MegaMenu({ categories }: { categories: NavCategory[] }) {
                       <li key={service.id}>
                         <NavigationMenu.Link asChild>
                           <Link
-                            href={{ pathname: "/services/[slug]", params: { slug: service.slug } }}
+                            href={serviceHref(service)}
                             className="block py-1.5 text-sm text-body hover:text-brass-700"
                           >
                             {service.title}

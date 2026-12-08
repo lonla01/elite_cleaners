@@ -7,14 +7,17 @@ test.describe("services", () => {
     for (const id of ["residential", "housekeeping", "corporate"]) {
       await expect(page.locator(`section#${id}`)).toBeVisible();
     }
+    // Services with a page link to it; the others link to the quote form, preselected.
     await expect(page.locator('main a[href^="/en/services/"]')).toHaveCount(14);
+    await expect(page.locator('main a[href^="/en/contact?service="]')).toHaveCount(14);
+    const homeStaging = page.getByRole("link", { name: /Home staging/ });
+    await expect(homeStaging).toHaveAttribute("href", "/en/contact?service=home-staging");
+    await expect(homeStaging).toContainText("Request a quote");
   });
 
   test("service page uses the shared template with FAQPage data", async ({ page }) => {
-    await page.goto("/en/services/window-glass-cleaning");
-    await expect(
-      page.getByRole("heading", { level: 1, name: "Window & glass cleaning" }),
-    ).toBeVisible();
+    await page.goto("/en/services/window-cleaning");
+    await expect(page.getByRole("heading", { level: 1, name: "Window cleaning" })).toBeVisible();
     await expect(page.getByRole("heading", { name: "What's included" })).toBeVisible();
     await expect(page.getByRole("heading", { name: "Related services" })).toBeVisible();
     await expect(page.getByRole("navigation", { name: "Breadcrumb" })).toContainText("Services");

@@ -1,0 +1,8 @@
+{
+  "id": "moving-cleaning",
+  "category": "residential",
+  "order": 60,
+  "title": "Move-in and move-out cleaning",
+  "summary": "A clean home ready for your boxes, or left spotless after you move out.",
+  "listOnly": true
+}

@@ -1,0 +1,8 @@
+{
+  "id": "hotel-cleaning",
+  "category": "corporate",
+  "order": 70,
+  "title": "Hotel cleaning",
+  "summary": "Rooms, lobbies, corridors, restaurants and function spaces kept to hotel standards.",
+  "listOnly": true
+}

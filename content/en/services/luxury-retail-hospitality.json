@@ -1,16 +1,16 @@
 {
   "id": "luxury-retail-hospitality",
-  "slug": "luxury-retail-hospitality",
+  "slug": "shop-boutique-cleaning",
   "category": "corporate",
-  "order": 50,
-  "title": "Luxury retail & hospitality",
-  "summary": "Immaculate boutiques, showrooms and hospitality spaces, before opening or after closing.",
+  "order": 30,
+  "title": "Shop and boutique cleaning",
+  "summary": "Spotless boutiques, shops and showrooms, before opening or after closing.",
   "meta": {
-    "title": "Cleaning for luxury retail and hospitality in Luxembourg",
-    "description": "Immaculate boutiques, showrooms, restaurants and hotel spaces in Luxembourg, cleaned before opening or after closing with care for fine materials."
+    "title": "Shop and boutique cleaning in Luxembourg",
+    "description": "Immaculate boutiques, shops and showrooms in Luxembourg, cleaned before opening or after closing, with care for fine materials."
   },
   "hero": {
-    "intro": "In a boutique, showroom or hotel lobby, the setting is part of the experience. We keep it flawless before your doors open, with care for every fine material.",
+    "intro": "In a boutique, shop or showroom, the setting is part of the experience. We keep it immaculate before your doors open, with care for every fine material.",
     "image": {
       "key": "service-luxury-retail-hospitality",
       "alt": "An elegant boutique with glass display cases and soft lighting"
@@ -25,14 +25,6 @@
           "Display cases, mirrors and glass polished without streaks",
           "Entrances, shop windows and door furniture",
           "Fine materials such as marble, brass, leather and lacquer cared for"
-        ]
-      },
-      {
-        "title": "Hospitality spaces",
-        "items": [
-          "Lobbies, bars and restaurant dining rooms",
-          "Function and event rooms reset",
-          "Guest washrooms finished to hotel standard"
         ]
       },
       {
@@ -56,8 +48,8 @@
         "body": "Evening and night cleaning when the space is empty."
       },
       {
-        "title": "Events and launches",
-        "body": "Preparation and reset around openings, launches and private events."
+        "title": "Launches and openings",
+        "body": "Preparation and clean-up around openings, collection launches and private evenings."
       }
     ]
   },
@@ -74,8 +66,8 @@
     },
     {
       "icon": "users",
-      "title": "Hotels and restaurants",
-      "body": "Public areas and dining rooms kept impeccable."
+      "title": "Shops and retail brands",
+      "body": "Retail shops, concept stores and city-centre stores."
     }
   ],
   "faq": [

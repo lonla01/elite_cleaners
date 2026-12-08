@@ -1,16 +1,16 @@
 {
   "id": "transport-public-facilities",
-  "slug": "transport-public-facilities",
+  "slug": "public-transport-cleaning",
   "category": "corporate",
-  "order": 30,
-  "title": "Transport & public facilities",
-  "summary": "Stations, depots and waiting areas kept clean and welcoming for passengers and staff.",
+  "order": 40,
+  "title": "Public transport cleaning",
+  "summary": "Clean, welcoming stations, stops, depots and vehicles for passengers and staff alike.",
   "meta": {
-    "title": "Cleaning for transport and public facilities in Luxembourg",
-    "description": "Cleaning of stations, depots, waiting areas and public facilities in Luxembourg: high-traffic areas kept clean, safe and welcoming."
+    "title": "Public transport cleaning in Luxembourg",
+    "description": "Cleaning of public transport stations, stops, depots and vehicles in Luxembourg: busy spaces kept clean, safe and welcoming."
   },
   "hero": {
-    "intro": "Stations, depots and public buildings see thousands of people a day. We keep them clean, safe and welcoming, with schedules built around operating hours and peak times.",
+    "intro": "Stations, stops, depots and vehicles welcome thousands of passengers every day. We keep them clean, safe and welcoming, with schedules built around operating hours and peak times.",
     "image": {
       "key": "service-transport-public-facilities",
       "alt": "A bright railway station platform under a glass roof"
@@ -25,6 +25,14 @@
           "Seating, glass shelters and information points",
           "Litter picking and bin emptying",
           "Graffiti and sticker removal on request"
+        ]
+      },
+      {
+        "title": "Vehicles",
+        "items": [
+          "Bus, tram and train interiors",
+          "Seats, grab rails and touch points",
+          "Floors, windows and luggage areas"
         ]
       },
       {
@@ -68,9 +76,9 @@
       "body": "Stations, stops, depots and staff facilities."
     },
     {
-      "icon": "building",
-      "title": "Municipalities and public bodies",
-      "body": "Public buildings, sports halls and community spaces."
+      "icon": "train",
+      "title": "Bus and tram networks",
+      "body": "Vehicles, terminals and interchanges."
     },
     {
       "icon": "users",

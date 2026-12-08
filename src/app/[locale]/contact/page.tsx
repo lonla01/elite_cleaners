@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Mail, MapPin, MessageCircle, Phone, Clock } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/config/locales";
-import { getContactPage, listCommunes, listServiceCategories, listServices } from "@/content";
+import { getContactPage, listCommunes, listServiceCategories, listServiceEntries } from "@/content";
 import { buildMetadata } from "@/i18n/metadata";
 import {
   Container,
@@ -30,7 +30,7 @@ export default async function ContactPage({ params }: PageProps<"/[locale]/conta
   const [page, categories, services, communes, company, t, tn] = await Promise.all([
     getContactPage(locale),
     listServiceCategories(locale),
-    listServices(locale),
+    listServiceEntries(locale),
     listCommunes(locale),
     getCompany(),
     getTranslations({ locale, namespace: "Contact" }),
