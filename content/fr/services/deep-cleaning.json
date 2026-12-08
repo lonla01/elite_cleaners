@@ -1,12 +1,12 @@
 {
   "id": "deep-cleaning",
-  "slug": "grand-menage",
+  "slug": "nettoyage-saisonnier",
   "category": "residential",
-  "order": 20,
-  "title": "Grand ménage",
-  "summary": "Un nettoyage complet, de fond en comble, pour un renouveau de saison, avant un événement ou avant de démarrer un entretien régulier.",
+  "order": 30,
+  "title": "Nettoyage saisonnier",
+  "summary": "Un grand nettoyage de fond en comble à chaque changement de saison, avant un événement ou avant de démarrer un entretien régulier.",
   "meta": {
-    "title": "Grand ménage au Luxembourg",
+    "title": "Nettoyage saisonnier au Luxembourg",
     "description": "Grand ménage complet pour les logements au Luxembourg : intérieur des placards et des appareils, calcaire et tous les détails qu’un entretien courant n’atteint pas."
   },
   "hero": {

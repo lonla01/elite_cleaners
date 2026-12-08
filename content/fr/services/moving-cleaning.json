@@ -1,0 +1,8 @@
+{
+  "id": "moving-cleaning",
+  "category": "residential",
+  "order": 60,
+  "title": "Nettoyage avant ou après un déménagement",
+  "summary": "Un logement propre pour accueillir vos cartons, ou laissé net après votre départ.",
+  "listOnly": true
+}

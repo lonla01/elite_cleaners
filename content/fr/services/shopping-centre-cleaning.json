@@ -1,0 +1,8 @@
+{
+  "id": "shopping-centre-cleaning",
+  "category": "corporate",
+  "order": 20,
+  "title": "Nettoyage de centres commerciaux",
+  "summary": "Galeries, allées, sanitaires et parties communes entretenus pendant et en dehors des heures d’ouverture.",
+  "listOnly": true
+}

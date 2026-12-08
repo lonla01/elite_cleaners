@@ -1,0 +1,8 @@
+{
+  "id": "public-spaces-cleaning",
+  "category": "corporate",
+  "order": 50,
+  "title": "Nettoyage de lieux publics",
+  "summary": "Bâtiments communaux, halls sportifs, salles associatives et espaces d’accueil propres et accueillants.",
+  "listOnly": true
+}

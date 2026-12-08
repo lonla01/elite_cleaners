@@ -2,7 +2,7 @@
   "id": "disinfection-sanitisation",
   "slug": "desinfection",
   "category": "corporate",
-  "order": 70,
+  "order": 100,
   "title": "Désinfection",
   "summary": "Désinfection ciblée des surfaces fréquemment touchées et des espaces communs, ponctuellement ou selon un planning.",
   "meta": {

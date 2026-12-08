@@ -1,12 +1,12 @@
 {
   "id": "carpet-upholstery-care",
-  "slug": "carpet-upholstery-care",
+  "slug": "rugs-sofas-mattresses",
   "category": "residential",
-  "order": 60,
-  "title": "Carpet & upholstery care",
-  "summary": "Gentle, fibre-appropriate cleaning for rugs, carpets, sofas and fine fabrics.",
+  "order": 110,
+  "title": "Rugs, sofas and mattresses",
+  "summary": "Gentle, fibre-appropriate cleaning for rugs, carpets, sofas, mattresses and fine fabrics.",
   "meta": {
-    "title": "Carpet and upholstery cleaning in Luxembourg",
+    "title": "Rug, sofa and mattress cleaning in Luxembourg",
     "description": "Gentle, fibre-appropriate cleaning of carpets, rugs, sofas, armchairs and mattresses in Luxembourg homes and offices."
   },
   "hero": {

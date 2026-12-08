@@ -1,16 +1,16 @@
 {
   "id": "serviced-apartment-turnover",
-  "slug": "appartements-meubles-et-locations-courte-duree",
+  "slug": "intendance-avant-arrivee-des-occupants",
   "category": "housekeeping",
-  "order": 20,
-  "title": "Appartements meublés & locations courte durée",
-  "summary": "Des rotations fiables entre deux séjours : ménage, linge et contrôle de la présentation, avec un niveau hôtelier constant.",
+  "order": 10,
+  "title": "Intendance avant l’arrivée des occupants",
+  "summary": "Un bien meublé préparé avant l’arrivée de ses occupants : ménage, linge, réassort et contrôle de la présentation.",
   "meta": {
-    "title": "Ménage d’appartements meublés et de locations courte durée au Luxembourg",
-    "description": "Ménage de rotation pour appartements meublés et locations courte durée au Luxembourg : nettoyage, linge, réassort et contrôle de la présentation entre deux séjours."
+    "title": "Intendance avant l’arrivée des occupants au Luxembourg",
+    "description": "Intendance de biens meublés au Luxembourg avant l’arrivée des occupants : nettoyage, linge, réassort et contrôle de la présentation, y compris entre deux séjours."
   },
   "hero": {
-    "intro": "Chaque voyageur doit trouver l’appartement exactement comme le précédent. Nous nettoyons, changeons le linge, réapprovisionnons et vérifions la présentation entre deux séjours, y compris à bref délai.",
+    "intro": "Locataires, voyageurs ou propriétaires de retour : chacun doit trouver le logement prêt à vivre. Avant chaque arrivée dans un bien meublé, nous nettoyons, changeons le linge, réapprovisionnons et vérifions la présentation, y compris à bref délai.",
     "image": {
       "key": "service-serviced-apartment-turnover",
       "alt": "Une chambre d’appartement meublé au linge blanc impeccable"

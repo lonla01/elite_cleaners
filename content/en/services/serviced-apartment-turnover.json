@@ -1,16 +1,16 @@
 {
   "id": "serviced-apartment-turnover",
-  "slug": "serviced-apartment-turnover",
+  "slug": "housekeeping-before-arrival",
   "category": "housekeeping",
-  "order": 20,
-  "title": "Serviced apartment & short-let turnover",
-  "summary": "Reliable turnovers between guests: cleaning, linen and presentation checks to a consistent hotel standard.",
+  "order": 10,
+  "title": "Housekeeping before occupants arrive",
+  "summary": "A furnished property made ready before its occupants arrive: cleaning, linen, restocking and a presentation check.",
   "meta": {
-    "title": "Serviced apartment and short-let turnover cleaning in Luxembourg",
-    "description": "Turnover cleaning for serviced apartments and short-term rentals in Luxembourg: cleaning, linen, restocking and presentation checks between guests."
+    "title": "Housekeeping before occupants arrive, in Luxembourg",
+    "description": "Housekeeping for furnished properties in Luxembourg before occupants arrive: cleaning, linen, restocking and a presentation check, including between stays."
   },
   "hero": {
-    "intro": "Every guest should find the apartment exactly as the first one did. We clean, change linen, restock and check presentation between stays, on short notice when needed.",
+    "intro": "Tenants, guests or owners coming home: everyone should find the property ready to live in. Before each arrival in a furnished property, we clean, change the linen, restock and check the presentation, including at short notice.",
     "image": {
       "key": "service-serviced-apartment-turnover",
       "alt": "A serviced apartment bedroom with crisp white linen"

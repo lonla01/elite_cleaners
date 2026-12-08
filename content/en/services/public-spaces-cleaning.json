@@ -1,0 +1,8 @@
+{
+  "id": "public-spaces-cleaning",
+  "category": "corporate",
+  "order": 50,
+  "title": "Public spaces cleaning",
+  "summary": "Clean, welcoming municipal buildings, sports halls, community rooms and reception areas.",
+  "listOnly": true
+}

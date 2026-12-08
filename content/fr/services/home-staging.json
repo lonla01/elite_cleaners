@@ -1,0 +1,8 @@
+{
+  "id": "home-staging",
+  "category": "residential",
+  "order": 130,
+  "title": "Home staging",
+  "summary": "Nous mettons votre bien en valeur avant une vente ou une location : nettoyage, rangement et mise en scène.",
+  "listOnly": true
+}

@@ -1,12 +1,12 @@
 {
   "id": "carpet-upholstery-care",
-  "slug": "nettoyage-tapis-et-canapes",
+  "slug": "tapis-canapes-et-matelas",
   "category": "residential",
-  "order": 60,
-  "title": "Tapis & canapés",
-  "summary": "Un nettoyage doux et adapté aux fibres pour les tapis, moquettes, canapés et tissus délicats.",
+  "order": 110,
+  "title": "Tapis, canapés et matelas",
+  "summary": "Un nettoyage doux et adapté aux fibres pour les tapis, moquettes, canapés, matelas et tissus délicats.",
   "meta": {
-    "title": "Nettoyage de tapis et canapés au Luxembourg",
+    "title": "Nettoyage de tapis, canapés et matelas au Luxembourg",
     "description": "Nettoyage doux et adapté aux fibres des tapis, moquettes, canapés, fauteuils et matelas dans les logements et bureaux au Luxembourg."
   },
   "hero": {

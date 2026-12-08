@@ -95,6 +95,11 @@ Photos of real staff or clients need their written consent (GDPR / image rights)
 - [ ] `pages/about.json`: founding story paragraph, `[XX] years`, insurer and cover.
 - [ ] `services/*.json`: original service descriptions. Review every claim (vetting checks,
       response times, partners, products) against what the company actually does.
+- [ ] `services/*.json`: 14 services without a page (`"listOnly": true`) have only a title
+      and a one-line summary, written from the owner's list. Confirm each summary, and add a
+      page later if wanted. Claims added while refocusing pages: vehicle interiors (bus, tram,
+      train) in public transport cleaning; shops and showrooms only in shop cleaning (hotels
+      are now a separate service).
 - [ ] `communes/*.json`: local descriptions for the 6 starter areas. Check that they match
       where the company really works; add communes by adding an id to `content/communes.json`.
 - [x] `pages/contact.json`: opening hours set to every day, 7:00 to 22:00 (also `openingHours`

@@ -1,12 +1,12 @@
 {
   "id": "window-cleaning",
-  "slug": "window-glass-cleaning",
+  "slug": "window-cleaning",
   "category": "residential",
-  "order": 50,
-  "title": "Window & glass cleaning",
+  "order": 100,
+  "title": "Window cleaning",
   "summary": "Streak-free windows, frames, verandas and glass partitions, inside and out.",
   "meta": {
-    "title": "Window and glass cleaning in Luxembourg",
+    "title": "Window cleaning in Luxembourg",
     "description": "Streak-free window and glass cleaning in Luxembourg: windows, frames, shutters, verandas, conservatories and glass partitions, inside and out."
   },
   "hero": {
