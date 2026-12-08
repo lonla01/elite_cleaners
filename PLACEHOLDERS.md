@@ -9,9 +9,11 @@ Defaults are in `src/config/company.ts`. From milestone 6, edit them in **/admin
 - [x] Company name: KLELITECLEANERS Luxembourg (monogram "KL" in the header and footer)
 - [x] Legal name: KLELITECLEANERS Luxembourg S.à r.l.
 - [ ] Tagline
-- [ ] Registered address (street, L-postcode, city)
-- [x] Contact email: info@klelitecleaners.com
-- [ ] Phone (+352), WhatsApp number, lead notification email
+- [x] Contact email: contact@klelitecleaners.com
+- [x] Phone: +352 661 513 161
+- [x] Registered address: Rue des Mérovingiens 8, L-8070 Bertrange
+- [x] WhatsApp: +352 661 513 161 (same as the phone)
+- [x] Lead notification email: contact@klelitecleaners.com
 - [ ] RCS number, business permit (autorisation d'établissement) number, VAT number (LU…)
 - [ ] IBAN / BIC
 - [ ] Year founded
