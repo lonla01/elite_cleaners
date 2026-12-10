@@ -37,7 +37,7 @@ export async function SiteHeader({ locale }: { locale: Locale }) {
         <div className="flex items-center gap-2 lg:gap-6">
           <MegaMenu categories={nav} />
           <LanguageSwitcher locales={locales} slugMaps={slugMaps} className="hidden lg:block" />
-          <HeaderQuoteButton label={t("requestQuote")} />
+          <HeaderQuoteButton label={t("quoteButton")} />
           <MobileNav
             categories={nav}
             languageSwitcher={<LanguageSwitcher locales={locales} slugMaps={slugMaps} />}

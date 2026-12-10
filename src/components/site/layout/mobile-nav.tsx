@@ -109,7 +109,7 @@ export function MobileNav({
               onClick={close}
               className={cn(buttonVariants({ size: "lg" }), "w-full hover:bg-success")}
             >
-              {tc("requestQuote")}
+              {tc("quoteButton")}
             </Link>
           </div>
         </Dialog.Content>

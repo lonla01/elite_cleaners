@@ -22,7 +22,13 @@ export function CtaBand({ title, body, primary, secondary, extra }: Props) {
             <Lead>{body}</Lead>
           </div>
           <div className="flex flex-wrap gap-4">
-            <ContentButtonLink link={primary} variant="light" size="lg" />
+            {/* The quote button turns green on hover, like the floating quote button. */}
+            <ContentButtonLink
+              link={primary}
+              variant="light"
+              size="lg"
+              className="hover:bg-success hover:text-white"
+            />
             {secondary && <ContentButtonLink link={secondary} variant="outline" size="lg" />}
           </div>
         </div>

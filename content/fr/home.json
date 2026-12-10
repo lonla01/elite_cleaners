@@ -97,28 +97,22 @@
   },
   "commitment": {
     "eyebrow": "Notre engagement",
-    "title": "Une excellence discrète, semaine après semaine",
-    "intro": "On nous juge sur les détails que personne d’autre ne remarque, et sur notre capacité à tenir parole.",
+    "title": "Une discrétion marquée, et un accompagnement assuré",
     "items": [
       {
         "icon": "heart-handshake",
         "title": "Envers nos clients",
-        "body": "La constance avant tout : les mêmes personnes, les mêmes standards et un interlocuteur unique qui connaît votre logement ou vos locaux."
+        "body": "Une entreprise luxembourgeoise qui emploie des talents locaux et sert des clients dans tous les pays frontaliers, et au-delà sur demande. Une constance dans nos services et une connaissance approfondie de notre métier."
       },
       {
         "icon": "users",
         "title": "Envers nos équipes",
-        "body": "Des contrats équitables, une vraie formation et des horaires stables. Des équipes respectées travaillent mieux et restent avec nous."
-      },
-      {
-        "icon": "home",
-        "title": "Envers notre territoire",
-        "body": "Une entreprise luxembourgeoise qui emploie des talents locaux et sert des clients dans tous les cantons du pays."
+        "body": "Des contrats de travail équitables et supérieurs aux normes du marché, et un management profondément marqué par le respect de l’individu et son épanouissement."
       },
       {
         "icon": "leaf",
         "title": "Envers l’environnement",
-        "body": "Des produits écoresponsables, des systèmes en microfibre et des tournées optimisées pour économiser l’eau, limiter les déchets et réduire les trajets."
+        "body": "Des produits écoresponsables et probiotiques, du matériel en microfibre et des tournées optimisées pour économiser l’eau, limiter les déchets et réduire les trajets."
       }
     ]
   },
@@ -154,14 +148,6 @@
     "link": {
       "label": "Lire d’autres témoignages",
       "href": "/testimonials"
-    }
-  },
-  "cta": {
-    "title": "Confiez-nous l’entretien",
-    "body": "Présentez-nous votre logement ou vos locaux. Nous vous répondons sous un jour ouvrable pour convenir d’une consultation.",
-    "primary": {
-      "label": "DEVIS",
-      "href": "/contact"
     }
   }
 }

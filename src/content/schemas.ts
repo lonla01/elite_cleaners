@@ -196,7 +196,6 @@ export const homePageSchema = z.object({
   commitment: sectionIntroSchema.extend({ items: z.array(featureSchema) }),
   process: sectionIntroSchema.extend({ steps: z.array(stepSchema), link: linkSchema }),
   testimonials: sectionIntroSchema.extend({ link: linkSchema }),
-  cta: ctaSchema,
 });
 export type HomePage = z.infer<typeof homePageSchema>;
 
