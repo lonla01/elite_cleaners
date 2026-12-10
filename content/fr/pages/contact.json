@@ -4,13 +4,25 @@
     "description": "Demandez un devis personnalisé pour le ménage, l’intendance ou le nettoyage professionnel au Luxembourg. Réponse sous un jour ouvrable."
   },
   "hero": {
-    "eyebrow": "Contact",
     "title": "Parlez-nous de votre logement ou de vos locaux",
-    "intro": "Chaque devis est sur mesure. Donnez-nous quelques détails : nous vous répondons sous un jour ouvrable pour faire le point sur vos besoins et, si utile, convenir d’une visite.",
-    "image": {
-      "key": "contact-hero",
-      "alt": "Une chaise longue en cuir dans une pièce claire et paisible, avec une plante"
-    }
+    "slides": [
+      {
+        "key": "contact-slide-1",
+        "alt": "Une entrée lumineuse avec un parquet clair, une console noire et un miroir rond"
+      },
+      {
+        "key": "contact-slide-2",
+        "alt": "Un grand salon clair avec un canapé d’angle rose poudré, un tapis blanc et un lustre"
+      },
+      {
+        "key": "contact-slide-3",
+        "alt": "Une cuisine blanche laquée avec un îlot central et un parquet en bois chaud"
+      },
+      {
+        "key": "contact-slide-4",
+        "alt": "Une chambre lumineuse avec un lit garni de coussins bleus, des cadres au mur et un banc en bois"
+      }
+    ]
   },
   "form": {
     "title": "Demander un devis",

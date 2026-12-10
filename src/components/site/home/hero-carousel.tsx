@@ -24,7 +24,17 @@ const subscribeReducedMotion = (onChange: () => void) => {
  * the visitor prefers reduced motion. Inactive slides are `inert`, so they are hidden from
  * keyboard and assistive technology.
  */
-export function HeroCarousel({ slides }: { slides: HeroSlide[] }) {
+export function HeroCarousel({
+  slides,
+  label,
+  imagesOnly = false,
+}: {
+  slides: HeroSlide[];
+  /** Accessible name of the carousel. Defaults to the homepage's "Featured services". */
+  label?: string;
+  /** Photos without text: no readability gradients, and not pulled up under the header. */
+  imagesOnly?: boolean;
+}) {
   const t = useTranslations("Carousel");
   // `previous` is the slide sliding out (null before the first move).
   const [{ active, previous }, setNav] = useState<{ active: number; previous: number | null }>({
@@ -60,17 +70,25 @@ export function HeroCarousel({ slides }: { slides: HeroSlide[] }) {
   return (
     <section
       aria-roledescription="carousel"
-      aria-label={t("label")}
+      aria-label={label ?? t("label")}
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
       onFocus={() => setFocused(true)}
       onBlur={onBlur}
-      // Pulled up under the homepage's translucent header (see HeaderShell).
-      className="dark-surface relative isolate -mt-(--header-height) overflow-hidden bg-navy-900"
+      className={cn(
+        "dark-surface relative isolate overflow-hidden bg-navy-900",
+        // The homepage hero is pulled up under its translucent header (see HeaderShell).
+        !imagesOnly && "-mt-(--header-height)",
+      )}
     >
       <div
         aria-live={rotating ? "off" : "polite"}
-        className="relative min-h-[36rem] sm:min-h-[40rem] lg:min-h-[max(44rem,100svh)]"
+        className={cn(
+          "relative",
+          imagesOnly
+            ? "min-h-[34rem] sm:min-h-[38rem] lg:min-h-[min(46rem,calc(100svh-var(--header-height)))]"
+            : "min-h-[36rem] sm:min-h-[40rem] lg:min-h-[max(44rem,100svh)]",
+        )}
       >
         {slides.map((slide, i) => (
           <div
@@ -90,17 +108,21 @@ export function HeroCarousel({ slides }: { slides: HeroSlide[] }) {
             )}
           >
             {slide.image}
-            <div
-              aria-hidden
-              className="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/60 to-navy-950/30 md:from-navy-950/85 md:via-navy-950/35 md:to-navy-950/5"
-            />
-            <div
-              aria-hidden
-              className="absolute inset-0 hidden bg-gradient-to-r from-navy-950/75 via-navy-950/30 to-transparent md:block"
-            />
-            <div className="relative mx-auto flex h-full max-w-(--container-site) items-end px-(--spacing-gutter) pt-24 pb-36 sm:pb-40">
-              <div className="max-w-2xl space-y-6">{slide.content}</div>
-            </div>
+            {!imagesOnly && (
+              <>
+                <div
+                  aria-hidden
+                  className="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/60 to-navy-950/30 md:from-navy-950/85 md:via-navy-950/35 md:to-navy-950/5"
+                />
+                <div
+                  aria-hidden
+                  className="absolute inset-0 hidden bg-gradient-to-r from-navy-950/75 via-navy-950/30 to-transparent md:block"
+                />
+                <div className="relative mx-auto flex h-full max-w-(--container-site) items-end px-(--spacing-gutter) pt-24 pb-36 sm:pb-40">
+                  <div className="max-w-2xl space-y-6">{slide.content}</div>
+                </div>
+              </>
+            )}
           </div>
         ))}
       </div>
@@ -111,7 +133,11 @@ export function HeroCarousel({ slides }: { slides: HeroSlide[] }) {
             type="button"
             onClick={() => setUserPlaying(!playing)}
             aria-label={playing ? t("pause") : t("play")}
-            className="inline-flex size-11 items-center justify-center rounded-full border border-ivory/30 text-ivory transition-colors hover:border-ivory"
+            className={cn(
+              "inline-flex size-11 items-center justify-center rounded-full border border-ivory/30 text-ivory transition-colors hover:border-ivory",
+              // Without the gradients, a dark backing keeps the button visible on light photos.
+              imagesOnly && "bg-navy-950/60 backdrop-blur-sm",
+            )}
           >
             {playing ? (
               <Pause aria-hidden className="size-4" strokeWidth={1.5} />

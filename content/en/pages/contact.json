@@ -4,13 +4,25 @@
     "description": "Request a tailored quote for home, housekeeping or commercial cleaning in Luxembourg. We reply within one working day."
   },
   "hero": {
-    "eyebrow": "Contact",
     "title": "Tell us about your home or premises",
-    "intro": "Every quote is tailored. Share a few details and we will reply within one working day to discuss your needs and arrange a visit if useful.",
-    "image": {
-      "key": "contact-hero",
-      "alt": "A leather lounge chair in a bright, quiet room with a single plant"
-    }
+    "slides": [
+      {
+        "key": "contact-slide-1",
+        "alt": "A bright entrance hall with pale oak floors, a black console table and a round mirror"
+      },
+      {
+        "key": "contact-slide-2",
+        "alt": "A large bright living room with a blush corner sofa, a white rug and a chandelier"
+      },
+      {
+        "key": "contact-slide-3",
+        "alt": "A glossy white kitchen with a central island and warm wooden floors"
+      },
+      {
+        "key": "contact-slide-4",
+        "alt": "A bright bedroom with blue cushions on the bed, framed art on the wall and a wooden bench"
+      }
+    ]
   },
   "form": {
     "title": "Request a quote",

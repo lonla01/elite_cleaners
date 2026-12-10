@@ -95,3 +95,20 @@ test.describe("mobile navigation", () => {
     await expect(dialog).toBeHidden();
   });
 });
+
+test.describe("contact page", () => {
+  test("hero is a four-photo carousel with a hidden page title", async ({ page }) => {
+    await page.goto("/fr/contact");
+    await expect(
+      page.getByRole("heading", {
+        level: 1,
+        name: "Parlez-nous de votre logement ou de vos locaux",
+      }),
+    ).toBeAttached();
+    const carousel = page.getByRole("region", { name: "Nos intérieurs" });
+    await expect(carousel.locator('[aria-roledescription="slide"]')).toHaveCount(4);
+    await expect(
+      carousel.getByRole("button", { name: "Mettre le diaporama en pause" }),
+    ).toBeVisible();
+  });
+});

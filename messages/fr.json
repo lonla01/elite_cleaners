@@ -46,6 +46,7 @@
     "feedback": "Votre avis"
   },
   "Carousel": {
+    "contactLabel": "Nos intérieurs",
     "label": "Services à la une",
     "slide": "Diapositive {current} sur {total}",
     "pause": "Mettre le diaporama en pause",

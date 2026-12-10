@@ -300,7 +300,8 @@ export type LegalPage = z.infer<typeof legalPageSchema>;
 
 export const contactPageSchema = z.object({
   meta: metaSchema,
-  hero: sectionIntroSchema.extend({ image: imageRefSchema }),
+  /** Photos only: the title is kept for screen readers and search engines, but not shown. */
+  hero: z.object({ title: z.string(), slides: z.array(imageRefSchema).min(2) }),
   form: sectionIntroSchema,
   /** Opening hours as displayed (the machine-readable value is in the settings). */
   hours: z.string(),

@@ -61,6 +61,7 @@
     "feedback": "Your feedback"
   },
   "Carousel": {
+    "contactLabel": "Our interiors",
     "label": "Featured services",
     "slide": "Slide {current} of {total}",
     "pause": "Pause slideshow",

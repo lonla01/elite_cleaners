@@ -85,7 +85,10 @@ space on the left for the text. After replacing files, bump `imageVersion` in
 | `areas-hero.webp`                           | 2560×1600 | Areas we serve                        | [Pexels 32224979](https://www.pexels.com/photo/32224979/) |
 | `careers-hero.webp`                         | 2560×1600 | Careers                               | [Pexels 6197108](https://www.pexels.com/photo/6197108/)   |
 | `testimonials-hero.webp`                    | 2560×1600 | Testimonials, Feedback                | [Pexels 6615908](https://www.pexels.com/photo/6615908/)   |
-| `contact-hero.webp`                         | 2560×1600 | Contact                               | [Pexels 12277631](https://www.pexels.com/photo/12277631/) |
+| `contact-slide-1.webp`                      | 2560×1600 | Contact carousel, slide 1             | Owner-supplied photo `115.jpg` (licence to confirm)       |
+| `contact-slide-2.webp`                      | 2560×1600 | Contact carousel, slide 2             | Owner-supplied photo `069.jpg` (licence to confirm)       |
+| `contact-slide-3.webp`                      | 2560×1600 | Contact carousel, slide 3             | Owner-supplied photo `065.jpg` (licence to confirm)       |
+| `contact-slide-4.webp`                      | 2560×1600 | Contact carousel, slide 4             | Owner-supplied photo `155.jpg` (licence to confirm)       |
 | `commune-hero.webp`                         | 2560×1600 | Every commune page                    | [Pexels 19909061](https://www.pexels.com/photo/19909061/) |
 | `legal-hero.webp`                           | 2560×1600 | Privacy, cookies, legal notice        | [Pexels 6615805](https://www.pexels.com/photo/6615805/)   |
 
