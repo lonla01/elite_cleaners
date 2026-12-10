@@ -1,6 +1,6 @@
 "use client";
 
-import { useActionState, useEffect, useRef } from "react";
+import { useActionState, useEffect, useRef, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { initialFormState } from "@/lib/form-state";
@@ -18,10 +18,11 @@ import { ErrorSummary, SubmitButton, SuccessPanel } from "./form-parts";
 type Option = { value: string; label: string };
 
 const propertyTypes = ["apartment", "house", "office", "retail", "medical", "other"] as const;
+const countries = ["LU", "FR", "BE", "DE", "other"] as const;
 
 /**
- * Quote request form. `?service=<id>` and `?area=<commune id>` (from service and area pages)
- * preselect the service and location.
+ * Quote request form. Every field is required except the company. `?service=<id>` and
+ * `?area=<commune id>` (from service and area pages) preselect the service and commune.
  */
 export function ContactForm({
   serviceGroups,
@@ -37,6 +38,15 @@ export function ContactForm({
   const locale = useLocale();
   const [state, action] = useActionState(submitContact, initialFormState);
   const formRef = useRef<HTMLFormElement>(null);
+  const submittedType = state.status === "error" ? state.values.propertyType : undefined;
+  const [propertyType, setPropertyType] = useState("");
+  // After a failed attempt the form remounts with the submitted values: follow them.
+  const [lastAttempt, setLastAttempt] = useState<number | undefined>();
+  const attempt = state.status === "error" ? state.attempt : undefined;
+  if (attempt !== lastAttempt) {
+    setLastAttempt(attempt);
+    setPropertyType(typeof submittedType === "string" ? submittedType : "");
+  }
 
   useEffect(() => {
     // Read the query after hydration so the page itself stays static. Fields are set directly
@@ -71,6 +81,8 @@ export function ContactForm({
     const v = failed?.values[name];
     return typeof v === "string" ? v : undefined;
   };
+  // "Other" opens a text field to describe the property.
+  const propertyTypeOther = propertyType === "other";
   const optional = t("optional");
   const fieldLabels = Object.fromEntries(
     [
@@ -80,6 +92,9 @@ export function ContactForm({
       "company",
       "service",
       "propertyType",
+      "propertyTypeOther",
+      "country",
+      "postalCode",
       "location",
       "preferredContact",
       "message",
@@ -128,8 +143,8 @@ export function ContactForm({
           name="phone"
           type="tel"
           label={t("fields.phone")}
-          optionalLabel={optional}
           autoComplete="tel"
+          required
           hint={t("hints.phone")}
           defaultValue={value("phone")}
           error={errors.phone}
@@ -145,11 +160,12 @@ export function ContactForm({
         <SelectField
           name="service"
           label={t("fields.service")}
-          optionalLabel={optional}
+          required
           defaultValue={value("service") ?? ""}
           error={errors.service}
         >
-          <option value="">{t("options.serviceNotSure")}</option>
+          <option value="">{t("options.selectPlaceholder")}</option>
+          <option value="unsure">{t("options.serviceNotSure")}</option>
           {serviceGroups.map((group) => (
             <optgroup key={group.label} label={group.label}>
               {group.options.map((option) => (
@@ -163,8 +179,9 @@ export function ContactForm({
         <SelectField
           name="propertyType"
           label={t("fields.propertyType")}
-          optionalLabel={optional}
+          required
           defaultValue={value("propertyType") ?? ""}
+          onChange={(e) => setPropertyType(e.target.value)}
           error={errors.propertyType}
         >
           <option value="">{t("options.selectPlaceholder")}</option>
@@ -174,12 +191,46 @@ export function ContactForm({
             </option>
           ))}
         </SelectField>
+        {propertyTypeOther && (
+          <TextField
+            name="propertyTypeOther"
+            label={t("fields.propertyTypeOther")}
+            required
+            defaultValue={value("propertyTypeOther")}
+            error={errors.propertyTypeOther}
+            className="sm:col-span-2"
+          />
+        )}
+        <SelectField
+          name="country"
+          label={t("fields.country")}
+          autoComplete="country"
+          required
+          defaultValue={value("country") ?? "LU"}
+          error={errors.country}
+        >
+          <option value="">{t("options.selectPlaceholder")}</option>
+          {countries.map((country) => (
+            <option key={country} value={country}>
+              {t(`options.country.${country}`)}
+            </option>
+          ))}
+        </SelectField>
+        <TextField
+          name="postalCode"
+          label={t("fields.postalCode")}
+          hint={t("hints.postalCode")}
+          autoComplete="postal-code"
+          required
+          defaultValue={value("postalCode")}
+          error={errors.postalCode}
+        />
         <TextField
           name="location"
           label={t("fields.location")}
-          optionalLabel={optional}
           hint={t("hints.location")}
           autoComplete="address-level2"
+          required
           defaultValue={value("location")}
           error={errors.location}
           className="sm:col-span-2"
@@ -190,6 +241,7 @@ export function ContactForm({
         type="radio"
         name="preferredContact"
         label={t("fields.preferredContact")}
+        required
         defaultValue={value("preferredContact") ?? "email"}
         error={errors.preferredContact}
         options={(["email", "phone", "whatsapp"] as const).map((v) => ({

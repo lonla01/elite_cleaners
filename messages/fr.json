@@ -120,7 +120,10 @@
       "company": "Société",
       "service": "Service",
       "propertyType": "Type de bien",
-      "location": "Commune ou code postal",
+      "propertyTypeOther": "Précisez le type de bien",
+      "country": "Pays",
+      "postalCode": "Code postal",
+      "location": "Commune",
       "preferredContact": "Comment préférez-vous être contacté ?",
       "message": "Votre message",
       "languages": "Langues parlées",
@@ -133,7 +136,8 @@
     "hints": {
       "phone": "Indiquez l’indicatif du pays si vous n’êtes pas au Luxembourg, par exemple +33.",
       "message": "Surface des locaux, fréquence souhaitée, exigences particulières ou contraintes d’accès.",
-      "location": "Par exemple Strassen, ou L-1234.",
+      "postalCode": "Par exemple L-1234 au Luxembourg.",
+      "location": "Par exemple Strassen.",
       "cv": "Facultatif. PDF ou Word, 5 Mo maximum.",
       "languages": "Sélectionnez toutes les langues concernées.",
       "feedback": "Ce qui vous a plu, ce que nous pourrions améliorer, ou un service que vous aimeriez nous voir proposer."
@@ -147,7 +151,14 @@
         "office": "Bureaux",
         "retail": "Boutique ou établissement hôtelier",
         "medical": "Cabinet médical ou dentaire",
-        "other": "Autre"
+        "other": "Autre (à préciser)"
+      },
+      "country": {
+        "LU": "Luxembourg",
+        "FR": "France",
+        "BE": "Belgique",
+        "DE": "Allemagne",
+        "other": "Autre pays"
       },
       "preferredContact": {
         "email": "E-mail",
@@ -187,6 +198,7 @@
       "tooLong": "Ce texte est trop long.",
       "email": "Saisissez une adresse e-mail valide, par exemple nom@exemple.lu.",
       "phone": "Saisissez un numéro de téléphone valide.",
+      "postalCode": "Saisissez un code postal valide pour le pays choisi.",
       "messageTooShort": "Merci de nous en dire un peu plus (au moins 10 caractères).",
       "consent": "Veuillez accepter la politique de confidentialité afin que nous puissions traiter votre demande.",
       "languages": "Sélectionnez au moins une langue.",

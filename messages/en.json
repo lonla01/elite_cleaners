@@ -135,7 +135,10 @@
       "company": "Company",
       "service": "Service",
       "propertyType": "Type of property",
-      "location": "Commune or postcode",
+      "propertyTypeOther": "Please specify the type of property",
+      "country": "Country",
+      "postalCode": "Postcode",
+      "location": "Town or commune",
       "preferredContact": "How should we contact you?",
       "message": "Your message",
       "languages": "Languages you speak",
@@ -148,7 +151,8 @@
     "hints": {
       "phone": "Include the country code if you are not in Luxembourg, e.g. +33.",
       "message": "Size of the premises, how often you need us, any special requirements or access constraints.",
-      "location": "For example Strassen, or L-1234.",
+      "postalCode": "For example L-1234 in Luxembourg.",
+      "location": "For example Strassen.",
       "cv": "Optional. PDF or Word, up to 5 MB.",
       "languages": "Select all that apply.",
       "feedback": "What you liked, what we could do better, or a service you would like us to offer."
@@ -162,7 +166,14 @@
         "office": "Office",
         "retail": "Shop or hospitality venue",
         "medical": "Medical or dental practice",
-        "other": "Other"
+        "other": "Other (please specify)"
+      },
+      "country": {
+        "LU": "Luxembourg",
+        "FR": "France",
+        "BE": "Belgium",
+        "DE": "Germany",
+        "other": "Other country"
       },
       "preferredContact": {
         "email": "Email",
@@ -202,6 +213,7 @@
       "tooLong": "This is too long.",
       "email": "Enter a valid email address, like name@example.lu.",
       "phone": "Enter a valid phone number.",
+      "postalCode": "Enter a valid postcode for the selected country.",
       "messageTooShort": "Please tell us a little more (at least 10 characters).",
       "consent": "Please accept the privacy policy so that we can process your request.",
       "languages": "Select at least one language.",

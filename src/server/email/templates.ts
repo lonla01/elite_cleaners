@@ -31,7 +31,12 @@ async function leadDetails(lead: Lead, locale: Locale): Promise<[string, string]
     [fields("phone"), lead.phone],
     [fields("company"), lead.company],
     [fields("service"), lead.serviceTitle],
-    [fields("propertyType"), lead.propertyType && options(`propertyType.${lead.propertyType}`)],
+    [
+      fields("propertyType"),
+      lead.propertyTypeOther ?? (lead.propertyType && options(`propertyType.${lead.propertyType}`)),
+    ],
+    [fields("country"), options(`country.${lead.country}`)],
+    [fields("postalCode"), lead.postalCode],
     [fields("location"), lead.location],
     [fields("preferredContact"), options(`preferredContact.${lead.preferredContact}`)],
     [fields("message"), lead.message],

@@ -49,6 +49,11 @@ export const leads = pgTable(
     /** Service id from content/services.json, or null for "not sure". */
     serviceId: text(),
     propertyType: text(),
+    /** The visitor's own description when the property type is "other". */
+    propertyTypeOther: text(),
+    /** ISO country code (LU, FR, BE, DE) or "other". Null on leads sent before it was asked. */
+    country: text(),
+    postalCode: text(),
     location: text(),
     preferredContact: text({ enum: ["email", "phone", "whatsapp"] })
       .notNull()
