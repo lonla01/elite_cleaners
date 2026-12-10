@@ -217,12 +217,18 @@ export const howItWorksPageSchema = z.object({
   hero: sectionIntroSchema.extend({ image: imageRefSchema }),
   steps: sectionIntroSchema.extend({ items: z.array(stepSchema) }),
   promises: sectionIntroSchema.extend({ items: z.array(featureSchema) }),
-  faq: sectionIntroSchema.extend({
-    groups: z.array(z.object({ title: z.string(), items: z.array(faqItemSchema).min(1) })).min(1),
-  }),
   cta: ctaSchema,
 });
 export type HowItWorksPage = z.infer<typeof howItWorksPageSchema>;
+
+/** Standalone FAQ page. Answers may use the `{companyName}`, `{phone}` and `{email}` tokens. */
+export const faqPageSchema = z.object({
+  meta: metaSchema,
+  hero: sectionIntroSchema.extend({ image: imageRefSchema }),
+  groups: z.array(z.object({ title: z.string(), items: z.array(faqItemSchema).min(1) })).min(1),
+  cta: ctaSchema,
+});
+export type FaqPage = z.infer<typeof faqPageSchema>;
 
 // ---------------------------------------------------------------------------------------------
 // Areas
@@ -294,7 +300,8 @@ export type LegalPage = z.infer<typeof legalPageSchema>;
 
 export const contactPageSchema = z.object({
   meta: metaSchema,
-  hero: sectionIntroSchema.extend({ image: imageRefSchema }),
+  /** Photos only: the title is kept for screen readers and search engines, but not shown. */
+  hero: z.object({ title: z.string(), slides: z.array(imageRefSchema).min(2) }),
   form: sectionIntroSchema,
   /** Opening hours as displayed (the machine-readable value is in the settings). */
   hours: z.string(),

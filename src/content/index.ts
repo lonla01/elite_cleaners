@@ -8,6 +8,7 @@ import {
   careersPageSchema,
   communeSchema,
   contactPageSchema,
+  faqPageSchema,
   feedbackPageSchema,
   legalPageSchema,
   listedServiceSchema,
@@ -138,6 +139,10 @@ export function getCareersPage(locale: Locale) {
 
 export function getFeedbackPage(locale: Locale) {
   return readContent("pages/feedback", locale, feedbackPageSchema);
+}
+
+export function getFaqPage(locale: Locale) {
+  return readContent("pages/faq", locale, faqPageSchema);
 }
 
 export type SlugMap = Record<string, Partial<Record<Locale, string>>>;

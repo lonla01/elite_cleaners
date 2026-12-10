@@ -96,6 +96,7 @@ export async function SiteFooter({ locale }: { locale: Locale }) {
               [
                 ["/about", "about"],
                 ["/how-it-works", "howItWorks"],
+                ["/faq", "faq"],
                 ["/areas", "areas"],
                 ["/testimonials", "testimonials"],
                 ["/careers", "careers"],

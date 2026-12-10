@@ -52,7 +52,10 @@ export const images = {
   "commune-hero": hero("commune-hero"),
   "careers-hero": hero("careers-hero"),
   "testimonials-hero": hero("testimonials-hero"),
-  "contact-hero": hero("contact-hero"),
+  "contact-slide-1": hero("contact-slide-1"),
+  "contact-slide-2": hero("contact-slide-2"),
+  "contact-slide-3": hero("contact-slide-3"),
+  "contact-slide-4": hero("contact-slide-4"),
   "legal-hero": hero("legal-hero"),
 } as const;
 

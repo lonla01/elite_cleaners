@@ -8,12 +8,13 @@ import {
   Container,
   Heading,
   JsonLd,
-  PageHero,
+  ContentImage,
   Section,
   SectionHeader,
   Text,
 } from "@/components/site";
 import { ContactForm } from "@/components/site/forms/contact-form";
+import { HeroCarousel } from "@/components/site/home/hero-carousel";
 import { getCompany, telHref, whatsappHref } from "@/server/company";
 import { breadcrumbList, organization } from "@/server/structured-data";
 
@@ -27,7 +28,7 @@ export async function generateMetadata({
 
 export default async function ContactPage({ params }: PageProps<"/[locale]/contact">) {
   const locale = (await params).locale as Locale;
-  const [page, categories, services, communes, company, t, tn] = await Promise.all([
+  const [page, categories, services, communes, company, t, tn, tc] = await Promise.all([
     getContactPage(locale),
     listServiceCategories(locale),
     listServiceEntries(locale),
@@ -35,6 +36,7 @@ export default async function ContactPage({ params }: PageProps<"/[locale]/conta
     getCompany(),
     getTranslations({ locale, namespace: "Contact" }),
     getTranslations({ locale, namespace: "Nav" }),
+    getTranslations({ locale, namespace: "Carousel" }),
   ]);
 
   const serviceGroups = categories.map((c) => ({
@@ -57,7 +59,17 @@ export default async function ContactPage({ params }: PageProps<"/[locale]/conta
           await breadcrumbList(locale, [{ label: tn("contact"), href: "/contact" }]),
         ]}
       />
-      <PageHero {...page.hero} />
+      <h1 className="sr-only">{page.hero.title}</h1>
+      <HeroCarousel
+        imagesOnly
+        label={tc("contactLabel")}
+        slides={page.hero.slides.map((image, i) => ({
+          id: image.key,
+          title: image.alt,
+          content: null,
+          image: <ContentImage image={image} fill preload={i === 0} sizes="100vw" />,
+        }))}
+      />
 
       <Section>
         <Container className="grid gap-16 lg:grid-cols-12">

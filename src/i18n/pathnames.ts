@@ -41,6 +41,7 @@ export const pathnames = {
   },
   "/careers": { en: "/careers", fr: "/carrieres", de: "/karriere", lb: "/karriere" },
   "/contact": { en: "/contact", fr: "/contact", de: "/kontakt", lb: "/kontakt" },
+  "/faq": { en: "/faq", fr: "/questions-frequentes", de: "/faq", lb: "/faq" },
   "/feedback": { en: "/feedback", fr: "/votre-avis", de: "/feedback", lb: "/feedback" },
   "/privacy": {
     en: "/privacy-policy",
