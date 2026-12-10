@@ -126,7 +126,6 @@
     "currentDeclined": "Current choice: audience measurement declined."
   },
   "Forms": {
-    "optional": "optional",
     "submitting": "Sending…",
     "fields": {
       "name": "Full name",

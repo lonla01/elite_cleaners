@@ -111,7 +111,6 @@
     "currentDeclined": "Choix actuel : mesure d’audience refusée."
   },
   "Forms": {
-    "optional": "facultatif",
     "submitting": "Envoi en cours…",
     "fields": {
       "name": "Nom complet",

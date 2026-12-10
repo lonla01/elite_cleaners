@@ -45,7 +45,6 @@ export function CareersForm() {
     const v = failed?.values[name];
     return typeof v === "string" ? v : undefined;
   };
-  const optional = t("optional");
   const fieldLabels = Object.fromEntries(
     ["name", "email", "phone", "languages", "availability", "cv", "message", "consent"].map((f) => [
       f,
@@ -127,7 +126,6 @@ export function CareersForm() {
         name="cv"
         type="file"
         label={t("fields.cv")}
-        optionalLabel={optional}
         hint={t("hints.cv")}
         accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
         error={errors.cv}
@@ -136,7 +134,6 @@ export function CareersForm() {
       <TextAreaField
         name="message"
         label={t("fields.message")}
-        optionalLabel={optional}
         rows={4}
         defaultValue={value("message")}
         error={errors.message}
