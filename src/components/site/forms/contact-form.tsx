@@ -83,7 +83,6 @@ export function ContactForm({
   };
   // "Other" opens a text field to describe the property.
   const propertyTypeOther = propertyType === "other";
-  const optional = t("optional");
   const fieldLabels = Object.fromEntries(
     [
       "name",
@@ -152,7 +151,6 @@ export function ContactForm({
         <TextField
           name="company"
           label={t("fields.company")}
-          optionalLabel={optional}
           autoComplete="organization"
           defaultValue={value("company")}
           error={errors.company}

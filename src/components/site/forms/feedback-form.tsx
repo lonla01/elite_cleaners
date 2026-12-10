@@ -76,7 +76,6 @@ export function FeedbackForm() {
         type="radio"
         name="rating"
         label={t("fields.rating")}
-        optionalLabel={t("optional")}
         defaultValue={value("rating")}
         error={errors.rating}
         options={ratings.map((v) => ({ value: v, label: t(`options.rating.${v}`) }))}
