@@ -16,6 +16,13 @@ async function fillContact(page: Page, email: string) {
   await page.getByLabel("Full name").fill("Test Visitor");
   await page.getByLabel("Email address").fill(email);
   await page.getByLabel("Phone number").fill("+352 621 000 000");
+  // Service and commune may already be preselected from the URL.
+  const service = page.getByRole("combobox", { name: /^Service/ });
+  if (!(await service.inputValue())) await service.selectOption("unsure");
+  await page.getByLabel(/^Type of property/).selectOption("apartment");
+  await page.getByLabel("Postcode").fill("8010");
+  const location = page.getByLabel("Town or commune");
+  if (!(await location.inputValue())) await location.fill("Strassen");
   await page.getByLabel("Your message").fill("Weekly cleaning for a three-bedroom apartment.");
   await page.getByLabel(/I have read the privacy policy/).check();
 }
@@ -28,6 +35,11 @@ test.describe("contact form", () => {
     await expect(summary).toBeFocused();
     await expect(summary).toContainText("Full name: This field is required.");
     await expect(summary).toContainText("Please accept the privacy policy");
+    // Every field is required except the company.
+    for (const field of ["Phone number", "Service", "Type of property", "Postcode"]) {
+      await expect(summary).toContainText(`${field}: This field is required.`);
+    }
+    await expect(summary).not.toContainText("Company");
     await expect(page.getByLabel("Full name")).toHaveAttribute("aria-invalid", "true");
   });
 
@@ -46,7 +58,8 @@ test.describe("contact form", () => {
     const email = uniqueEmail("lead");
     await page.goto("/en/contact?service=office-cleaning&area=strassen");
     await expect(page.getByRole("combobox", { name: /^Service/ })).toHaveValue("office-cleaning");
-    await expect(page.getByLabel("Commune or postcode")).toHaveValue("Strassen");
+    await expect(page.getByLabel("Town or commune")).toHaveValue("Strassen");
+    await expect(page.getByLabel("Country")).toHaveValue("LU");
     await fillContact(page, email);
     await page.getByRole("button", { name: "Send my request" }).click();
     await expect(page.getByRole("main").getByRole("status")).toContainText(
@@ -59,6 +72,9 @@ test.describe("contact form", () => {
       name: "Test Visitor",
       service_id: "office-cleaning",
       location: "Strassen",
+      country: "LU",
+      postal_code: "L-8010",
+      property_type: "apartment",
       locale: "en",
       status: "new",
     });
@@ -72,6 +88,40 @@ test.describe("contact form", () => {
         return rows.map((r) => `${r.template}:${r.status}`);
       })
       .toEqual(["lead-confirmation:sent", "lead-notification:sent"]);
+  });
+
+  test('"other" property type asks for a description', async ({ page }) => {
+    const email = uniqueEmail("other");
+    await page.goto("/en/contact");
+    await fillContact(page, email);
+    const description = page.getByLabel("Please specify the type of property");
+    await expect(description).toHaveCount(0);
+    await page.getByLabel(/^Type of property/).selectOption("other");
+    await expect(description).toBeVisible();
+    await page.getByRole("button", { name: "Send my request" }).click();
+    await expect(page.getByRole("main").getByRole("alert")).toContainText(
+      "Please specify the type of property: This field is required.",
+    );
+    // Still open after the failed attempt, with the choice kept.
+    await expect(page.getByLabel(/^Type of property/)).toHaveValue("other");
+    await page.getByLabel("Please specify the type of property").fill("Boathouse");
+    await page.getByLabel(/I have read the privacy policy/).check();
+    await page.getByRole("button", { name: "Send my request" }).click();
+    await expect(page.getByRole("main").getByRole("status")).toBeVisible();
+    const [lead] = await testDb()`select property_type, property_type_other from leads
+      where email = ${email}`;
+    expect(lead).toEqual({ property_type: "other", property_type_other: "Boathouse" });
+  });
+
+  test("checks the postcode against the country", async ({ page }) => {
+    await page.goto("/en/contact");
+    await fillContact(page, uniqueEmail("postcode"));
+    await page.getByLabel("Country").selectOption("FR");
+    await page.getByRole("button", { name: "Send my request" }).click();
+    await expect(page.getByRole("main").getByRole("alert")).toContainText(
+      "Postcode: Enter a valid postcode for the selected country.",
+    );
+    await expect(page.getByLabel("Country")).toHaveValue("FR");
   });
 
   test("silently discards submissions that fill the honeypot", async ({ page }) => {

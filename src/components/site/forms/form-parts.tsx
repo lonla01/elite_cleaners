@@ -7,7 +7,15 @@ import { Button } from "../button";
 export function SubmitButton({ label, pendingLabel }: { label: string; pendingLabel: string }) {
   const { pending } = useFormStatus();
   return (
-    <Button type="submit" variant="accent" size="lg" disabled={pending} aria-disabled={pending}>
+    <Button
+      type="submit"
+      variant="accent"
+      size="lg"
+      disabled={pending}
+      aria-disabled={pending}
+      // Green on hover, like the quote buttons.
+      className="hover:bg-success"
+    >
       {pending ? pendingLabel : label}
     </Button>
   );

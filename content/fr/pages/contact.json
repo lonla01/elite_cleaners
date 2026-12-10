@@ -25,25 +25,16 @@
     ]
   },
   "form": {
-    "title": "Demander un devis",
-    "intro": "Les champs facultatifs peuvent rester vides. Plus vous nous en dites, plus notre première réponse sera précise."
+    "title": "Formulaire de contact",
+    "intro": "Veuillez remplir les cases marquées d’une étoile (*)."
   },
   "hours": "Tous les jours, de 7 h à 22 h",
   "next": {
     "title": "La suite",
     "steps": [
-      {
-        "title": "Nous vous appelons ou vous écrivons",
-        "body": "Sous un jour ouvrable, par le moyen de contact que vous préférez."
-      },
-      {
-        "title": "Nous passons si c’est utile",
-        "body": "Une courte visite gratuite pour comprendre les lieux, les surfaces et vos attentes."
-      },
-      {
-        "title": "Vous recevez un devis écrit",
-        "body": "Un périmètre et un prix clairs, hors TVA et TVA comprise, sans engagement."
-      }
+      "Nous vous appelons ou vous écrivons sous un jour ouvrable, par le moyen de contact que vous aurez indiqué dans le formulaire.",
+      "Une visite des lieux de la prestation sera, le cas échéant, nécessaire pour une meilleure compréhension de vos besoins.",
+      "Vous recevez un devis clair et écrit, au format PDF et crypté. Toutes les informations relatives au(x) service(s) demandé(s) y seront indiquées, ainsi que les conditions générales."
     ]
   }
 }

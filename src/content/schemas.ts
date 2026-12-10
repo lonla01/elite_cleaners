@@ -305,7 +305,8 @@ export const contactPageSchema = z.object({
   form: sectionIntroSchema,
   /** Opening hours as displayed (the machine-readable value is in the settings). */
   hours: z.string(),
-  next: sectionIntroSchema.extend({ steps: z.array(stepSchema).min(1) }),
+  /** What happens after a request. The title is for screen readers only. */
+  next: z.object({ title: z.string(), steps: z.array(z.string()).min(1) }),
 });
 export type ContactPage = z.infer<typeof contactPageSchema>;
 

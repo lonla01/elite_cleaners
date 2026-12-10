@@ -25,25 +25,16 @@
     ]
   },
   "form": {
-    "title": "Request a quote",
-    "intro": "Fields marked optional can be left blank. The more you tell us, the more precise our first answer."
+    "title": "Contact form",
+    "intro": "Please fill in the fields marked with an asterisk (*)."
   },
   "hours": "Every day, 7:00 to 22:00",
   "next": {
     "title": "What happens next",
     "steps": [
-      {
-        "title": "We call or email you",
-        "body": "Within one working day, using the contact method you prefer."
-      },
-      {
-        "title": "We visit if useful",
-        "body": "A short, free visit to understand the space, the surfaces and your expectations."
-      },
-      {
-        "title": "You receive a written quote",
-        "body": "A clear scope and price, excluding and including VAT, with no obligation."
-      }
+      "We call or write to you within one working day, using the contact method you chose in the form.",
+      "Where needed, we will visit the premises to better understand your needs.",
+      "You receive a clear written quote as an encrypted PDF. It sets out everything about the service(s) you requested, along with our terms and conditions."
     ]
   }
 }
