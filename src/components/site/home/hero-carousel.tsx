@@ -8,7 +8,7 @@ import { cn } from "@/lib/cn";
 export type HeroSlide = { id: string; title: string; content: ReactNode; image: ReactNode };
 
 /** Time each slide stays on screen while the carousel rotates by itself. */
-const AUTOPLAY_MS = 6000;
+const AUTOPLAY_MS = 4200;
 
 const reducedMotionQuery = "(prefers-reduced-motion: reduce)";
 const subscribeReducedMotion = (onChange: () => void) => {
