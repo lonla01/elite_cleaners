@@ -3,8 +3,17 @@ import { cn } from "@/lib/cn";
 
 /**
  * Accessible form fields: every input has a visible label, hint and error are linked with
- * aria-describedby, and invalid fields set aria-invalid. Optional fields are marked as such.
+ * aria-describedby, and invalid fields set aria-invalid. Required fields show an asterisk (hidden
+ * from assistive technology, which already announces `required`); optional fields are marked as such.
  */
+
+function RequiredMark() {
+  return (
+    <span aria-hidden className="ml-0.5 text-brass-700">
+      *
+    </span>
+  );
+}
 
 const control =
   "block w-full rounded-sm border border-ink/25 bg-white px-4 py-3 text-base text-ink placeholder:text-muted focus:border-ink focus:outline-2 focus:outline-offset-2 focus:outline-navy-700 aria-invalid:border-red-700";
@@ -26,10 +35,12 @@ function Label({
   name,
   label,
   optionalLabel,
-}: Pick<BaseProps, "name" | "label" | "optionalLabel">) {
+  required,
+}: Pick<BaseProps, "name" | "label" | "optionalLabel"> & { required?: boolean }) {
   return (
     <label htmlFor={name} className="block text-sm font-medium text-ink">
       {label}
+      {required && <RequiredMark />}
       {optionalLabel && <span className="ml-1 font-normal text-muted">({optionalLabel})</span>}
     </label>
   );
@@ -63,7 +74,7 @@ export function TextField({
 }: BaseProps & Omit<ComponentProps<"input">, "name">) {
   return (
     <div className={cn("space-y-2", className)}>
-      <Label name={name} label={label} optionalLabel={optionalLabel} />
+      <Label name={name} label={label} optionalLabel={optionalLabel} required={props.required} />
       <input
         id={name}
         name={name}
@@ -88,7 +99,7 @@ export function TextAreaField({
 }: BaseProps & Omit<ComponentProps<"textarea">, "name">) {
   return (
     <div className={cn("space-y-2", className)}>
-      <Label name={name} label={label} optionalLabel={optionalLabel} />
+      <Label name={name} label={label} optionalLabel={optionalLabel} required={props.required} />
       <textarea
         id={name}
         name={name}
@@ -115,7 +126,7 @@ export function SelectField({
 }: BaseProps & Omit<ComponentProps<"select">, "name">) {
   return (
     <div className={cn("space-y-2", className)}>
-      <Label name={name} label={label} optionalLabel={optionalLabel} />
+      <Label name={name} label={label} optionalLabel={optionalLabel} required={props.required} />
       <select
         id={name}
         name={name}
@@ -158,6 +169,7 @@ export function ChoiceGroup({
     >
       <legend className="text-sm font-medium text-ink">
         {label}
+        {required && <RequiredMark />}
         {optionalLabel && <span className="ml-1 font-normal text-muted">({optionalLabel})</span>}
       </legend>
       <div className="flex flex-wrap gap-x-6 gap-y-2">
@@ -208,6 +220,7 @@ export function CheckboxField({
         />
         <label htmlFor={name} className="text-sm text-body">
           {children}
+          {required && <RequiredMark />}
         </label>
       </div>
       <Messages name={name} error={error} />
