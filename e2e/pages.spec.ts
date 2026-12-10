@@ -74,3 +74,36 @@ test.describe("areas, testimonials, careers and legal pages", () => {
     await expect(page.getByRole("main")).not.toContainText("{rcs}");
   });
 });
+
+test.describe("FAQ page", () => {
+  test("is in the main menu and lists the grouped questions with FAQPage data", async ({
+    page,
+    isMobile,
+  }) => {
+    test.skip(isMobile, "desktop menu");
+    await page.goto("/fr");
+    await page
+      .getByRole("navigation", { name: "Navigation principale" })
+      .getByRole("link", { name: "FAQ" })
+      .click();
+    await expect(page).toHaveURL(/\/fr\/questions-frequentes$/);
+    await expect(
+      page.getByRole("heading", { level: 1, name: "Vos questions, nos réponses" }),
+    ).toBeVisible();
+    await expect(page.getByRole("heading", { level: 2, name: "À propos de nous" })).toBeVisible();
+
+    const question = page.getByText(/^Qui êtes-vous/);
+    await question.click();
+    await expect(page.getByRole("main")).toContainText("est une entreprise spécialisée");
+    await expect(page.getByRole("main")).not.toContainText("{companyName}");
+
+    const jsonLd = await page.locator('script[type="application/ld+json"]').allTextContents();
+    const types = jsonLd.flatMap((text) => [JSON.parse(text)].flat().map((d) => d["@type"]));
+    expect(types).toEqual(expect.arrayContaining(["FAQPage", "BreadcrumbList"]));
+  });
+
+  test("is no longer part of the how it works page", async ({ page }) => {
+    await page.goto("/en/how-it-works");
+    await expect(page.getByRole("heading", { name: "Frequently asked questions" })).toHaveCount(0);
+  });
+});

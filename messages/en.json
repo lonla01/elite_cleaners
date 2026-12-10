@@ -47,6 +47,7 @@
     "howItWorks": "How it works",
     "areas": "Areas we serve",
     "quote": "Quote",
+    "faq": "FAQ",
     "testimonials": "Testimonials",
     "careers": "Careers",
     "contact": "Contact",
@@ -228,6 +229,9 @@
     "submit": "Send my application",
     "successTitle": "Thank you for your application",
     "successBody": "We have sent a confirmation to your email address. If your profile matches an opening, we will call you to arrange an interview."
+  },
+  "Faq": {
+    "topics": "Topics"
   },
   "Feedback": {
     "submit": "Send my feedback",

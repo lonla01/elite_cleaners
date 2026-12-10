@@ -32,6 +32,7 @@
     "howItWorks": "Notre méthode",
     "areas": "Zones desservies",
     "quote": "Devis",
+    "faq": "FAQ",
     "testimonials": "Témoignages",
     "careers": "Carrières",
     "contact": "Contact",
@@ -213,6 +214,9 @@
     "submit": "Envoyer ma candidature",
     "successTitle": "Merci pour votre candidature",
     "successBody": "Nous vous avons envoyé une confirmation par e-mail. Si votre profil correspond à un poste à pourvoir, nous vous appellerons pour convenir d’un entretien."
+  },
+  "Faq": {
+    "topics": "Thèmes"
   },
   "Feedback": {
     "submit": "Envoyer mon avis",

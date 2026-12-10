@@ -16,6 +16,7 @@ import { privacyNoticeVersion } from "@/config/legal";
 import serviceIds from "../../content/services.json";
 import {
   getAreasPage,
+  getFaqPage,
   getLegalPage,
   getServicesPage,
   listCommunes,
@@ -25,6 +26,15 @@ import {
 } from "./index";
 
 describe("content", () => {
+  it("FAQ page has the same questions in every locale", async () => {
+    const counts = await Promise.all(
+      allLocales.map(async (locale) =>
+        (await getFaqPage(locale)).groups.map((group) => group.items.length),
+      ),
+    );
+    for (const count of counts) expect(count).toEqual(counts[0]);
+  });
+
   it.each(allLocales)("services are valid and consistent (%s)", async (locale) => {
     const [services, categories] = await Promise.all([
       listServices(locale),

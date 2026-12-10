@@ -8,6 +8,7 @@ export type NavCategory = Pick<ServiceCategory, "id" | "title" | "navTitle"> & {
 export const primaryLinks = [
   { key: "about", href: "/about" },
   { key: "howItWorks", href: "/how-it-works" },
+  { key: "faq", href: "/faq" },
   { key: "quote", href: "/areas" },
   { key: "contact", href: "/contact" },
 ] as const;
