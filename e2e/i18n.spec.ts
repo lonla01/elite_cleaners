@@ -58,6 +58,11 @@ test.describe("French", () => {
     const email = uniqueEmail("fr-lead");
     await page.getByLabel("Nom complet").fill("Visiteur Test");
     await page.getByLabel("Adresse e-mail").fill(email);
+    await page.getByLabel("Numéro de téléphone").fill("+352 621 000 000");
+    await page.getByRole("combobox", { name: /^Service/ }).selectOption("unsure");
+    await page.getByLabel(/^Type de bien/).selectOption("apartment");
+    await page.getByLabel("Code postal").fill("L-1445");
+    await page.getByLabel("Commune").fill("Strassen");
     await page.getByLabel("Votre message").fill("Ménage hebdomadaire pour un appartement.");
     await page.getByLabel(/J’ai lu la politique de confidentialité/).check();
     await page.getByRole("button", { name: "Envoyer ma demande" }).click();
