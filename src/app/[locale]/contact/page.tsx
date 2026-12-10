@@ -138,21 +138,16 @@ export default async function ContactPage({ params }: PageProps<"/[locale]/conta
             </div>
 
             <div className="space-y-6">
-              <Heading as="h2" className="text-2xl">
-                {page.next.title}
-              </Heading>
+              <h2 className="sr-only">{page.next.title}</h2>
               <ol className="space-y-6">
                 {page.next.steps.map((step, i) => (
-                  <li key={step.title} className="flex gap-4">
+                  <li key={step} className="flex gap-4">
                     <span aria-hidden className="font-heading text-2xl text-brass-700">
                       {i + 1}
                     </span>
-                    <span className="space-y-1">
-                      <span className="block font-medium text-ink">{step.title}</span>
-                      <Text as="span" className="block">
-                        {step.body}
-                      </Text>
-                    </span>
+                    <Text as="span" className="block">
+                      {step}
+                    </Text>
                   </li>
                 ))}
               </ol>

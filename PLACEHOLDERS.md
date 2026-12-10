@@ -153,6 +153,12 @@ name, phone and email are filled in from the settings (`{companyName}`, `{phone}
       weaving craftsperson, feedback questionnaire after each job, online payment platform,
       card and cash payments.
 
+## Contact page (in `content/<locale>/pages/contact.json`) — to validate
+
+- [ ] "What happens next", step 3 promises a written quote as an **encrypted PDF** with the
+      general terms. Quote PDFs are not built yet (back office, later milestone): make sure they
+      are encrypted (or reword the step), and that the general terms (CGV) exist by then.
+
 ## French translation
 
 - [ ] Have a native French speaker review `messages/fr.json` and everything in `content/fr/`
